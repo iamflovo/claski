@@ -37,11 +37,11 @@ Benötigt wird nur Node.js ab Version 20. Es gibt keine Pakete zu installieren.
 
 ## Veröffentlichung
 
-Jeder Push auf `main` baut die Seite und veröffentlicht sie auf GitHub Pages unter **https://iamflovo.github.io/claski/**. Für einen eigenen Fork: unter **Settings → Pages** als Quelle **GitHub Actions** wählen.
+Jeder Push auf `main` baut die Seite, legt sie in den Zweig `gh-pages` und veröffentlicht sie unter **https://iamflovo.github.io/claski/**. Für einen eigenen Fork: unter **Settings → Pages** als Quelle den Zweig `gh-pages` wählen.
 
 | Workflow | Was er tut |
 |---|---|
-| `pages.yml` | baut die Seite mit App-Manifest und Icons und veröffentlicht sie auf GitHub Pages |
+| `pages.yml` | baut die Seite mit App-Manifest und Icons und legt sie in den Zweig `gh-pages` |
 | `validate.yml` | prüft bei jedem Pull Request, ob die Daten gültig sind |
 | `refresh.yml` | aktualisiert montags die GitHub-Sterne und öffnet dafür einen Pull Request |
 
