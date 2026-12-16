@@ -8,5 +8,6 @@ Erste öffentliche Version.
 - Neuer Bereich Mods & Themes mit dem offiziellen Theme-Plugin von Anthropic und Mod-Sammlungen aus der Community
 - Zehn neue Skills aus dem Dezember, unter anderem rea-video, unslop-anything und boring-marketing-skills
 - Neun Routen, darunter „Claude Code aufpimpen“
+- Karte als Nachtatlas mit Verbindungen zwischen Skills
 - Eigener Claski-Stil: Bedienung wie eine iPhone-App, Markenfarben, hell und dunkel
 - App-Manifest und Icons für GitHub Pages, auf den Homescreen legbar
