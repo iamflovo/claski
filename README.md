@@ -43,9 +43,9 @@ Jeder Push auf `main` baut die Seite, legt sie in den Zweig `gh-pages` und verö
 |---|---|
 | `pages.yml` | baut die Seite mit App-Manifest und Icons und legt sie in den Zweig `gh-pages` |
 | `validate.yml` | prüft bei jedem Pull Request, ob die Daten gültig sind |
-| `refresh.yml` | aktualisiert montags die GitHub-Sterne und öffnet dafür einen Pull Request |
+| `refresh.yml` | aktualisiert montags die GitHub-Sterne und veröffentlicht die Seite neu |
 
-Für `refresh.yml` muss unter **Settings → Actions → General** die Option *Allow GitHub Actions to create and approve pull requests* aktiv sein.
+`refresh.yml` schreibt die neuen Sterne direkt nach `main` und baut die Seite gleich neu. Du kannst ihn unter **Actions → Sterne aktualisieren → Run workflow** auch von Hand starten.
 
 ## Daten pflegen
 

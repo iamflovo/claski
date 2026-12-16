@@ -5,7 +5,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  pull-requests: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -14,20 +16,33 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/refresh-stars.mjs | tee refresh.log
+      - name: Sterne von GitHub holen
+        run: node scripts/refresh-stars.mjs | tee refresh.log
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: npm run validate
-      - name: Pull Request öffnen, falls sich etwas geändert hat
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Änderungen speichern
+        id: commit
         run: |
-          if git diff --quiet data/skills.json; then echo "Keine Änderungen"; exit 0; fi
-          branch="refresh/$(date +%F)"
+          if git diff --quiet data/skills.json; then echo "Keine Änderungen"; echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           git config user.name "claski-bot"
           git config user.email "claski-bot@users.noreply.github.com"
-          git checkout -b "$branch"
           git add data/skills.json
-          git commit -m "Sterne aktualisiert"
-          git push origin "$branch"
-          gh pr create --title "Sterne aktualisiert ($(date +%F))" --body "Automatisch erzeugt von scripts/refresh-stars.mjs. Geändert werden nur die Sterne. Bitte Hinweise (archiviert, umbenannt) im Log prüfen: $(tr '\n' ' ' < refresh.log | cut -c1-900)"
+          git commit -m "Sterne aktualisiert ($(date +%F))" -m "$(head -c 3000 refresh.log)"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Seite neu bauen
+        if: steps.commit.outputs.changed == 'true'
+        run: npm run build:pages
+        env:
+          REPO_URL: https://github.com/${{ github.repository }}
+      - name: Seite veröffentlichen
+        if: steps.commit.outputs.changed == 'true'
+        run: |
+          cd dist
+          git init -q -b gh-pages
+          git config user.name "claski-bot"
+          git config user.email "claski-bot@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Seite nach Sterne-Aktualisierung"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages
