@@ -19,7 +19,7 @@ var ZW={
  extra:{t:'Sonstiges',h:210,k:'',f:'Etwas Besonderes',s:'Randgebiete'}
 };
 var ORDER=['mods','dev','design','marketing','texte','social','video','skills','recherche','security','visual','office','extra'];
-var SIGT={aufsteiger:'Aufsteiger',meistgenutzt:'Meistgenutzt',neu:'Neu',kommend:'Kommend'};
+var SIGT={aufsteiger:'Aufsteiger',meistgenutzt:'Meistgenutzt',neu:'Neu',kommend:'Im Kommen'};
 var SIGC={aufsteiger:'up',meistgenutzt:'top',neu:'new',kommend:'soon'};
 var TYPE_INFO={skill:'Ein einzelner Skill: eine Anleitung, die Claude bei passenden Aufgaben von selbst nutzt.',sammlung:'Eine Sammlung: viele Skills in einem Paket. Du kannst meist nur die installieren, die du brauchst.',plugin:'Ein Plugin: ein Paket aus Skills, Befehlen und manchmal Automatik, das in Claude Code installiert wird.',mod:'Eine Mod: ein Plugin für Claude Code, das die Oberfläche oder das Verhalten ändert, etwa Anzeigen über dem Eingabefeld oder Seitenbereiche. Mods laufen mit deinen Rechten, also vorher lesen.',theme:'Ein Theme: eine Mod, die Farben und einen (oft bewegten) Hintergrund der Claude-Code-Desktop-App ändert.',werkzeug:'Ein Werkzeug: ein eigenes Programm oder eine App, kein Skill im engeren Sinn. Hier nur als Randfall aufgeführt.'};
 var TYPT={skill:'Skill',sammlung:'Sammlung',plugin:'Plugin',werkzeug:'Werkzeug',mod:'Mod',theme:'Theme'};
@@ -255,7 +255,7 @@ function aic(e,size){var z=e.zwecke?e.zwecke[0]:e;var hh=ZW[z].h;return h('span'
 var CHEV='M9 6l6 6-6 6';
 function lt(t,sub,right){return h('div',{class:'lt'},h('div',null,sub?h('p',{class:'lt-s',text:sub}):null,h('h2',{text:t})),right||null)}
 function shelfHead(t,sub,act){return h('div',{class:'shh'},h('div',null,h('h3',{text:t}),sub?h('p',{text:sub}):null),act?h('button',{class:'all',text:'Alle',onclick:act}):null)}
-function meta(e){var m=[TYPT[e.typ]];var st=fmtStars(e.stars);if(st)m.push(st.replace(' Sterne',' ★'));m.push(e.status==='gelesen'?'geprüft':'Rangliste');return m.join(' · ')}
+function meta(e){var m=[TYPT[e.typ]];var st=fmtStars(e.stars);if(st)m.push(st.replace(' Sterne',' ★'));m.push(e.status==='gelesen'?'README gelesen':'Rangliste');return m.join(' · ')}
 function row(e,opt){opt=opt||{};
   var r=h('button',{class:'row'+(opt.cls?' '+opt.cls:''),onclick:function(){openDrawer(e.id)},'aria-label':e.name+'. '+e.kurz},
     opt.rank?h('span',{class:'rank',text:String(opt.rank)}):null,aic(e,opt.size||52),
@@ -328,7 +328,7 @@ function renderStart(v){
   wrap.appendChild(shelfHead('Am beliebtesten','Nach GitHub-Sternen',function(){state.sort='stars';goList(null)}));
   wrap.appendChild(shelf(top,{rows:true,rank:true,sub:function(e){return fmtStars(e.stars)+' · '+ZW[e.zwecke[0]].t}}));
   var ups=F.filter(function(e){return e.signale.indexOf('aufsteiger')>=0}).sort(function(a,b){return ((b.wachstum||{}).wert||0)-((a.wachstum||{}).wert||0)}).slice(0,9);
-  if(ups.length){wrap.appendChild(shelfHead('Im Kommen','Schnell wachsend in den Ranglisten',function(){goList(null,'aufsteiger')}));wrap.appendChild(shelf(ups,{rows:true,sub:function(e){var g=e.wachstum;return g?'+'+g.wert.toLocaleString('de-DE')+' '+(g.einheit==='Stars'?'Sterne':'Forks')+' pro Woche':ZW[e.zwecke[0]].t}}))}
+  if(ups.length){wrap.appendChild(shelfHead('Aufsteiger','Wachsen gerade am schnellsten',function(){goList(null,'aufsteiger')}));wrap.appendChild(shelf(ups,{rows:true,sub:function(e){var g=e.wachstum;return g?'+'+g.wert.toLocaleString('de-DE')+' '+(g.einheit==='Stars'?'Sterne':'Forks')+' pro Woche':ZW[e.zwecke[0]].t}}))}
   /* Routen */
   wrap.appendChild(shelfHead('Routen','Fertige Abfolgen für ein Ziel',function(){setView('routen')}));
   var rr=h('div',{class:'rshelf'});
@@ -401,7 +401,7 @@ function drawDrawer(e){
   function cell(a,b,c){info.appendChild(h('div',null,h('span',{class:'i1',text:a}),h('b',{text:b}),h('span',{class:'i3',text:c})))}
   cell('Sterne',e.stars!=null?fmtStars(e.stars).replace(' Sterne',''):'–',e.stars!=null?'GitHub':'unbekannt');
   cell('Art',TYPT[e.typ],e.fokus?'im Fokus':'Randfall');
-  cell('Geprüft',e.status==='gelesen'?'README':'Liste',e.gelesen?fmtDate(e.gelesen):'nicht gelesen');
+  cell('Quelle',e.status==='gelesen'?'README':'Rangliste',e.status==='gelesen'?(e.gelesen?'gelesen '+fmtDate(e.gelesen):'gelesen'):'nicht selbst gelesen');
   cell('Einstieg',e.stufe==='einfach'?'App':'Code',e.stufe==='einfach'?'ohne Terminal':'mit Terminal');
   cell('Lizenz',e.lizenz||'–',e.lizenz?'Open Source':'nicht erfasst');
   var desc=h('p',{class:'pdesc',text:e.kurz});
@@ -415,6 +415,7 @@ function drawDrawer(e){
     if(e.kann.length){H('Was es kann');body.appendChild(h('ul',{class:'checks'},e.kann.map(function(x){return h('li',null,svgi('M5 12.5l4.5 4.5L19 7.5',18,2.4),h('span',{text:x}))})))}
     if(e.beispiel){H('Beispiel');body.appendChild(h('div',{class:'ex'},h('p',{text:e.beispiel}),h('small',{text:'Vorschlag von Claski, nicht aus der README.'})))}
     if(e.enthaelt&&e.enthaelt.length){H('Enthalten');var gg=h('div',{class:'group'});e.enthaelt.forEach(function(x){gg.appendChild(h('details',{class:'drow'},h('summary',null,h('span',{text:x.name}),svgi(CHEV,14,2.4)),h('p',{text:x.text})))});body.appendChild(gg)}
+    if(e.mehr.length){body.appendChild(h('h4',{class:'more-h',text:'Mehr erfahren'}));var gm=h('div',{class:'group'});e.mehr.forEach(function(m){gm.appendChild(h('details',{class:'drow'},h('summary',null,h('span',{text:m.titel}),svgi(CHEV,14,2.4)),h('p',{text:m.text})))});body.appendChild(gm)}
     if(!e.fokus&&e.grund)body.appendChild(h('div',{class:'note',text:e.grund}));
   }else if(dtab===1){
     body.appendChild(h('blockquote',{class:'idea',text:e.idee}));
@@ -430,10 +431,9 @@ function drawDrawer(e){
     fr('Sterne',fmtStars(e.stars)||'unbekannt');
     if(e.wachstum)fr('Zuwachs','+'+e.wachstum.wert.toLocaleString('de-DE')+' '+e.wachstum.einheit+' pro Woche');
     fr('Signale',e.signale.map(function(x){return SIGT[x]}).join(', '));fr('Lizenz',e.lizenz||'nicht erfasst');fr('Version',fmtDate(e.release));
-    fr('Geprüft',e.status==='gelesen'?'README gelesen'+(e.gelesen?' am '+fmtDate(e.gelesen):''):'nur aus Ranglisten');
+    fr('Quelle',e.status==='gelesen'?'README gelesen'+(e.gelesen?' am '+fmtDate(e.gelesen):''):'nur aus Ranglisten, README nicht selbst gelesen');
     body.appendChild(gg2);
     if(e.hinweise.length){H('Vorsicht');e.hinweise.forEach(function(x){body.appendChild(h('div',{class:'note',text:x}))})}
-    if(e.mehr.length){H('Mehr');var gg3=h('div',{class:'group'});e.mehr.forEach(function(m){gg3.appendChild(h('details',{class:'drow'},h('summary',null,h('span',{text:m.titel}),svgi(CHEV,14,2.4)),h('p',{text:m.text})))});body.appendChild(gg3)}
     body.appendChild(h('p',{class:'fine',text:'Zahlen sind Momentaufnahmen und ändern sich laufend.'}));
   }
   var sc=h('div',{class:'dscroll'},head,info,desc,tabs,body);

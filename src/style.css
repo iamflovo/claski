@@ -449,3 +449,11 @@ main:focus{outline:none}
 .m-node:focus{outline:none}.m-node:focus-visible .m-orb{stroke:#F2A93B;stroke-width:4}
 .m-focus .m-edge.hi{stroke-opacity:.75;stroke-width:2;stroke-dasharray:6 7;animation:flow 1.2s linear infinite}
 @media(max-width:820px){.atlas .legend{display:none}}
+.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.rsec{min-width:0}
+@media(max-width:820px){.rgrid{grid-template-columns:minmax(0,1fr)}}
+.page,.group,.shelf,.tiles>*{min-width:0}
+.rows2{grid-template-columns:repeat(2,minmax(0,1fr))}.cols3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1050px) and (min-width:821px){.cols3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.rows2,.cols3{grid-template-columns:minmax(0,1fr)}}
+.row>*{min-width:0}.row .aic,.row .chev,.row .get,.row .rank{flex:none}
+.more-h{margin-top:28px!important}
