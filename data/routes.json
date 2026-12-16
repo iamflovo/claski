@@ -1,0 +1,251 @@
+{
+ "routen": [
+  {
+   "id": "claude-aufpimpen",
+   "titel": "Claude Code aufpimpen",
+   "ziel": "Eigener Look und mehr Überblick mit Mods und Themes.",
+   "schritte": [
+    {
+     "skill": "theme-examples",
+     "hinweis": "Einstieg: 38 offizielle Szenen ausprobieren."
+    },
+    {
+     "skill": "claude-mods-madeline",
+     "hinweis": "Eigene Markenfarbe, auch in der Handy-App."
+    },
+    {
+     "skill": "claude-mods-zovaris",
+     "hinweis": "Mod-Manager und Kontingent-Anzeige."
+    },
+    {
+     "skill": "desktop-statusline",
+     "hinweis": "Limits und Kosten immer im Blick."
+    },
+    {
+     "skill": "claude-code-mods-hamzafer",
+     "hinweis": "Schutz vor rm -rf und API-Schlüsseln im Code."
+    }
+   ]
+  },
+  {
+   "id": "shop-marketing",
+   "titel": "Onlineshop & Marketing",
+   "ziel": "Einen Shop sichtbarer machen und Texte verbessern.",
+   "schritte": [
+    {
+     "skill": "claude-seo",
+     "hinweis": "Zuerst den Ist-Zustand: ein SEO-Audit zeigt, wo es hakt."
+    },
+    {
+     "skill": "boring-marketing-skills",
+     "hinweis": "Für lokale Läden: Google-Profil, Bewertungen, Seiten pro Ort."
+    },
+    {
+     "skill": "marketingskills",
+     "hinweis": "Dann die Texte, Anzeigen und E-Mails Stück für Stück verbessern."
+    },
+    {
+     "skill": "last30days",
+     "hinweis": "Mit frischen Themen aus Foren und Netzwerken füttern."
+    },
+    {
+     "skill": "humanizer",
+     "hinweis": "Entwürfe vom KI-Ton befreien."
+    },
+    {
+     "skill": "social-media-research-skills",
+     "hinweis": "Schauen, was bei der Konkurrenz Resonanz bekommt."
+    }
+   ]
+  },
+  {
+   "id": "linkedin-social",
+   "titel": "LinkedIn & Social Media",
+   "ziel": "Regelmäßig Beiträge schreiben, die nach dir klingen.",
+   "schritte": [
+    {
+     "skill": "charlie947-social-media-skills",
+     "hinweis": "Erst die eigene Stimme festhalten, dann Posts entwerfen."
+    },
+    {
+     "skill": "linkedin-skills",
+     "hinweis": "LinkedIn-spezifisch: Posts, Kommentare, Profil."
+    },
+    {
+     "skill": "stop-slop",
+     "hinweis": "Floskeln streichen."
+    },
+    {
+     "skill": "humanizer",
+     "hinweis": "Den Ton menschlicher machen."
+    },
+    {
+     "skill": "last30days",
+     "hinweis": "Themen finden, über die gerade gesprochen wird."
+    }
+   ]
+  },
+  {
+   "id": "website-ohne-ki-look",
+   "titel": "Website ohne KI-Look",
+   "ziel": "Seiten, die nicht nach Standardvorlage aussehen.",
+   "schritte": [
+    {
+     "skill": "hallmark",
+     "hinweis": "Material und Richtung festlegen, Ergebnis im Browser prüfen."
+    },
+    {
+     "skill": "unslop-anything",
+     "hinweis": "Bestehende Seite oder App gezielt entschlacken."
+    },
+    {
+     "skill": "taste-skill",
+     "hinweis": "Geschäft verstehen, dann gestalten."
+    },
+    {
+     "skill": "impeccable",
+     "hinweis": "Feinschliff mit klaren Befehlen."
+    },
+    {
+     "skill": "ui-ux-pro-max",
+     "hinweis": "Design-System mit Farben, Schriften, Mustern."
+    },
+    {
+     "skill": "frontend-slides",
+     "hinweis": "Dasselbe Auge für Präsentationen."
+    }
+   ]
+  },
+  {
+   "id": "videos-ohne-kamera",
+   "titel": "Videos ohne Kamera",
+   "ziel": "Erklär- und Social-Videos aus Text und Code.",
+   "schritte": [
+    {
+     "skill": "rea-video",
+     "hinweis": "Erst ein gutes Vorbild-Video zerlegen."
+    },
+    {
+     "skill": "stickman-video-director",
+     "hinweis": "Einfachster Einstieg: Strichmännchen-Video aus Text."
+    },
+    {
+     "skill": "hyperframes",
+     "hinweis": "Videos aus HTML, wiederholbar."
+    },
+    {
+     "skill": "remotion-dev-skills",
+     "hinweis": "Videos als React-Code für Varianten."
+    },
+    {
+     "skill": "openfilm",
+     "hinweis": "Schnitt mit Agent-Hilfe."
+    },
+    {
+     "skill": "lemo-opuscar",
+     "hinweis": "Filme im gewählten Filmstil."
+    }
+   ]
+  },
+  {
+   "id": "sauber-programmieren",
+   "titel": "Sauber programmieren",
+   "ziel": "Mit KI Software bauen, ohne dass sie ausufert.",
+   "schritte": [
+    {
+     "skill": "andrej-karpathy-skills",
+     "hinweis": "Grundregeln: nachdenken, klein halten."
+    },
+    {
+     "skill": "superpowers",
+     "hinweis": "Feste Reihenfolge: planen, testen, bauen."
+    },
+    {
+     "skill": "mattpocock-skills",
+     "hinweis": "Alltags-Werkzeuge wie grill-me."
+    },
+    {
+     "skill": "agent-skills",
+     "hinweis": "Der ganze Zyklus mit Qualitätstoren."
+    },
+    {
+     "skill": "vercel-agent-skills",
+     "hinweis": "Regeln für React und Web-Design."
+    },
+    {
+     "skill": "vibesec-skill",
+     "hinweis": "Zum Schluss auf Sicherheit prüfen."
+    }
+   ]
+  },
+  {
+   "id": "dokumente-praesentationen",
+   "titel": "Dokumente & Präsentationen",
+   "ziel": "Office-Dateien, Folien und Diagramme erzeugen.",
+   "schritte": [
+    {
+     "skill": "anthropics-skills",
+     "hinweis": "Offizielle Skills für Word, Excel, PowerPoint und PDF."
+    },
+    {
+     "skill": "frontend-slides",
+     "hinweis": "Präsentationen als HTML."
+    },
+    {
+     "skill": "visual-explainer",
+     "hinweis": "Pläne als Seite statt Textwand."
+    },
+    {
+     "skill": "diagram-design",
+     "hinweis": "Diagramme im Markenstil."
+    },
+    {
+     "skill": "archify",
+     "hinweis": "Interaktive Architekturbilder."
+    }
+   ]
+  },
+  {
+   "id": "eigene-skills",
+   "titel": "Eigene Skills bauen",
+   "ziel": "Das eigene Wissen als Skill festhalten und prüfen.",
+   "schritte": [
+    {
+     "skill": "find-skills",
+     "hinweis": "Zuerst schauen, ob es das schon gibt."
+    },
+    {
+     "skill": "anthropics-skills",
+     "hinweis": "Der skill-creator zeigt den Aufbau."
+    },
+    {
+     "skill": "skill-seekers",
+     "hinweis": "Aus Doku und Repos Skills erzeugen."
+    },
+    {
+     "skill": "skillcompass",
+     "hinweis": "Das Ergebnis bewerten."
+    }
+   ]
+  },
+  {
+   "id": "sicherheit",
+   "titel": "Sicherheit",
+   "ziel": "Code und eigene Systeme prüfen.",
+   "schritte": [
+    {
+     "skill": "vibesec-skill",
+     "hinweis": "Typische Lücken beim Bauen vermeiden."
+    },
+    {
+     "skill": "trailofbits-skills",
+     "hinweis": "Profi-Methoden zur Analyse."
+    },
+    {
+     "skill": "claude-bughunter",
+     "hinweis": "Nur für Ziele mit schriftlicher Erlaubnis."
+    }
+   ]
+  }
+ ]
+}

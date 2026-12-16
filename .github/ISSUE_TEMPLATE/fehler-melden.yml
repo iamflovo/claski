@@ -1,0 +1,17 @@
+name: Fehler melden
+description: Etwas funktioniert nicht oder eine Angabe stimmt nicht
+title: "Fehler: "
+labels: ["fehler"]
+body:
+  - type: textarea
+    id: was
+    attributes:
+      label: Was ist passiert?
+      description: Was hast du erwartet, was ist stattdessen passiert? Bei falschen Angaben bitte den Eintrag nennen.
+    validations:
+      required: true
+  - type: input
+    id: geraet
+    attributes:
+      label: Gerät und Browser
+      placeholder: z. B. iPhone 16, Safari

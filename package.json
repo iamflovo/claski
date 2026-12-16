@@ -1,0 +1,17 @@
+{
+  "name": "claski",
+  "version": "1.0.0",
+  "description": "Claski: Claude-Skills, Plugins, Mods und Themes im Überblick. Eine eigenständige HTML-App aus Daten, die du selbst pflegen kannst.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/validate.mjs && node scripts/build.mjs",
+    "build:pages": "node scripts/validate.mjs && PAGES=1 node scripts/build.mjs",
+    "refresh": "node scripts/refresh-stars.mjs",
+    "refresh:dry": "node scripts/refresh-stars.mjs --dry",
+    "serve": "npx --yes http-server dist -p 8080 -c-1"
+  }
+}

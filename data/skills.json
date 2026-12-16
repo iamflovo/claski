@@ -1,0 +1,3567 @@
+{
+ "stand": "2026-12-16",
+ "skills": [
+  {
+   "id": "claude-seo",
+   "name": "claude-seo",
+   "repo": "AgriciDaniel/claude-seo",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "marketing"
+   ],
+   "signale": [
+    "kommend"
+   ],
+   "kurz": "SEO-Audits für ganze Websites mit parallelen Subagenten und einem Gesundheitswert von 0 bis 100.",
+   "idee": "Eine SEO-Prüfung soll nicht aus zehn getrennten Werkzeugen bestehen. Ein Befehl startet mehrere Prüfer gleichzeitig und fasst alles zu einem Wert und einer Aufgabenliste zusammen.",
+   "erklaerung": "Mit /seo audit prüft der Skill eine ganze Website technisch und inhaltlich. Er erkennt, ob es ein Onlineshop, eine lokale Seite oder ein Verlag ist, und passt die Prüfung an. Dazu kommen Schema-Markup, Sitemaps und die Optimierung für KI-Suche.",
+   "gutFuer": "Den Onlineshop auf SEO-Schwächen prüfen und eine priorisierte To-do-Liste bekommen.",
+   "kann": [
+    "/seo audit: ganze Website prüfen, mit Gesundheitswert 0 bis 100 und Maßnahmenplan",
+    "Schema-Markup und Sitemap erzeugen",
+    "Seite für KI-Suche optimieren (GEO)",
+    "Erkennt E-Commerce-Seiten und passt die Prüfung an"
+   ],
+   "beispiel": "/seo audit https://www.beispiel-shop.de",
+   "braucht": "Claude Code, Python 3.10 oder neuer",
+   "installation": [
+    "/plugin marketplace add AgriciDaniel/claude-seo",
+    "/plugin install claude-seo@agricidaniel-claude-seo",
+    "/seo setup"
+   ],
+   "mehr": [
+    {
+     "titel": "Was es kann",
+     "text": "Mit /seo audit prüft es eine Website technisch und inhaltlich und liefert einen priorisierten Maßnahmenplan. Dazu kommen Befehle für Schema-Markup, Sitemaps und die Optimierung für KI-Suche (GEO). Der Skill erkennt den Seitentyp, zum Beispiel E-Commerce, lokal oder Verlag, und passt die Prüfung an."
+    },
+    {
+     "titel": "Erweiterungen",
+     "text": "Mit der optionalen DataForSEO-Erweiterung nutzen die Befehle echte Suchergebnis-, Backlink- und Keyword-Daten. Dafür braucht man ein DataForSEO-Konto."
+    },
+    {
+     "titel": "Voraussetzungen",
+     "text": "Python 3.10 oder neuer. Der Schritt /seo setup legt eine eigene Python-Umgebung an, es werden keine globalen Pakete installiert."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Die README warnt selbst vor Einzeilern mit curl oder irm und empfiehlt den Plugin-Weg oder git clone. Lies Installationsskripte vorher. Version 2.2.4, Lizenz MIT. Es gibt eine öffentliche und eine private Community-Variante mit Frühzugang."
+    }
+   ],
+   "stars": 35,
+   "wachstum": null,
+   "release": null,
+   "lizenz": "MIT",
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "terminal"
+  },
+  {
+   "id": "logo-design-skill",
+   "name": "logo-design-skill",
+   "repo": "kaankiziltug/logo-design-skill",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "design",
+    "marketing"
+   ],
+   "signale": [
+    "kommend"
+   ],
+   "kurz": "Macht Claude zum Identity-Designer: vom Briefing bis zu fertigen SVG-Logos und Markenregeln.",
+   "idee": "Gute Logos entstehen aus Auswahl, nicht aus dem ersten Wurf. Der Skill arbeitet wie ein Designer: viele Ideen, ein Stopp zur Entscheidung, dann die Ausarbeitung.",
+   "erklaerung": "Aus deinem Briefing entstehen 8 bis 12 Logo-Konzepte, drei davon als SVG. Erst wenn du eines wählst, baut der Skill das komplette Paket mit Favicon, App-Icon und Web-Manifest. Zwischendurch testet er das Logo auf 16 Pixel und in nur einer Farbe.",
+   "gutFuer": "Logo, Favicon und App-Icon von der Idee bis zur fertigen SVG-Datei entwerfen.",
+   "kann": [
+    "8 bis 12 Logo-Konzepte aus einem Briefing, drei davon als SVG",
+    "Checkpoint: erst nach deiner Wahl entsteht das komplette Kit",
+    "Test auf 16 Pixel und in einer Farbe",
+    "Export als PNG, Favicon, App-Icon und Web-Manifest"
+   ],
+   "beispiel": "Entwirf ein Logo für einen Fahrradladen: freundlich, sportlich, auch als kleines Icon gut erkennbar.",
+   "braucht": "Claude.ai (ZIP hochladen) oder Claude Code; für PNG-Export ein Renderer wie cairosvg",
+   "installation": [
+    "/plugin marketplace add kaankiziltug/logo-design-skill",
+    "/plugin install logo-design@logo-design-skill"
+   ],
+   "mehr": [
+    {
+     "titel": "Ablauf",
+     "text": "Briefing, Recherche in einer Referenzbibliothek, dann 8 bis 12 Konzepte, davon drei als SVG. Danach folgt ein Checkpoint: Der Skill zeigt die Konzepte mit Empfehlung und produziert laut README nichts weiter, bis du eine Richtung wählst. Erst dann entsteht das komplette Kit."
+    },
+    {
+     "titel": "Was dabei ist",
+     "text": "Über 1.400 echte SVG-Logos als Referenz (nur zum Studium), Python-Werkzeuge zur Prüfung von SVGs, Testblätter etwa für 16-Pixel-Größe und Einfarbigkeit, Präsentationsboards mit Mockups sowie Export von PNG, Favicons, App-Icons und Web-Manifest."
+    },
+    {
+     "titel": "Einrichten",
+     "text": "Claude Code über den Plugin-Marktplatz, oder in Claude.ai und der Desktop-App die ZIP aus den Releases unter Settings, Capabilities, Skills hochladen. Bei Größenproblemen gibt es eine Lite-ZIP."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Arbeitet am besten mit einem Modell, das Bilder ansehen kann, weil es seine Entwürfe als PNG rendert und prüft. Für PNG- und ICO-Export braucht es einen Renderer wie cairosvg oder Inkscape. Die Referenz-Logos sind Marken ihrer Inhaber und nicht von der MIT-Lizenz abgedeckt."
+    }
+   ],
+   "stars": 8.9,
+   "wachstum": {
+    "wert": 553,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
+   "release": null,
+   "lizenz": "MIT",
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "einfach"
+  },
+  {
+   "id": "remotion-dev-skills",
+   "name": "remotion-dev/skills",
+   "repo": "remotion-dev/skills",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "video",
+    "dev"
+   ],
+   "signale": [
+    "kommend"
+   ],
+   "kurz": "Offizielle Skills des Remotion-Teams, damit Claude Videos als React-Code baut.",
+   "idee": "Wenn ein Video aus Code besteht, lässt es sich per Text ändern und beliebig oft neu erzeugen. Das Remotion-Team zeigt Claude dafür den offiziellen Weg.",
+   "erklaerung": "Der Skill bringt Claude bei, Remotion-Projekte aufzusetzen und Videos als React-Code zu schreiben, mit Animationen, Szenen, Untertiteln und Audio. Wer ein Produktvideo in zehn Varianten braucht, ändert den Text und rendert neu.",
+   "gutFuer": "Produkt- und Social-Videos bauen, die sich per Text neu erzeugen lassen.",
+   "kann": [
+    "Remotion-Projekt aufsetzen und Videos als React-Code schreiben",
+    "Animationen, Szenenabfolge, Untertitel und Audio",
+    "GIFs, Lottie, 3D, Diagramme und Effekte"
+   ],
+   "beispiel": "Baue ein 15-Sekunden-Video für Instagram mit dem Titel „Neu im Shop“ und animierten Untertiteln.",
+   "braucht": "Node und ein Remotion-Projekt. Für Firmen die Remotion-Lizenz prüfen",
+   "installation": [
+    "claude plugin marketplace add remotion-dev/claude-code-plugin",
+    "claude plugin install remotion@remotion"
+   ],
+   "mehr": [
+    {
+     "titel": "Was es kann",
+     "text": "Bringt Claude Best Practices für Remotion bei: Projekt aufsetzen, Animationen mit interpolate und spring, Szenen ablaufen lassen, Untertitel, Audio, GIFs, Lottie, 3D, Diagramme und Effekte."
+    },
+    {
+     "titel": "Wofür",
+     "text": "Videos, die sich wie Code verhalten: Man ändert den Text oder die Zahlen und rendert neu. Praktisch für wiederkehrende Produktvideos oder Social-Clips."
+    },
+    {
+     "titel": "Einrichten",
+     "text": "Entweder über das offizielle Claude-Code-Plugin (siehe oben) oder mit npx skills add remotion-dev/skills. In einem Remotion-Projekt geht auch npx remotion skills add."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Remotion selbst hat eine besondere Lizenz. Firmen können für kommerzielle Nutzung eine Lizenz brauchen. Prüfe remotion.dev/license, bevor ihr es im Betrieb einsetzt. Der Skill läuft sonst nur sinnvoll mit Node und einem Remotion-Projekt."
+    }
+   ],
+   "stars": 9,
+   "wachstum": null,
+   "release": null,
+   "lizenz": null,
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "terminal"
+  },
+  {
+   "id": "openfilm",
+   "name": "openfilm",
+   "repo": "openfilm/openfilm",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "video"
+   ],
+   "signale": [
+    "kommend"
+   ],
+   "kurz": "Open-Source-Videoagent: Der Agent sucht Material, schreibt Shots und schneidet sie zusammen.",
+   "idee": "Ein Agent als Cutter: Er besorgt Material, schreibt Shots und schneidet. Du korrigierst wie in einem Editor, nur eben per Text.",
+   "erklaerung": "OpenFilm ist ein Open-Source-Videoagent mit Desktop-App für Mac und Windows. Du markierst Clips oder Untertitel im Schnitt und sagst, was anders sein soll. Am Ende exportierst du für Final Cut, Premiere oder DaVinci.",
+   "gutFuer": "Videos von einem Agenten schneiden lassen und von Hand nachbessern.",
+   "kann": [
+    "Agent besorgt Material, Musik und Stimmen und schneidet die Shots",
+    "Clips oder Untertitel markieren und Änderung per Text wünschen",
+    "Schnitt, Farbkorrektur, Hintergrund entfernen, Export für Final Cut, Premiere oder DaVinci"
+   ],
+   "beispiel": "Schneide aus diesen drei Clips ein 30-Sekunden-Video mit ruhiger Musik und Untertiteln.",
+   "braucht": "Desktop-App für Mac und Windows, oder Skill mit Node 22.2 oder neuer und ffmpeg",
+   "installation": [
+    "npx skills add openfilm/openfilm"
+   ],
+   "mehr": [
+    {
+     "titel": "Was es kann",
+     "text": "Aus jedem Coding-Agenten wird ein Videoagent. Er besorgt Material, Musik und Stimmen, schreibt die Shots und schneidet sie, während du zusiehst. Du kannst Clips, Untertitelzeilen oder Bildausschnitte markieren und dazu einen Änderungswunsch schreiben."
+    },
+    {
+     "titel": "Editoren",
+     "text": "Vier Ansichten: Screening, Edit mit Timeline und Export für Final Cut, Premiere oder DaVinci Resolve, ein Canvas als Planungsboard und Color für die Farbkorrektur."
+    },
+    {
+     "titel": "So funktioniert es",
+     "text": "Ein Film ist ein Ordner mit einer film.html. Jeder Shot ist eine Webseite, die für jeden Zeitpunkt dasselbe Bild erzeugt. Von Hand gemachte Änderungen bleiben erhalten, auch wenn der Agent den Code neu schreibt."
+    },
+    {
+     "titel": "Einrichten",
+     "text": "Entweder die Desktop-App aus den Releases (bringt einen eigenen Agenten mit) oder der Skill im eigenen Agenten. Die Skill-Variante braucht Node 22.2 oder neuer und ffmpeg."
+    }
+   ],
+   "stars": 10.6,
+   "wachstum": {
+    "wert": 402,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
+   "release": null,
+   "lizenz": "MIT",
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "einfach"
+  },
+  {
+   "id": "visual-explainer",
+   "name": "visual-explainer",
+   "repo": "nicobailon/visual-explainer",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "visual"
+   ],
+   "signale": [
+    "kommend"
+   ],
+   "kurz": "Verwandelt lange Terminal-Ausgaben, Pläne und Tabellen in übersichtliche HTML-Seiten.",
+   "idee": "Lange Terminal-Ausgaben liest niemand gern. Dieselben Informationen als Seite mit Diagramm und Tabelle werden verständlich.",
+   "erklaerung": "Der Skill verwandelt Pläne, Auswertungen und Tabellen in HTML-Seiten. Befehle wie /generate-slides, /diff-review, /plan-review und /fact-check decken Präsentationen, Prüfungen und Faktenchecks gegen den Code ab. Tabellen ab vier Zeilen werden automatisch als Seite ausgegeben.",
+   "gutFuer": "Lange Auswertungen, Pläne und Tabellen als übersichtliche Seite oder Präsentation.",
+   "kann": [
+    "/generate-slides: eine Präsentation als Seite",
+    "/diff-review und /plan-review: Änderungen und Pläne visuell prüfen",
+    "/fact-check: ein Dokument gegen den echten Code prüfen",
+    "Tabellen ab 4 Zeilen automatisch als HTML-Seite"
+   ],
+   "beispiel": "/generate-slides Fasse unser Quartalsergebnis in fünf Folien zusammen.",
+   "braucht": "Claude Code (Plugin)",
+   "installation": [
+    "/plugin marketplace add nicobailon/visual-explainer",
+    "/plugin install visual-explainer@visual-explainer-marketplace"
+   ],
+   "mehr": [
+    {
+     "titel": "Was es kann",
+     "text": "Statt einer langen Textwüste im Terminal erzeugt Claude eine eigenständige HTML-Seite mit Diagrammen und Tabellen, inklusive Hell- und Dunkelmodus und interaktiven Mermaid-Diagrammen mit Zoom. Tabellen ab vier Zeilen oder drei Spalten werden automatisch zur Seite."
+    },
+    {
+     "titel": "Befehle",
+     "text": "Unter anderem /generate-slides für eine Präsentation, /diff-review für Code-Änderungen, /plan-review, /project-recap als Gedächtnisstütze beim Zurückkehren in ein Projekt und /fact-check. Unter Claude Code heißen sie /visual-explainer:diff-review und so weiter."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Braucht keinen Build-Schritt, nur einen Browser. Die meisten Befehle sind auf Entwickler-Aufgaben ausgelegt. Für dich interessant sind vor allem die Slides und die aufbereiteten Tabellen."
+    }
+   ],
+   "stars": 11.2,
+   "wachstum": null,
+   "release": null,
+   "lizenz": "MIT",
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "terminal"
+  },
+  {
+   "id": "phonebox",
+   "name": "phonebox",
+   "repo": "ersinkoc/phonebox",
+   "url": null,
+   "typ": "werkzeug",
+   "fokus": false,
+   "zwecke": [
+    "extra"
+   ],
+   "signale": [
+    "kommend"
+   ],
+   "kurz": "Macht ein altes Android-Handy zum Zusatzdisplay mit Systemwerten, KI-Sitzungen und Touch-Tasten.",
+   "idee": "Aus einem alten Handy wird ein Zusatzdisplay, das zeigt, was Computer und KI gerade tun.",
+   "erklaerung": "Das Handy zeigt CPU, GPU, RAM und Netzwerk des Computers sowie Status und Kontingent von Claude Code und Codex. Dazu gibt es Touch-Tasten für Apps, Makros, Audio und OBS, außerdem Uhr, Wetter, Kalender, Notizen und Timer. Eine Android-App mit Desktop-Agent, kein Skill im engeren Sinn.",
+   "gutFuer": "Ein altes Handy als Zusatzdisplay am Schreibtisch nutzen.",
+   "kann": [
+    "Handy zeigt CPU, GPU, RAM und Netzwerk des Computers",
+    "Status und Kontingent von Claude Code, Codex und anderen",
+    "Touch-Tasten für Apps, Makros, Audio und OBS",
+    "Uhr, Wetter, Kalender, Notizen und Timer"
+   ],
+   "beispiel": null,
+   "braucht": "Android 5 oder neuer, Desktop-Agent für Windows, Linux oder macOS, USB oder WLAN",
+   "installation": [],
+   "mehr": [
+    {
+     "titel": "Was es kann",
+     "text": "Das Handy zeigt PC-Werte wie CPU, GPU und RAM, den Status von KI-Coding-Sitzungen (Claude Code, Codex, OpenCode, Cursor), Kontingente und Burn-Rate für Claude und andere, GitHub-Reviews und CI-Status. Dazu kommen Musik, Uhren, Wetter, Kalender, Notizen, Timer und Touch-Steuerungen für Apps, Makros, Audio und OBS."
+    },
+    {
+     "titel": "Layout",
+     "text": "Du baust die Oberfläche in einem Editor im Browser mit Live-Vorschau. Die Zahl der Widgets nennt die README mit 124 und mit 155, die Angaben widersprechen sich."
+    },
+    {
+     "titel": "Voraussetzungen",
+     "text": "Android 5.0 oder neuer, ein Desktop-Agent für Windows, Linux oder macOS und ein USB-Kabel mit USB-Debugging oder WLAN-Kopplung per QR-Code."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Die Installation läuft über ein Setup-Skript, das du vorher lesen solltest. Die Windows-Programme sind laut README nicht signiert, SmartScreen kann also warnen. Die iOS-Begleit-App ist experimentell."
+    }
+   ],
+   "stars": 14.5,
+   "wachstum": {
+    "wert": 3553,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
+   "release": null,
+   "lizenz": "MIT",
+   "status": "rangliste",
+   "hinweise": [
+    "Setup-Skript vor der Ausführung lesen, Windows-Programme nicht signiert"
+   ],
+   "gelesen": null,
+   "grund": "Eine Handy-App, kein Skill.",
+   "stufe": "einfach"
+  },
+  {
+   "id": "lemo-opuscar",
+   "name": "lemo-opuscar",
+   "repo": "lemomo-ai/lemo-opuscar",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "video",
+    "design"
+   ],
+   "signale": [
+    "kommend"
+   ],
+   "kurz": "Werkzeugkasten mit 99 Filmstilen, die im Code gebaut sind, auch mit eigenen Stilen erweiterbar.",
+   "idee": "Ein Filmstil ist eine Anleitung. Wenn Claude sie genau kennt, kann es den ganzen Film bauen, ganz ohne Videomodell.",
+   "erklaerung": "Du wählst einen von 99 Filmstilen und beschreibst die Geschichte in einem Satz. Claude baut den Film bildweise mit Canvas und WebGL, mit Musik aus freien Sample-Bibliotheken und Sprachausgabe. Ein Film dauert 30 bis 60 Minuten.",
+   "gutFuer": "Kurzfilme komplett per Code erzeugen lassen: Stil wählen, Geschichte vorgeben, Claude baut den Film.",
+   "kann": [
+    "99 Filmstile, jeder mit Stil-Prompt (STYLE.md) und Demofilm",
+    "Du beschreibst den Film in einem Satz, optional Länge, Sprecher, eigene Fotos oder Musik",
+    "Der Film entsteht per Canvas- und WebGL-Rendering, Musik aus freien Sample-Bibliotheken, Sprache per Text-to-Speech",
+    "Ausgabe standardmäßig 1920 mal 1080 bei 24 Bildern pro Sekunde",
+    "Eigene Stile lassen sich anlegen, sie werden bei Updates nicht überschrieben"
+   ],
+   "beispiel": "Mach einen Film im Stil Neon Tubes über die Geschichte des Fahrrads.",
+   "braucht": "Claude Code, Node 20+, ffmpeg 7+ und Python 3.11+. Ein Film dauert 30 bis 60 Minuten und braucht viele Token",
+   "installation": [
+    "claude plugin marketplace add lemomo-ai/lemo-opuscar",
+    "claude plugin install lemo-opuscar@lemolab",
+    "/lemo-opuscar:lemo-opuscar"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Es wird kein Videomodell und kein Stockmaterial genutzt. Empfohlen ist /effort high. Drei Stile (Manga Panels, Text Flash Cuts, Comic History Cartoon) brauchen einen Bildgenerator wie die Codex CLI. Auf Ubuntu 24.04 ist das mitgelieferte ffmpeg 6.1 zu alt."
+    },
+    {
+     "titel": "Lizenz",
+     "text": "Der Lizenztyp stand im gelesenen Teil der Seite nicht. Prüfe die Datei LICENSE im Repository, bevor du Filme kommerziell nutzt."
+    }
+   ],
+   "stars": 27.4,
+   "wachstum": {
+    "wert": 2934,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
+   "release": null,
+   "lizenz": null,
+   "status": "gelesen",
+   "hinweise": [],
+   "gelesen": "2026-12-09",
+   "stufe": "terminal"
+  },
+  {
+   "id": "rust-anything",
+   "name": "rust-anything",
+   "repo": "erkamyaman/rust-anything",
+   "url": null,
+   "typ": "werkzeug",
+   "fokus": false,
+   "zwecke": [
+    "dev"
+   ],
+   "signale": [
+    "kommend"
+   ],
+   "kurz": "Schreibt Apps schrittweise in Rust um und prüft jeden Schritt gegen das Original.",
+   "idee": "Große Umschreibungen scheitern, wenn man alles auf einmal will. Hier wird Stück für Stück portiert und jede Etappe gegen das Original geprüft.",
+   "erklaerung": "rust-anything setzt eine App in kleinen Schritten in Rust um. Das Gate prüft, ob ein Port abgeschlossen ist. Unterstützt sind elf Ausgangssprachen von TypeScript bis PowerShell. Ein Kommandozeilenwerkzeug für Entwickler, kein reiner Skill.",
+   "gutFuer": "Eine bestehende App Stück für Stück in Rust neu schreiben lassen. Nur für Entwickler.",
+   "kann": [
+    "Unterstützte Ausgangssprachen: TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin und PowerShell",
+    "rust-anything setup bindet das Tool in die Coding-Agenten ein",
+    "rust-anything go startet den Befehl deiner App für die Portierung",
+    "rust-anything gate muss bestehen, bevor ein Port als abgeschlossen gilt"
+   ],
+   "beispiel": null,
+   "braucht": "Claude Code, Codex, Cursor, Gemini CLI oder OpenCode, dazu npm oder Cargo. Die README nennt keine weiteren Voraussetzungen",
+   "installation": [
+    "npm i -g rust-anything",
+    "rust-anything setup"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Laut README wird jeder Schritt gegen das Original geprüft. Wie der Vergleich technisch läuft, steht nicht im gelesenen Text. Die Installationsschritte und Befehle für Agenten stehen in der Datei rustanything.ai/llms.txt, die ich nicht gelesen habe. Lizenz MIT oder Apache-2.0 nach Wahl. Ports und generierter Code in deinem Repository gehören dir."
+    }
+   ],
+   "stars": 15.5,
+   "wachstum": {
+    "wert": 2319,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
+   "release": null,
+   "lizenz": "MIT",
+   "status": "gelesen",
+   "hinweise": [],
+   "gelesen": "2026-11-27",
+   "grund": "Ein Entwicklungswerkzeug, kein Skill.",
+   "stufe": "terminal"
+  },
+  {
+   "id": "pixelfx",
+   "name": "pixelfx",
+   "repo": "patch-gg/pixelfx",
+   "url": null,
+   "typ": "sammlung",
+   "fokus": true,
+   "zwecke": [
+    "video",
+    "design"
+   ],
+   "signale": [
+    "kommend"
+   ],
+   "kurz": "244 Pixel-Art-Effekte aus Code, dazu ein Skill, mit dem Claude eigene Effekte baut.",
+   "idee": "Pixel-Art-Effekte sind kleine Programme. Wer 244 davon fertig hat, muss nicht jedes Feuer neu erfinden.",
+   "erklaerung": "244 Effekte in 21 Kategorien, jeder eine kleine JavaScript-Datei, in Browser-Spielen ohne Abhängigkeiten nutzbar. Für andere Engines exportierst du Sprite-Sheets. Der Skill pixelfx hilft Claude, passende Effekte zu finden oder neue zu bauen.",
+   "gutFuer": "Fertige Pixel-Art-Effekte wie Feuer, Explosionen und Magie für eigene Spiele, plus ein Skill für neue Effekte.",
+   "kann": [
+    "244 Effekte in 21 Kategorien, darunter Feuer, Explosionen, Eis, Blitz, Magie, Wetter, Oberfläche und Pickups",
+    "Jeder Effekt ist eine kleine JavaScript-Datei, ohne Abhängigkeiten in Browser-Spielen nutzbar (Canvas, Phaser, PixiJS und weitere)",
+    "Für andere Engines (Godot, Unity und weitere) Export als Sprite-Sheet mit PNG und JSON",
+    "Effekte lassen sich über eine Palette umfärben, ohne den Code zu ändern",
+    "Der Skill pixelfx hilft Claude, Effekte zu finden, zu exportieren und neue zu bauen"
+   ],
+   "beispiel": "Zeig mir alle Eis-Effekte und exportiere frost-nova als Sprite-Sheet.",
+   "braucht": "Für den Skill Claude Code. Die Effekte laufen im Browser ohne Abhängigkeiten, für Export vermutlich Node.js (Version nicht genannt)",
+   "installation": [
+    "/plugin marketplace add patch-gg/pixelfx",
+    "/plugin install pixelfx@pixelfx"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Lizenz MIT, laut README auch kommerziell nutzbar. Die Schrift Patch Pixel im Ordner gallery/fonts ist nicht von der MIT-Lizenz abgedeckt, Details stehen in NOTICE.md. Eigene Effekte legst du mit node tools/new.mjs an."
+    }
+   ],
+   "stars": 12,
+   "wachstum": {
+    "wert": 1284,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
+   "release": null,
+   "lizenz": "MIT",
+   "status": "gelesen",
+   "hinweise": [],
+   "gelesen": "2026-11-04",
+   "stufe": "terminal"
+  },
+  {
+   "id": "claude-trading-skills",
+   "name": "Claude Trading Skills",
+   "repo": "tradermonty/claude-trading-skills",
+   "url": null,
+   "typ": "sammlung",
+   "fokus": true,
+   "zwecke": [
+    "extra"
+   ],
+   "signale": [
+    "kommend"
+   ],
+   "kurz": "Skills für Anleger von tradermonty, in der letzten Woche stark gewachsen.",
+   "idee": "Marktanalyse folgt immer ähnlichen Schritten. Als Skills festgehalten, kann Claude sie jedes Mal gleich abarbeiten.",
+   "erklaerung": "Der Autor beschreibt das Paket als Claude-Code-Skills für Aktienanleger und Trader: Marktanalyse, Charting, Wirtschaftskalender, Screener und Strategien. Die genaue Skill-Liste habe ich nicht gelesen. Keine Anlageberatung.",
+   "gutFuer": "Aktienmarkt-Analyse mit Claude: Marktbild, Charts, Wirtschaftskalender, Screener. Keine Anlageberatung.",
+   "kann": [
+    "Skills für Marktanalyse, technisches Charting, Wirtschaftskalender, Screener und Entwicklung von Handelsstrategien",
+    "Beschreibung laut Autor: Claude-Code-Skills für Aktienanleger und Trader",
+    "In Python geschrieben"
+   ],
+   "beispiel": "Gib mir ein Marktbild für diese Woche und die wichtigsten Termine im Wirtschaftskalender.",
+   "braucht": "Claude Code",
+   "installation": [],
+   "mehr": [
+    {
+     "titel": "Was ich nicht klären konnte",
+     "text": "Die gelesene Autorenseite war eine gespeicherte Kopie vom September und zeigte dort 2,8k Stars und 643 Forks. Die Ranglisten nennen über 9k. Die genaue Skill-Liste habe ich nicht gelesen. Schau vor der Nutzung in die README."
+    },
+    {
+     "titel": "Wichtig",
+     "text": "Das ist keine Anlageberatung. Ich prüfe die inhaltliche Qualität der Analysen nicht. Verwandte Repos des Autors: finviz-mcp-server (Aktienscreening) und ein Beispiel-Agent auf Basis von Claude Managed Agents."
+    }
+   ],
+   "stars": 9.6,
+   "wachstum": {
+    "wert": 1200,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
+   "release": null,
+   "lizenz": null,
+   "status": "rangliste",
+   "hinweise": [
+    "Keine Anlageberatung"
+   ],
+   "gelesen": null,
+   "stufe": "terminal"
+  },
+  {
+   "id": "promptfoo-evals",
+   "name": "promptfoo-evals",
+   "repo": null,
+   "url": "https://github.com/promptfoo/promptfoo",
+   "typ": "werkzeug",
+   "fokus": false,
+   "zwecke": [
+    "dev"
+   ],
+   "signale": [
+    "kommend"
+   ],
+   "kurz": "Hilft Agenten, Testreihen für promptfoo zu bauen und zu pflegen, um Prompts systematisch zu prüfen.",
+   "idee": "Prompts sollte man testen wie Software: mit festen Testfällen und Vergleich.",
+   "erklaerung": "promptfoo ist ein eigenständiges Werkzeug zum Prüfen und Vergleichen von Prompts und Modellen, mit Red-Teaming. Einen Skill namens promptfoo-evals habe ich nicht bestätigen können, deshalb steht der Eintrag nur unter den Randfällen.",
+   "gutFuer": "Prompts und KI-Apps automatisch testen und vergleichen. Den Skill promptfoo-evals selbst konnte ich nicht bestätigen.",
+   "kann": [
+    "promptfoo (nicht der Skill): Evals zum Prüfen und Vergleichen von Prompts und Modellen mit automatischen Tests",
+    "Red-Teaming: KI-Apps auf Sicherheitslücken prüfen",
+    "Automatisierung in CI/CD und Code-Scanning für Pull Requests",
+    "Ablauf: promptfoo init, promptfoo eval, promptfoo view für die Ergebnisse im Browser"
+   ],
+   "beispiel": null,
+   "braucht": "Für promptfoo selbst Node.js oder Python und für die meisten Modelle einen API-Key",
+   "installation": [
+    "npx promptfoo@latest",
+    "npm install -g promptfoo"
+   ],
+   "mehr": [
+    {
+     "titel": "Was unklar ist",
+     "text": "Auf der gelesenen Seite stand kein Skill namens promptfoo-evals. Im Repository gibt es Ordner .claude und .claude-plugin, deren Inhalt ich nicht gesehen habe. Die Angaben hier gelten für promptfoo selbst, nicht für den Skill."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Lizenz MIT. Laut README gehört das Projekt inzwischen zu OpenAI und bleibt Open Source. Eher für Entwickler."
+    }
+   ],
+   "stars": 28,
+   "wachstum": null,
+   "release": null,
+   "lizenz": "MIT",
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "grund": "Der Skill ließ sich nicht bestätigen, promptfoo selbst ist ein eigenes Werkzeug.",
+   "stufe": "terminal"
+  },
+  {
+   "id": "claude-bughunter",
+   "name": "Claude-BugHunter",
+   "repo": "elementalsouls/Claude-BugHunter",
+   "url": null,
+   "typ": "sammlung",
+   "fokus": true,
+   "zwecke": [
+    "security"
+   ],
+   "signale": [
+    "aufsteiger"
+   ],
+   "kurz": "Bug-Hunting- und Red-Team-Paket mit 85 Skills, 16 Slash-Commands und Burp-Anbindung.",
+   "idee": "Sicherheitsleute folgen Methoden. Als Skills festgehalten, kann Claude dieselbe Methode auf ein erlaubtes Ziel anwenden.",
+   "erklaerung": "85 Skills decken Web-Schwachstellen, Unternehmensplattformen, Recon, Berichte und Methodik ab, dazu 16 Befehle wie /hunt, /recon und /report. Die Hunt-Skills stammen laut README aus 681 offengelegten HackerOne-Berichten. Gedacht nur für Ziele mit schriftlicher Testerlaubnis.",
+   "gutFuer": "Sicherheitsprüfung von Webanwendungen für Fachleute, die Systeme prüfen dürfen. Nicht für den Alltag.",
+   "kann": [
+    "85 Skills: 58 für Web-Schwachstellen wie XSS, SQL-Injection, SSRF und IDOR, 10 für Unternehmensplattformen wie Microsoft 365, Okta und VMware",
+    "Außerdem Skills für Berichte und Validierung, Recon und OSINT sowie Methodik",
+    "16 Slash-Commands, zum Beispiel /hunt, /recon und /report",
+    "Eine Engine ordnet die Angriffsfläche eines Ziels den passenden Skills zu",
+    "Anbindung an den Burp Suite MCP Server von PortSwigger"
+   ],
+   "beispiel": "/recon beispiel.de (nur für Ziele, für die eine schriftliche Testerlaubnis vorliegt)",
+   "braucht": "Claude Code oder ein anderer unterstützter Agent, Git, für die Burp-Anbindung Burp Suite mit MCP-Erweiterung. Nur für Ziele mit schriftlicher Testerlaubnis",
+   "installation": [
+    "/plugin marketplace add elementalsouls/Claude-BugHunter",
+    "/plugin install claude-bughunter@elementalsouls"
+   ],
+   "mehr": [
+    {
+     "titel": "Rechtliches",
+     "text": "Laut README nur für Ziele, die dir gehören oder für die eine schriftliche Testerlaubnis vorliegt, etwa Bug-Bounty-Scopes, Pentest-Verträge oder CTF-Aufgaben. Das Prüf-Gate triage-validation fragt unter anderem, ob das Ziel im Scope liegt. Ausgeschlossen sind waffenfähige 0-Days gegen fremde Ziele, Malware-Entwicklung, Massen-Targeting, Datenabfluss im großen Stil und Ransomware."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Claude kann Anfragen zu Angriffstechniken standardmäßig blockieren. Die README verweist auf das kostenlose, antragsbasierte Cyber Verification Program und rät davon ab, Anfragen umzuformulieren. Die Hunt-Skills stammen laut Seite aus 681 offengelegten HackerOne-Berichten. Lizenz: Code MIT, Inhalte CC BY 4.0 mit Namensnennung."
+    }
+   ],
+   "stars": 35.5,
+   "wachstum": null,
+   "release": null,
+   "lizenz": null,
+   "status": "gelesen",
+   "hinweise": [
+    "Nur für autorisierte Tests"
+   ],
+   "gelesen": "2026-12-02",
+   "stufe": "terminal"
+  },
+  {
+   "id": "hyperframes",
+   "name": "hyperframes",
+   "repo": "heygen-com/hyperframes",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "video"
+   ],
+   "signale": [
+    "aufsteiger",
+    "neu"
+   ],
+   "kurz": "Der Agent schreibt HTML, CSS und JavaScript und rendert daraus MP4-Videos.",
+   "idee": "Ein Video, das nur aus HTML besteht, kann ein Agent schreiben, prüfen und verändern wie jede andere Webseite.",
+   "erklaerung": "Der Agent schreibt HTML, CSS und JavaScript, HyperFrames rendert daraus per Chrome und FFmpeg ein MP4. Gleiche Eingabe ergibt dasselbe Video. Beispiele: ein Launch-Video aus einer Website, ein Erklärvideo oder ein Social-Clip mit animierten Untertiteln.",
+   "gutFuer": "Videos als Code bauen: Launch-Videos aus einer Website, Erklärvideos und Social-Clips mit animierten Untertiteln.",
+   "kann": [
+    "Ein Video ist eine HTML-Datei, Start, Dauer und Spuren legst du über Attribute fest",
+    "Animationen mit GSAP, CSS, Lottie, Three.js und Anime.js",
+    "Rendert Bild für Bild mit Chrome und FFmpeg, gleiche Eingabe ergibt dasselbe Video",
+    "Befehl /reverse-any-video baut ein bestehendes Video als bearbeitbares Projekt nach",
+    "Fertige Bausteine, zum Beispiel npx hyperframes add data-chart"
+   ],
+   "beispiel": "Mach aus meiner Startseite ein 20-Sekunden-Launch-Video im Hochformat.",
+   "braucht": "Node.js 22.19 oder neuer und FFmpeg",
+   "installation": [
+    "npx skills add heygen-com/hyperframes",
+    "claude plugin marketplace add heygen-com/hyperframes",
+    "claude plugin install hyperframes@hyperframes"
+   ],
+   "mehr": [
+    {
+     "titel": "Rendern",
+     "text": "Lokal, in Docker, in der Cloud (hyperframes cloud render) oder auf eigenem AWS Lambda. Laut README fallen keine Gebühren pro Render an."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Von HeyGen, Lizenz Apache 2.0. Es gibt außerdem HyperFrames Studio, einen KI-Videoeditor im Browser oder als App."
+    }
+   ],
+   "stars": 97.6,
+   "wachstum": {
+    "wert": 534,
+    "einheit": "Forks",
+    "zeitraum": "Woche"
+   },
+   "release": "2026-12-08",
+   "lizenz": "Apache 2.0",
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "terminal"
+  },
+  {
+   "id": "archify",
+   "name": "archify",
+   "repo": "tt-a1i/archify",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "visual"
+   ],
+   "signale": [
+    "aufsteiger",
+    "neu"
+   ],
+   "kurz": "Macht aus einer Beschreibung, einem Plan oder einem Repo ein interaktives, teilbares HTML-Diagramm.",
+   "idee": "Wer einen Plan erklären will, braucht ein Bild zum Anklicken statt einer Textwand.",
+   "erklaerung": "archify macht aus Beschreibung, Plan oder Repository ein interaktives Diagramm in 10 Typen oder eine einseitige Antwort. Die HTML-Datei lässt sich verschicken, die Interaktion bleibt erhalten. Dazu Export als PNG, PDF und Video.",
+   "gutFuer": "Aus Idee, Plan oder Code ein anklickbares Diagramm oder eine einseitige Antwort bauen und verschicken.",
+   "kann": [
+    "10 Diagrammtypen: Architektur, Workflow, Sequenz, Datenfluss, Lebenszyklus, ERD, Klasse, Baum, Zeitleiste, Wasserfall",
+    "Einseitige Antworten in vier Stilen, mit der Schlussfolgerung zuerst",
+    "Architekturdiagnose: zeigt Abhängigkeitszyklen, eng gekoppelte Module und Hotspots im Code",
+    "Export als PNG, WebP, JPG, PDF und Story-Videos in 1080p",
+    "Die HTML-Datei lässt sich verschicken, die Interaktionen bleiben erhalten"
+   ],
+   "beispiel": "Zeichne den Ablauf einer Bestellung vom Warenkorb bis zum Versand als Workflow-Diagramm.",
+   "braucht": "Ein KI-Agent mit Node.js. In Claude.ai über die Datei archify.zip, das hängt vom Node-Zugriff dort ab",
+   "installation": [],
+   "mehr": [
+    {
+     "titel": "Eingaben",
+     "text": "Eine Beschreibung in normaler Sprache (ohne Repo), ein Repository oder ein Pull Request mit Walkthrough."
+    },
+    {
+     "titel": "Einrichten",
+     "text": "Der einfachste Weg laut README: dem Agenten den Prompt geben, der die Datei llms.txt im Repo liest. Unterstützt werden Cursor, Claude Code, Codex CLI, OpenCode, GitHub Copilot und Devin."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Lizenz Apache 2.0. Für den Code ist es ein Werkzeug, für dich nützlich vor allem für Ablauf- und Prozessdiagramme."
+    }
+   ],
+   "stars": 106.4,
+   "wachstum": {
+    "wert": 406,
+    "einheit": "Forks",
+    "zeitraum": "Woche"
+   },
+   "release": "2026-12-06",
+   "lizenz": "Apache 2.0",
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "einfach"
+  },
+  {
+   "id": "hallmark",
+   "name": "hallmark",
+   "repo": "Nutlope/hallmark",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "design"
+   ],
+   "signale": [
+    "aufsteiger"
+   ],
+   "kurz": "Design-Skill, der verhindern soll, dass Ergebnisse nach KI aussehen.",
+   "idee": "KI-Seiten sehen oft gleich aus. Hallmark erzwingt eine Entscheidung für ein Material und prüft das Ergebnis im Browser auf typische KI-Muster.",
+   "erklaerung": "Der Skill wählt aus 50 Materialien drei aus, baut die Seite um das Ziel der Besucher und prüft sie im Browser. Echte Fotos stammen aus 755 Wikimedia-Commons-Bildern mit Quellenangabe. /hallmark redesign überarbeitet eine bestehende Seite, /hallmark audit liefert nur einen Bericht.",
+   "gutFuer": "Eine Webseite bauen oder überarbeiten lassen, die nicht nach KI-Vorlage aussieht, und im Browser prüfen.",
+   "kann": [
+    "Wählt aus 50 Materialien (Themes) drei aus und baut die Seite um das Ziel der Besucher",
+    "Prüft im Browser auf typische KI-Muster, etwa Eyebrow-Labels über jeder Überschrift",
+    "755 Fotos von Wikimedia Commons mit Quellenangabe, keine Stockfotos",
+    "/hallmark redesign überarbeitet eine bestehende Seite und behält Inhalte und Links",
+    "/hallmark audit erstellt nur einen Prüfbericht"
+   ],
+   "beispiel": "/hallmark redesign ./meine-seite",
+   "braucht": "Claude Code oder anderer Agent, Node.js 18 oder neuer. Für Browser-Prüfung puppeteer-core und Chrome",
+   "installation": [
+    "npx skills add nutlope/hallmark -g",
+    "/plugin marketplace add nutlope/hallmark",
+    "/plugin install hallmark@hallmark"
+   ],
+   "mehr": [
+    {
+     "titel": "Regelstufen",
+     "text": "Floor: wird nie ausgeliefert, zum Beispiel schlechter Kontrast, fehlender Fokus, erfundene Fakten oder kaputtes Mobil-Layout. Reflex: typische Modellfehler, die ein Build mit Begründung überstimmen darf. Finish: Feinschliff, blockiert nichts."
+    },
+    {
+     "titel": "Ablauf",
+     "text": "Das Projekt wird vorab gelesen, nach fehlendem Material wie Fotos und Zahlen wird einmal gefragt. Das Hero-Element wird zuerst gebaut und geprüft. Am Ende prüft ein Subagent mit frischem Kontext. Das Ergebnis ist eigenständiges HTML und CSS. Lizenz MIT, die Fotos haben eigene Lizenzen und werden genannt."
+    }
+   ],
+   "stars": 67.5,
+   "wachstum": null,
+   "release": null,
+   "lizenz": "MIT",
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "terminal"
+  },
+  {
+   "id": "last30days",
+   "name": "last30days",
+   "repo": "mvanhorn/last30days-skill",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "recherche",
+    "social"
+   ],
+   "signale": [
+    "aufsteiger"
+   ],
+   "kurz": "Recherchiert ein Thema über Reddit, X, YouTube, Hacker News und GitHub, sortiert nach Engagement.",
+   "idee": "Was gerade diskutiert wird, steht nicht in Suchmaschinen, sondern in Foren und Netzwerken. Der Skill liest sie und sortiert nach Resonanz.",
+   "erklaerung": "Du gibst ein Thema ein, der Skill durchsucht die letzten 30 Tage auf Reddit, Hacker News, GitHub, YouTube, X und mehr und liefert einen Bericht mit Quellen, sortiert nach Engagement. Ohne Einrichtung laufen Reddit, Hacker News, GitHub, Polymarket und StockTwits.",
+   "gutFuer": "Herausfinden, worüber Menschen gerade wirklich sprechen, und daraus ein Briefing mit Quellen bekommen.",
+   "kann": [
+    "Thema eingeben, Bericht nach Engagement sortiert und mit Quellen belegt",
+    "Ohne Einrichtung: Reddit, Hacker News, GitHub, Polymarket, StockTwits",
+    "Mit Einrichtung auch X, YouTube, TikTok, Instagram, LinkedIn, Bluesky und mehr",
+    "Discovery-Modus: aktuelle Themen finden, ohne ein Thema vorzugeben"
+   ],
+   "beispiel": "Was wurde in den letzten 30 Tagen über E-Bike-Akkus diskutiert? Nutze last30days.",
+   "braucht": "Claude Code, claude.ai (.skill-Datei) oder Claude Desktop (Python 3.12+). Für TikTok, Instagram und LinkedIn ein ScrapeCreators-Key (10.000 Aufrufe gratis)",
+   "installation": [
+    "/plugin marketplace add mvanhorn/last30days-skill",
+    "/plugin install last30days"
+   ],
+   "mehr": [
+    {
+     "titel": "Was es kann",
+     "text": "Recherchiert ein Thema parallel über mehrere Netzwerke, bewertet die Treffer nach Upvotes, Likes und Views und lässt Claude daraus einen Bericht schreiben. Die README fasst es so zusammen: Google bündelt Redaktionen, last30days durchsucht Menschen."
+    },
+    {
+     "titel": "Kosten",
+     "text": "Reddit, Hacker News, Polymarket, GitHub und StockTwits sind kostenlos ohne Key. X geht über Token oder Browser-Login. Perplexity ist Pay-as-you-go, die Web-Suche über Brave bietet 2.000 Gratis-Abfragen pro Monat. Ohne Keys läuft ein eingeschränkter Web-Modus."
+    },
+    {
+     "titel": "Ausgabe",
+     "text": "Briefing als Markdown oder JSON, optional mit lokaler Datenbank für wiederkehrende Auswertungen. Lizenz MIT. Die Beispiele in der README (Meeting-Vorbereitung, Produktvergleiche) habe ich nicht unabhängig geprüft."
+    }
+   ],
+   "stars": 81.2,
+   "wachstum": null,
+   "release": null,
+   "lizenz": "MIT",
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "einfach"
+  },
+  {
+   "id": "diagram-design",
+   "name": "diagram-design",
+   "repo": "cathrynlavery/diagram-design",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "visual",
+    "design"
+   ],
+   "signale": [
+    "aufsteiger"
+   ],
+   "kurz": "Diagramme und Charts im Markenstil als HTML und SVG, mit Export als SVG und PNG.",
+   "idee": "Diagramme sollen zur Marke passen und nicht nach Standardvorlage aussehen.",
+   "erklaerung": "45 Diagrammtypen, von Flowchart über Gantt bis Sankey. Farben und Schriften werden aus einer URL übernommen. Jedes Diagramm gibt es in drei Varianten, minimal hell, minimal dunkel und editorial, mit Export als SVG und PNG.",
+   "gutFuer": "Saubere Diagramme als einzelne HTML-Datei erstellen, im Stil deiner Marke, und als SVG oder PNG exportieren.",
+   "kann": [
+    "45 Diagrammtypen, zum Beispiel Flowchart, Timeline, Gantt, Kanban, Sankey, ER-Modell",
+    "Markenfarben und Schriften aus einer URL übernehmen",
+    "Jedes Diagramm in drei Varianten: minimal hell, minimal dunkel, editorial",
+    "Export als SVG und PNG"
+   ],
+   "beispiel": "Erstelle eine Zeitleiste unseres Produktlaunchs im Stil dieser Website: https://…",
+   "braucht": "Claude Code oder anderer Agent; PNG-Export läuft über Playwright",
+   "installation": [
+    "npx skills add cathrynlavery/diagram-design"
+   ],
+   "mehr": [
+    {
+     "titel": "Markenstil",
+     "text": "Mit dem Befehl, den Skill auf eine URL einzustellen, liest der Agent die Startseite, zieht Farben und Schriften heraus, zeigt vor dem Schreiben einen Diff und prüft den Kontrast nach WCAG AA. Für mehrere Kunden gibt es benannte Profile."
+    },
+    {
+     "titel": "Grenzen",
+     "text": "Laut Seite hängt das Ergebnis vom Modell ab, und dieselbe Anfrage kann unterschiedlich aussehen. Es gibt keine editierbare Quelldatei. Für Diagramme, die sich oft ändern, empfiehlt die Seite Mermaid. Lizenz MIT."
+    }
+   ],
+   "stars": 79.7,
+   "wachstum": null,
+   "release": null,
+   "lizenz": "MIT",
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "terminal"
+  },
+  {
+   "id": "superpowers",
+   "name": "superpowers",
+   "repo": "obra/superpowers",
+   "url": null,
+   "typ": "plugin",
+   "fokus": true,
+   "zwecke": [
+    "dev"
+   ],
+   "signale": [
+    "meistgenutzt"
+   ],
+   "kurz": "Führt eine Aufgabe von Brainstorming und Spezifikation über Planung und TDD bis zur Umsetzung mit Subagenten und Code-Review.",
+   "idee": "Gute Software entsteht in einer festen Reihenfolge: erst verstehen, dann planen, dann testen und bauen. Superpowers macht diese Reihenfolge für Claude verbindlich.",
+   "erklaerung": "Die Skills lösen sich automatisch aus: brainstorming klärt das Ziel, writing-plans zerlegt die Arbeit in kleine Aufgaben, test-driven-development schreibt Tests zuerst, Subagenten setzen um und prüfen. Du musst keine Befehle lernen.",
+   "gutFuer": "Claude beim Programmieren einen festen Ablauf geben: erst klären, dann planen, mit Tests bauen und prüfen.",
+   "kann": [
+    "Ablauf: brainstorming, git-worktrees, writing-plans, Umsetzung, Test-first, Code-Review, Abschluss des Branches",
+    "brainstorming fragt vor dem Bauen nach, bis das Ziel klar ist",
+    "writing-plans zerlegt die Arbeit in kleine Aufgaben mit Dateipfaden und Prüfschritten",
+    "test-driven-development: Code, der vor den Tests entstand, wird laut README gelöscht",
+    "systematic-debugging: vierphasiger Prozess zur Ursachenfindung",
+    "Die Skills lösen sich automatisch aus, du musst keine Befehle lernen"
+   ],
+   "beispiel": "Ich möchte meiner App eine Suchfunktion hinzufügen. Lass uns zuerst klären, was sie können soll.",
+   "braucht": "Claude Code (Plugin). Die README nennt keine weiteren Voraussetzungen",
+   "installation": [
+    "/plugin install superpowers@claude-plugins-official",
+    "/plugin marketplace add obra/superpowers-marketplace",
+    "/plugin install superpowers@superpowers-marketplace"
+   ],
+   "mehr": [
+    {
+     "titel": "Alle Skills laut README",
+     "text": "Testing: test-driven-development. Debugging: systematic-debugging, verification-before-completion, diagnosing-superpowers. Zusammenarbeit: brainstorming, writing-plans, executing-plans, dispatching-parallel-agents, requesting-code-review, receiving-code-review, using-git-worktrees, finishing-a-development-branch, subagent-driven-development. Meta: writing-skills, using-superpowers."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Lizenz MIT. Für Claude.ai oder Desktop macht die README keine Angaben. Gedacht für Softwareprojekte, für Marketing oder Texte bringt es dir wenig."
+    }
+   ],
+   "stars": 335,
+   "wachstum": {
+    "wert": 537,
+    "einheit": "Forks",
+    "zeitraum": "Woche"
+   },
+   "release": "2026-11-03",
+   "lizenz": "MIT",
+   "status": "gelesen",
+   "hinweise": [],
+   "gelesen": "2026-11-29",
+   "stufe": "terminal"
+  },
+  {
+   "id": "mattpocock-skills",
+   "name": "mattpocock/skills",
+   "repo": "mattpocock/skills",
+   "url": null,
+   "typ": "sammlung",
+   "fokus": true,
+   "zwecke": [
+    "dev"
+   ],
+   "signale": [
+    "meistgenutzt"
+   ],
+   "kurz": "Kleine, kombinierbare Skills für den Entwickleralltag: Planung, Tickets, TDD, Code-Review und Domänenmodelle.",
+   "idee": "Ein persönlicher Werkzeugkasten als Vorbild: kleine Skills, die man einzeln nutzt und kombiniert.",
+   "erklaerung": "Engineering-Skills wie to-spec, to-tickets, tdd und code-review, dazu Alltags-Skills wie grill-me (befragt dich zu einem Plan), handoff (Übergabedokument) und wait-what (erklärt Unverständliches einfach). Einmal pro Projekt läuft /setup-matt-pocock-skills.",
+   "gutFuer": "Kleine Skills für den Entwickleralltag: Pläne durchfragen lassen, Tickets schreiben, Code prüfen, Arbeit übergeben.",
+   "kann": [
+    "grill-me: Claude befragt dich zu einem Plan, bis alle Zweige geklärt sind",
+    "to-spec und to-tickets: aus einem Gespräch eine Spezifikation und Tickets mit Abhängigkeiten machen",
+    "tdd und code-review: Test-first und Prüfung des Diffs in parallelen Subagenten",
+    "handoff: das Gespräch zu einem Übergabedokument für einen anderen Agenten verdichten",
+    "research: eine Frage mit Primärquellen recherchieren und als Markdown mit Zitaten speichern",
+    "wait-what: eine unverständliche Nachricht in einfacher Sprache erklären"
+   ],
+   "beispiel": "Nutze grill-me und befrage mich zu diesem Plan: ein Newsletter-Bereich im Shop.",
+   "braucht": "Ein unterstützter Coding-Agent. Einmal pro Projekt /setup-matt-pocock-skills ausführen",
+   "installation": [
+    "claude plugin install mattpocock-skills@claude-plugins-official",
+    "/setup-matt-pocock-skills"
+   ],
+   "mehr": [
+    {
+     "titel": "Engineering",
+     "text": "ask-matt, grill-with-docs, triage, improve-codebase-architecture, setup-matt-pocock-skills, to-spec, to-tickets, implement, implement-spec, wayfinder, retro. Automatisch genutzt: prototype, diagnosing-bugs, research, tdd, domain-modeling, codebase-design, code-review, pr, wizard."
+    },
+    {
+     "titel": "Productivity",
+     "text": "grill-me, handoff, teach (bringt ein neues Thema über mehrere Sitzungen bei), to-questionnaire, wait-what. Automatisch genutzt: grilling, writing-for-agents."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Lizenz MIT. Pro Agent nur einen Installationsweg wählen, sonst sind alle Skills doppelt. Es gibt auch Wege für Codex, Copilot, Gemini CLI und andere über npx skills. Einige Skills wie grill-me, handoff und research sind auch ohne Programmieren nützlich, laufen aber in einem Coding-Agenten."
+    }
+   ],
+   "stars": 343,
+   "wachstum": {
+    "wert": 810,
+    "einheit": "Forks",
+    "zeitraum": "Woche"
+   },
+   "release": "2026-10-29",
+   "lizenz": "MIT",
+   "status": "gelesen",
+   "hinweise": [],
+   "gelesen": "2026-11-21",
+   "stufe": "terminal"
+  },
+  {
+   "id": "ecc",
+   "name": "ECC",
+   "repo": "affaan-m/ECC",
+   "url": null,
+   "typ": "plugin",
+   "fokus": true,
+   "zwecke": [
+    "dev"
+   ],
+   "signale": [
+    "meistgenutzt"
+   ],
+   "kurz": "Großes Paket mit über 300 Skills und rund 70 Agents, dazu Hooks und Regeln für Planung, Tests und Selbstreview.",
+   "idee": "Statt einzelne Skills zu sammeln, bekommt man ein ganzes Betriebssystem für den Coding-Agenten.",
+   "erklaerung": "72 Agents, 328 Skills, 99 Befehle, Hooks und Regeln, dazu AgentShield zur Prüfung von Konfigurationen. Das Paket läuft am besten mit Claude Code. Wer klein beginnen will, nimmt das minimale Profil ohne Hooks.",
+   "gutFuer": "Ein riesiges Komplettpaket für Claude Code mit Agents, Skills, Befehlen, Hooks und Sicherheitsprüfung. Eher für Profis.",
+   "kann": [
+    "72 Subagenten, zum Beispiel planner, architect, code-reviewer, security-reviewer",
+    "328 Skills, die bei Bedarf geladen werden, etwa zu TDD, Recherche, Security und Frontend",
+    "99 Befehle wie /plan, /code-review, /build-fix, /security-scan, /test-coverage",
+    "Hooks für Session-Zusammenfassungen, kontinuierliches Lernen und Kontextsteuerung",
+    "AgentShield prüft Prompts, Hooks, MCP-Konfiguration, Berechtigungen und Secrets"
+   ],
+   "beispiel": "/plan Baue eine Warenkorb-Seite mit Gutscheincode.",
+   "braucht": "Node.js 18 oder neuer. Für das Claude-Plugin zusätzlich Git und Claude Code 2.1 oder neuer",
+   "installation": [
+    "npx ecc-universal@2.2.3 setup",
+    "/plugin marketplace add https://github.com/affaan-m/ECC",
+    "/plugin install ecc@ecc"
+   ],
+   "mehr": [
+    {
+     "titel": "Warnungen laut README",
+     "text": "Nur offizielle Quellen nutzen: das GitHub-Repo, die npm-Pakete ecc-universal und ecc-agentshield und ecc.tools. Inoffizielle Spiegel werden nicht geprüft und können Malware enthalten. Installationswege nicht kombinieren, sonst erscheinen Skills und Hooks doppelt. Das Claude-Plugin liefert keine Rules, die musst du von Hand kopieren."
+    },
+    {
+     "titel": "Besonderheiten",
+     "text": "/astra-review schickt den Diff an OpenAI und braucht die lokale Codex CLI. Die /multi-Befehle brauchen das Extra-Paket ccg-workflow. Wer nur testen will: minimales Profil ohne Hooks mit npx ecc-universal@2.2.3 install --profile minimal --target claude."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Lizenz MIT. Am besten unterstützt ist Claude Code, daneben gibt es Plugins für Codex und Qoder und eingeschränkte Adapter für Cursor, Gemini, Copilot und weitere. Wegen der Größe lieber erst das minimale Profil probieren."
+    }
+   ],
+   "stars": 319.7,
+   "wachstum": {
+    "wert": 790,
+    "einheit": "Forks",
+    "zeitraum": "Woche"
+   },
+   "release": "2026-10-01",
+   "lizenz": "MIT",
+   "status": "gelesen",
+   "hinweise": [
+    "Nur offizielle Quellen nutzen, inoffizielle Spiegel können Malware enthalten"
+   ],
+   "gelesen": "2026-12-07",
+   "stufe": "terminal"
+  },
+  {
+   "id": "ponytail",
+   "name": "ponytail",
+   "repo": "DietrichGebert/ponytail",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "dev"
+   ],
+   "signale": [
+    "meistgenutzt"
+   ],
+   "kurz": "Hält den Code auf das Nötige begrenzt: vorhandenen Code nutzen, Standardbibliothek bevorzugen, keine unnötigen Abstraktionen.",
+   "idee": "Der beste Code ist der, den man nicht schreibt. Ponytail bremst Claude dort, wo es zu viel baut.",
+   "erklaerung": "Ein Prompt, der Claude dazu bringt, möglichst wenig und trotzdem ausreichenden Code zu schreiben, ohne an Validierung, Sicherheit oder Barrierefreiheit zu sparen. Dazu Stufen (lite, full, ultra), Review, Audit und eine Liste der Abkürzungen.",
+   "gutFuer": "Claude dazu bringen, möglichst wenig und trotzdem ausreichenden Code zu schreiben.",
+   "kann": [
+    "/ponytail lite, full oder ultra stellt die Stärke ein, off schaltet es aus",
+    "/ponytail-review prüft den aktuellen Diff auf Bugs, Sicherheit, fehlende Tests und unnötigen Code",
+    "/ponytail-audit macht dieselben Prüfungen für das ganze Repository, nach Priorität sortiert",
+    "/ponytail-debt sammelt shortcut-Kommentare in einer Liste",
+    "Band über dem Prompt zeigt Kosten, Tokens und Agentenzeit, das Board sammelt alle Aufgaben lokal"
+   ],
+   "beispiel": "/ponytail full",
+   "braucht": "Ein Host, der Skills unterstützt (Claude Code, Codex, OpenCode, Gemini). Das Band braucht Claude Code 2.1.290 oder neuer",
+   "installation": [
+    "/plugin marketplace add DietrichGebert/ponytail",
+    "/plugin install ponytail@ponytail"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Laut README spart es nie an Validierung, Fehlerbehandlung, Sicherheit oder Barrierefreiheit. Die Messwerte (53 % weniger Code, 41 % weniger Zeit, 26 % geringere Kosten) haben die Autoren selbst gemessen, bei 39 Aufgaben mit je fünf Läufen. Lizenz MIT."
+    },
+    {
+     "titel": "Echtheit prüfen",
+     "text": "Beziehe es nur über DietrichGebert/ponytail auf GitHub oder @dietrichgebert/ponytail auf npm. Laut README enthält das Original keine .exe- oder .dll-Dateien. Kopien mit solchen Dateien stammen nicht von den Autoren."
+    }
+   ],
+   "stars": 207.4,
+   "wachstum": {
+    "wert": 421,
+    "einheit": "Forks",
+    "zeitraum": "Woche"
+   },
+   "release": "2026-10-29",
+   "lizenz": "MIT",
+   "status": "gelesen",
+   "hinweise": [
+    "Nur das Original von DietrichGebert/ponytail nutzen, Kopien mit .exe oder .dll stammen nicht von den Autoren"
+   ],
+   "gelesen": "2026-11-26",
+   "stufe": "terminal"
+  },
+  {
+   "id": "caveman",
+   "name": "caveman",
+   "repo": "JuliusBrussee/caveman",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "dev"
+   ],
+   "signale": [
+    "meistgenutzt"
+   ],
+   "kurz": "Claude antwortet knapp, Code und Befehle bleiben exakt. Dazu werden Logs und Webseiten vor dem Lesen komprimiert. Die Einsparungen schwanken laut README stark.",
+   "idee": "Wenn Claude knapper antwortet und Eingaben vor dem Lesen komprimiert werden, sinkt der Tokenverbrauch.",
+   "erklaerung": "Claude antwortet knapp, Code und Befehle bleiben exakt. Dazu werden Logs und Webseiten vor dem Lesen komprimiert. Wie viel das spart, schwankt laut README stark, bei Abrechnung pro Anfrage bringen kürzere Antworten kaum etwas.",
+   "gutFuer": "Claude knapp antworten lassen und Logs und Webseiten vor dem Lesen verkleinern, um Token zu sparen.",
+   "kann": [
+    "Say less: kurze Antworten im Höhlenmenschen-Stil, Code, Befehle und Fehlermeldungen bleiben unverändert",
+    "Read less: Logs, JSON, CSV, YAML und Testausgaben werden vor dem Lesen komprimiert, das Original bleibt auf der Platte",
+    "Modi: /caveman, /ultracave (knapper), /caveman off zum Abschalten",
+    "/caveman-commit und /caveman-review für kurze Commit-Texte und Reviews",
+    "Browse: Webseiten werden komprimiert zurückgegeben"
+   ],
+   "beispiel": "/caveman",
+   "braucht": "Node.js 22.13 oder neuer für den Installer. Nur für die Auto-Funktion ein kostenloser Account",
+   "installation": [
+    "npx @caveman-ai/cli@latest",
+    "claude plugin marketplace add JuliusBrussee/caveman && claude plugin install caveman@caveman",
+    "npx skills add JuliusBrussee/caveman -g"
+   ],
+   "mehr": [
+    {
+     "titel": "Wie viel es wirklich spart",
+     "text": "Die README nennt 65 % Einsparung, die gemessenen Werte sind aber uneinheitlich: /caveman gut 3 % weniger Ausgabe-Token als die Bitte um Kürze, /ultracave rund 35 %. Die Eingabe-Token sanken bei sechs Dateitypen um 33,2 %, aber nur mit einem älteren Stand. Bei HTML war es 9,9 % schlechter. Die Regeln selbst kosten rund 1.160 Eingabe-Token. Bei Abrechnung pro Anfrage, etwa bei GitHub Copilot, sparen kürzere Antworten nichts."
+    },
+    {
+     "titel": "Datenschutz",
+     "text": "Die CLI sendet standardmäßig Nutzungsstatistiken (Befehle, Token-Zahlen, zufällige Install-ID, OS, IP), keine Prompts oder Code. Abschalten mit caveman telemetry off oder DO_NOT_TRACK=1. Die Auto-Funktion schickt nach dem Login Anfragedaten an Caveman Cloud, darunter letzte Nachrichten und angehängte Dateien wie CLAUDE.md. Abschalten mit caveman off routing. Wer nur den Skill ohne Proxy will, nimmt npx skills add."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Lizenz Apache 2.0. Wer vor Version 4.0 installiert hat, nutzt @latest, sonst gewinnt die alte Kopie. Für Claude im Web, Mobil und Cowork ist die Einrichtung laut README noch nicht Ende-zu-Ende getestet."
+    }
+   ],
+   "stars": 125.7,
+   "wachstum": {
+    "wert": 118,
+    "einheit": "Forks",
+    "zeitraum": "Woche"
+   },
+   "release": "2026-11-30",
+   "lizenz": "Apache 2.0",
+   "status": "gelesen",
+   "hinweise": [
+    "Sendet standardmäßig Nutzungsstatistiken und die Auto-Funktion Anfragedaten an die Caveman Cloud, Details im Reiter Prüfung"
+   ],
+   "gelesen": "2026-10-21",
+   "stufe": "terminal"
+  },
+  {
+   "id": "ui-ux-pro-max",
+   "name": "ui-ux-pro-max",
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "design"
+   ],
+   "signale": [
+    "meistgenutzt"
+   ],
+   "kurz": "Erzeugt ein Design-System aus einer Datenbank mit UI-Stilen, Farbpaletten und Schriftpaarungen.",
+   "idee": "Gestaltung ist Auswahl aus Mustern. Eine große Datenbank mit Stilen, Farben und Schriften macht die Auswahl begründet statt zufällig.",
+   "erklaerung": "Der Skill erzeugt für ein Projekt ein Design-System mit Seitenmuster, Stil, Farben, Schriften, Effekten, Anti-Mustern und Checkliste. Grundlage sind 80 Stile, 194 Farbpaletten, 74 Schriftpaarungen und 141 UX-Richtlinien für 22 Stacks.",
+   "gutFuer": "Für ein Projekt ein komplettes Design-System mit Stil, Farben, Schriften und Checkliste vorschlagen lassen.",
+   "kann": [
+    "Erzeugt Seitenmuster, Stil, Farben, Typografie, Effekte, Anti-Muster und eine Checkliste vor der Auslieferung",
+    "Datenbank: 80 Stile, 194 Farbpaletten, 74 Schriftpaarungen, 34 Landingpage-Muster, 141 UX-Richtlinien",
+    "22 Stacks, darunter React, Next.js, Vue, Tailwind, SwiftUI und Flutter",
+    "Die Skripte laufen lokal und machen laut Seite keine Netzwerkaufrufe"
+   ],
+   "beispiel": "Entwirf ein Design-System für die Landingpage eines Fahrradladens, mobil zuerst.",
+   "braucht": "Python 3, Claude Code (Plugin) oder npm-CLI",
+   "installation": [
+    "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill",
+    "/plugin install ui-ux-pro-max@ui-ux-pro-max-skill"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Lizenz MIT. Es gibt zusätzlich eine kostenpflichtige Premium-Version mit Markenidentität und Logodesign, die nicht im Repository liegt."
+    }
+   ],
+   "stars": 161.3,
+   "wachstum": {
+    "wert": 417,
+    "einheit": "Forks",
+    "zeitraum": "Woche"
+   },
+   "release": "2026-08-13",
+   "lizenz": "MIT",
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "terminal"
+  },
+  {
+   "id": "anthropics-skills",
+   "name": "anthropics/skills",
+   "repo": "anthropics/skills",
+   "url": null,
+   "typ": "sammlung",
+   "fokus": true,
+   "zwecke": [
+    "office",
+    "skills"
+   ],
+   "signale": [
+    "meistgenutzt"
+   ],
+   "kurz": "Die offiziellen Skills von Anthropic für Word, PDF, PowerPoint, Excel, Design und das Testen von Web-Apps.",
+   "idee": "Das Referenzbuch: Anthropic zeigt selbst, wie gute Skills aufgebaut sind, und liefert gleich nützliche mit.",
+   "erklaerung": "Die offiziellen Skills für Word, PDF, PowerPoint und Excel, dazu Design, Entwicklung und Kommunikation. In Claude.ai sind die Beispiel-Skills in bezahlten Plänen schon verfügbar. Das Repo enthält auch die Spezifikation und eine Vorlage für eigene Skills.",
+   "gutFuer": "Office-Dateien (Word, PDF, PowerPoint, Excel) erstellen und bearbeiten lassen, dazu Beispiele für eigene Skills.",
+   "kann": [
+    "Dokument-Skills: Word, PDF, PowerPoint und Excel erstellen und bearbeiten",
+    "Kreativ und Design: zum Beispiel Kunst, Musik und Design",
+    "Entwicklung: Web-Apps testen und MCP-Server erzeugen",
+    "Kommunikation und Branding",
+    "Danach den Skill im Prompt nennen, zum Beispiel: Nutze den PDF-Skill, um die Formularfelder auszulesen"
+   ],
+   "beispiel": "Nutze den PDF-Skill, um die Formularfelder aus dieser Datei auszulesen.",
+   "braucht": "Claude.ai (Beispiel-Skills sind in bezahlten Plänen schon verfügbar) oder Claude Code",
+   "installation": [
+    "/plugin marketplace add anthropics/skills",
+    "/plugin install document-skills@anthropic-agent-skills",
+    "/plugin install example-skills@anthropic-agent-skills"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Laut README dienen die Skills nur zu Demonstrations- und Lernzwecken, das Verhalten in Claude kann abweichen. Teste sie vor kritischem Einsatz. Viele stehen unter Apache 2.0, prüfe aber die LICENSE-Datei im jeweiligen Ordner."
+    },
+    {
+     "titel": "Einzelne Skills",
+     "text": "Die genaue Liste der Einzel-Skills stand auf der geprüften Seite nicht vollständig. Sie findest du im Ordner skills/ des Repos. Dort liegen außerdem die Spezifikation für Agent Skills und eine Vorlage für eigene Skills."
+    }
+   ],
+   "stars": 206,
+   "wachstum": {
+    "wert": 392,
+    "einheit": "Forks",
+    "zeitraum": "Woche"
+   },
+   "release": null,
+   "lizenz": null,
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "enthaelt": [
+    {
+     "name": "docx",
+     "text": "Word-Dokumente erstellen und bearbeiten."
+    },
+    {
+     "name": "pdf",
+     "text": "PDFs lesen, füllen, zusammenfügen."
+    },
+    {
+     "name": "pptx",
+     "text": "PowerPoint-Dateien erstellen und bearbeiten."
+    },
+    {
+     "name": "xlsx",
+     "text": "Excel-Tabellen mit Formeln."
+    },
+    {
+     "name": "algorithmic-art",
+     "text": "Generative Kunst mit Code."
+    },
+    {
+     "name": "canvas-design",
+     "text": "Gestaltete Bilder und Poster."
+    },
+    {
+     "name": "slack-gif-creator",
+     "text": "Animierte GIFs für Slack."
+    },
+    {
+     "name": "frontend-design",
+     "text": "Gestaltete Weboberflächen."
+    },
+    {
+     "name": "web-artifacts-builder",
+     "text": "Komplexere Web-Artefakte bauen."
+    },
+    {
+     "name": "mcp-builder",
+     "text": "MCP-Server bauen."
+    },
+    {
+     "name": "webapp-testing",
+     "text": "Web-Apps im Browser testen."
+    },
+    {
+     "name": "brand-guidelines",
+     "text": "Markenrichtlinien anwenden."
+    },
+    {
+     "name": "internal-comms",
+     "text": "Interne Mitteilungen schreiben."
+    },
+    {
+     "name": "skill-creator",
+     "text": "Eigene Skills erstellen und verbessern."
+    }
+   ],
+   "stufe": "einfach"
+  },
+  {
+   "id": "gstack",
+   "name": "gstack",
+   "repo": "garrytan/gstack",
+   "url": null,
+   "typ": "sammlung",
+   "fokus": true,
+   "zwecke": [
+    "dev",
+    "security"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "kurz": "Macht aus Claude Code ein Engineering-Team mit Review, QA im Browser und Security-Audit per Befehl.",
+   "idee": "Ein Entwicklerteam besteht aus Rollen. gstack gibt Claude diese Rollen als Befehle.",
+   "erklaerung": "Von /office-hours (Idee hinterfragen) über /autoplan und /review bis /qa (testen) und /gstack-ship (Pull Request). Das Setup trägt drei Hooks ein, und Zweitmodell-Reviews sind standardmäßig an.",
+   "gutFuer": "Claude Code wie ein kleines Entwicklerteam nutzen: Idee prüfen, Plan prüfen, Code prüfen, testen, ausliefern.",
+   "kann": [
+    "/office-hours hinterfragt eine neue Idee, bevor Code entsteht, und schreibt ein Design-Dokument",
+    "/autoplan führt die Plan-Reviews (CEO, Design, Entwicklererfahrung, Engineering) aus",
+    "/review prüft einen Diff auf Fehler, die CI passieren und in Produktion brechen",
+    "/qa testet eine Anwendung, reproduziert Fehler, behebt sie und prüft erneut",
+    "/gstack-ship führt Tests und Review aus und öffnet einen Pull Request",
+    "/careful warnt vor destruktiven Befehlen"
+   ],
+   "beispiel": "/office-hours Ich will Kunden per App an die Inspektion erinnern.",
+   "braucht": "Claude Code, Git und Bun (ab v1.4.2). Unter Windows zusätzlich Node.js",
+   "installation": [
+    "/plugin marketplace add garrytan/gstack"
+   ],
+   "mehr": [
+    {
+     "titel": "Optionale Befehle",
+     "text": "Nicht standardmäßig installiert: /plan-design-review (Design 0 bis 10 bewerten), /build-check (Typecheck, Lint, Build, Tests bis alles grün ist), /land-and-deploy (PR mergen, CI und Deployment abwarten), /retro (Wochenrückblick), /guard (zusätzlich Bearbeitungssperre), /browse."
+    },
+    {
+     "titel": "Wichtig vor dem Installieren",
+     "text": "Das Setup trägt drei Hooks in ~/.claude/settings.json ein (Destruktiv-Guard, Skill-Verträge, Timeline-Cleanup), abschaltbar über Optionen. Update-Prüfung und Zweitmodell-Reviews sind standardmäßig an, dabei geht Code an Codex oder Claude Code. Telemetrie ist standardmäßig aus. Die README sagt selbst, dass Hooks die Schritte nicht in jedem Fall vollständig ausführen."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Lizenz MIT. Die genannten Messwerte stammen aus November 2026, vor Änderungen vom 2. Dezember, und sind laut README noch nicht neu gemessen."
+    }
+   ],
+   "stars": 143,
+   "wachstum": {
+    "wert": 198,
+    "einheit": "Forks",
+    "zeitraum": "Woche"
+   },
+   "release": "2026-12-08",
+   "lizenz": "MIT",
+   "status": "gelesen",
+   "hinweise": [],
+   "gelesen": "2026-12-04",
+   "stufe": "terminal"
+  },
+  {
+   "id": "impeccable",
+   "name": "impeccable",
+   "repo": "pbakaus/impeccable",
+   "url": null,
+   "typ": "sammlung",
+   "fokus": true,
+   "zwecke": [
+    "design"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "kurz": "24 Befehle und 62 Prüfregeln, die Frontend-Arbeit vom Standard-Look wegführen.",
+   "idee": "Gutes Design ist oft Feinschliff mit klaren Begriffen: kühner, ruhiger, klarer. Impeccable macht daraus Befehle.",
+   "erklaerung": "24 Befehle zum Steuern, Prüfen und Abschließen (zum Beispiel bolder, quieter, polish, critique, audit) und 62 feste Prüfregeln, die ohne KI und ohne API-Schlüssel laufen. /impeccable init richtet es im Projekt ein.",
+   "gutFuer": "Bestehende Weboberflächen per Befehl gezielt verbessern: kritisieren, polieren, Farbe, Schrift, Animation und Randfälle.",
+   "kann": [
+    "Steuern: bolder, quieter, distill, colorize, typeset, layout, animate, delight, overdrive",
+    "Review: critique (UX-Bewertung mit Punkten) und audit (technischer Bericht)",
+    "Abschluss: polish, harden, clarify, adapt, optimize, onboard",
+    "Live: ein Element im Browser auswählen und Varianten durchschalten",
+    "Planen: shape, init, document, extract"
+   ],
+   "beispiel": "/impeccable init",
+   "braucht": "Node.js für npx, Chrome oder Edge für URL-Scans. Der Detektor braucht keine API-Keys",
+   "installation": [
+    "npx impeccable install",
+    "/impeccable init"
+   ],
+   "mehr": [
+    {
+     "titel": "Detektor",
+     "text": "62 feste Regeln erkennen typische KI-Muster und Qualitätsprobleme wie zu enge Abstände oder übersprungene Überschriften. Das läuft ohne KI und ohne API-Schlüssel. Regeln wie niedriger Kontrast brauchen eine gerenderte Seite, also eine URL statt einer Datei."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Lizenz Apache-2.0. Das Projekt entstand aus Anthropics Skill frontend-design. Es schreibt Dateien wie PRODUCT.md und DESIGN.md in dein Projekt."
+    }
+   ],
+   "stars": 124.2,
+   "wachstum": {
+    "wert": 372,
+    "einheit": "Forks",
+    "zeitraum": "Woche"
+   },
+   "release": "2026-12-08",
+   "lizenz": "Apache-2.0",
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "terminal"
+  },
+  {
+   "id": "claude-mem",
+   "name": "claude-mem",
+   "repo": "thedotmack/claude-mem",
+   "url": null,
+   "typ": "werkzeug",
+   "fokus": false,
+   "zwecke": [
+    "dev"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "kurz": "Speichert komprimierte Zusammenfassungen jeder Session, damit spätere Sessions den Kontext behalten.",
+   "idee": "Ein Gedächtnis, das nicht alles speichert, sondern verdichtet und bei Bedarf nachlädt.",
+   "erklaerung": "Hooks geben jeden Tool-Aufruf an einen lokalen Worker, ein zweiter Agent schreibt daraus Notizen und eine Zusammenfassung. Die nächste Sitzung startet mit einem kompakten Index. Ein Plugin mit Datenbank und MCP-Werkzeugen, kein Skill im engeren Sinn.",
+   "gutFuer": "Claude merkt sich, was in früheren Sitzungen an einem Projekt passiert ist, und startet nicht bei null.",
+   "kann": [
+    "Hooks geben jeden Tool-Aufruf an einen lokalen Worker, ein zweiter Agent schreibt daraus kurze Notizen und eine Zusammenfassung",
+    "Die nächste Sitzung bekommt einen kompakten Index und lädt Details nur bei Bedarf nach",
+    "Suche in drei Schritten: search, timeline, get_observations",
+    "save_memory speichert gezielt eine Notiz",
+    "/learn-codebase liest ein ganzes Repo vorab ein (laut README rund 5 Minuten)",
+    "Alles in private-Tags wird nicht gespeichert"
+   ],
+   "beispiel": null,
+   "braucht": "Node.js 20.19 oder neuer (oder 22.12 oder neuer), Claude Code mit Plugins. Bun und uv werden bei Bedarf automatisch installiert",
+   "installation": [
+    "npx claude-mem install",
+    "/plugin marketplace add thedotmack/claude-mem",
+    "/plugin install claude-mem"
+   ],
+   "mehr": [
+    {
+     "titel": "Datenschutz",
+     "text": "Die Daten liegen lokal unter ~/.claude-mem, Cloud-Sync ist optional. Anonyme Nutzungsstatistik ist standardmäßig an, abschaltbar mit npx claude-mem telemetry disable. Den Observer, der die Notizen schreibt, kannst du wählen: das claude-mem-Konto, einen eigenen OpenRouter- oder Gemini-Schlüssel oder den Anthropic-Plan. Die README beschreibt nicht genau, welche Inhalte dorthin gesendet werden."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Das Gedächtnis greift erst ab der zweiten Sitzung eines Projekts. Screenshots werden standardmäßig lokal gespeichert. Mit npx claude-mem doctor prüfst du die Installation. npm install -g claude-mem reicht nicht, das installiert nur das SDK. Lizenz Apache 2.0, die Grenze zu kommerziellen Teilen steht in docs/ip-boundary.md."
+    }
+   ],
+   "stars": 122.3,
+   "wachstum": {
+    "wert": 148,
+    "einheit": "Forks",
+    "zeitraum": "Woche"
+   },
+   "release": "2026-12-08",
+   "lizenz": "Apache 2.0",
+   "status": "gelesen",
+   "hinweise": [
+    "Anonyme Nutzungsstatistik standardmäßig an"
+   ],
+   "gelesen": "2026-12-07",
+   "grund": "Ein Plugin mit Datenbank, kein Skill im engeren Sinn.",
+   "stufe": "terminal"
+  },
+  {
+   "id": "agent-skills",
+   "name": "agent-skills",
+   "repo": "addyosmani/agent-skills",
+   "url": null,
+   "typ": "sammlung",
+   "fokus": true,
+   "zwecke": [
+    "dev"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "kurz": "Skills von Addy Osmani für jede Phase des Bauens, von Spezifikation und Plan bis Test, Review und Release.",
+   "idee": "Der ganze Entwicklungszyklus als Checkliste mit Qualitätstoren: Spezifikation, Plan, Bau, Test, Review, Release.",
+   "erklaerung": "10 Befehle (/spec bis /ship) und 26 Skills von interview-me bis shipping-and-launch. /build auto setzt nach einmaliger Freigabe selbstständig um, jede Aufgabe einzeln getestet und committet.",
+   "gutFuer": "Claude beim Programmieren einen festen Ablauf geben: von der Spezifikation über Tests und Review bis zum Release.",
+   "kann": [
+    "10 Befehle entlang des Entwicklungszyklus: /spec, /plan, /build, /test, /constraints, /review, /webperf, /a11y, /code-simplify, /ship",
+    "/build auto setzt nach einmaliger Freigabe Plan und Umsetzung selbstständig um, jede Aufgabe einzeln getestet und committet",
+    "26 Skills, zum Beispiel interview-me (befragt dich, bis die Anforderungen klar sind) und idea-refine",
+    "security-and-hardening: OWASP Top 10, Anmeldung, Secrets und Abhängigkeitsprüfung",
+    "accessibility-engineering: Prüfung auf WCAG 2.2 AA"
+   ],
+   "beispiel": "/spec Ein Kundenportal, in dem Händler ihre Bestellungen einsehen.",
+   "braucht": "Claude Code oder ein anderer unterstützter Agent, Git. Für die Marketplace-Installation ein SSH-Schlüssel bei GitHub oder eine HTTPS-URL",
+   "installation": [
+    "/plugin marketplace add addyosmani/agent-skills",
+    "/plugin install agent-skills@addy-agent-skills"
+   ],
+   "mehr": [
+    {
+     "titel": "Die Skills nach Phase",
+     "text": "Define: interview-me, idea-refine, spec-driven-development, constraint-driven-development. Plan: planning-and-task-breakdown. Build: incremental-implementation, test-driven-development, context-engineering, source-driven-development, doubt-driven-development, frontend-ui-engineering, api-and-interface-design. Verify: browser-testing-with-devtools, debugging-and-error-recovery. Review: code-review-and-quality, code-simplification, security-and-hardening, performance-optimization, accessibility-engineering. Ship: git-workflow-and-versioning, ci-cd-and-automation, deprecation-and-migration, documentation-and-adrs, observability-and-instrumentation, shipping-and-launch."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Lizenz MIT. In Claude Code heißt der Review-Befehl /agent-skills:review, weil /review schon eingebaut ist. Eine Einzel-Installation per npx kopiert den Ordner references nicht, dann fehlen einige gemeinsame Checklisten. Für Marketing und Texte bringt es wenig, es ist ein Programmier-Werkzeug."
+    }
+   ],
+   "stars": 123.6,
+   "wachstum": {
+    "wert": 198,
+    "einheit": "Forks",
+    "zeitraum": "Woche"
+   },
+   "release": "2026-12-03",
+   "lizenz": "MIT",
+   "status": "gelesen",
+   "hinweise": [],
+   "gelesen": "2026-11-29",
+   "stufe": "terminal"
+  },
+  {
+   "id": "taste-skill",
+   "name": "taste-skill",
+   "repo": "Leonxlnx/taste-skill",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "design"
+   ],
+   "signale": [],
+   "kurz": "Gibt dem Agenten Art Direction, echte Fotos und Browser-Checks, damit gestaltete Seiten weniger generisch wirken.",
+   "idee": "Wer Geschmack in Regeln fasst, bekommt weniger Einheitslook: erst das Geschäft verstehen, dann gestalten.",
+   "erklaerung": "Der Skill ordnet das Unternehmen einer Kategorie zu, wählt Farben, Schriften und Hero-Layout, baut Seiten mit echten Inhalten und prüft sie in Headless Chrome bei vier Bildschirmbreiten, in höchstens drei Korrekturrunden.",
+   "gutFuer": "Eine Firmenwebsite aus einem Briefing bauen lassen, die professionell und nicht nach Standard-Landingpage aussieht.",
+   "kann": [
+    "Ordnet das Unternehmen einer Kategorie zu (Software, Gaming, Tech, Produkt, Service, Ort) und wählt Farben, Schriften und Hero-Layout",
+    "Eine Sektion pro Bildschirm, einheitliche Ränder, feste Navigation",
+    "Echte Inhalte: UI-Ausschnitte bei Software, lizenzierte Fotos bei anderen Seiten",
+    "Prüft die Seite in Headless Chrome bei 1440, 1024, 768 und 390 Pixel Breite",
+    "Höchstens drei Korrekturrunden vor der Abgabe"
+   ],
+   "beispiel": "Baue eine Website für unseren Fahrradladen. Zielgruppe: Pendler. Stil: ruhig und hochwertig.",
+   "braucht": "Claude Code oder Codex, Node.js 22 oder neuer, Chrome, Edge oder Chromium. Keine API-Keys",
+   "installation": [
+    "npx skills add https://github.com/Leonxlnx/taste-skill --skill design-taste-frontend",
+    "/plugin marketplace add Leonxlnx/taste-skill",
+    "/plugin install taste-skill@taste-skill"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Version 2.5.1, Lizenz MIT. Laut Repository sollen die Ergebnisse auf dem Niveau von figma.com oder x.ai liegen, das ist eine Eigenaussage des Autors. Beispiele liegen im Ordner examples/v2."
+    }
+   ],
+   "stars": 127.3,
+   "wachstum": {
+    "wert": 260,
+    "einheit": "Forks",
+    "zeitraum": "Woche"
+   },
+   "release": "2026-11-07",
+   "lizenz": "MIT",
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "terminal"
+  },
+  {
+   "id": "agent-reach",
+   "name": "Agent-Reach",
+   "repo": "Panniantong/Agent-Reach",
+   "url": null,
+   "typ": "werkzeug",
+   "fokus": false,
+   "zwecke": [
+    "recherche"
+   ],
+   "signale": [],
+   "kurz": "Richtet Tools und einen Skill ein, mit denen der Agent Web, X, Reddit, YouTube und mehr lesen und durchsuchen kann.",
+   "idee": "Ein Agent ist nur so gut wie das, was er lesen kann. Agent-Reach richtet ihm die Zugänge ein.",
+   "erklaerung": "Ein Kommandozeilenwerkzeug, mit dem Agenten Webseiten, YouTube, GitHub und einige Netzwerke lesen und durchsuchen, nur lesend, nie postend. Für optionale Kanäle wird ein Login aus Chrome kopiert. Eher ein Werkzeug als ein Skill.",
+   "gutFuer": "Claude Webseiten, YouTube und einige Netzwerke lesen und durchsuchen lassen. Nur lesen, nie posten.",
+   "kann": [
+    "Sofort nutzbar: GitHub, YouTube (Infos, Suche, Untertitel), Bilibili, V2EX, Websuche und Webseiten lesen",
+    "Optional: LinkedIn, Reddit, Xiaohongshu, Podcasts und weitere",
+    "Experimentell: X, Facebook und Instagram, die können jederzeit ausfallen",
+    "Pro Aktion mehrere Werkzeuge nacheinander, falls das erste ausfällt"
+   ],
+   "beispiel": null,
+   "braucht": "Claude Code oder anderer Agent mit Befehlsausführung. Für optionale Kanäle meist ein Login, für Sprache zu Text ein Groq- oder OpenAI-Key",
+   "installation": [],
+   "mehr": [
+    {
+     "titel": "Einrichten",
+     "text": "Du schickst dem Agenten den Link zur Datei install.md im Repo, er erledigt den Rest. Alle Daten liegen in ~/.agent-reach/. Die README warnt vor einem gleichnamigen PyPI-Paket, das nicht zu diesem Projekt gehört."
+    },
+    {
+     "titel": "Risiken",
+     "text": "Für optionale Kanäle wird eine bestehende Anmeldung aus Chrome in einen Hintergrundbrowser kopiert, meist ist das dein Hauptkonto. Die README empfiehlt ein Zweitkonto, weil Plattformen automatisierte Zugriffe einschränken können. Schlüssel nie im Chat teilen. Lizenz MIT."
+    }
+   ],
+   "stars": 118.8,
+   "wachstum": {
+    "wert": 288,
+    "einheit": "Forks",
+    "zeitraum": "Woche"
+   },
+   "release": "2026-11-01",
+   "lizenz": "MIT",
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "grund": "Ein Kommandozeilenwerkzeug, kein Skill.",
+   "stufe": "terminal"
+  },
+  {
+   "id": "humanizer",
+   "name": "humanizer",
+   "repo": "blader/humanizer",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "texte",
+    "social"
+   ],
+   "signale": [],
+   "kurz": "Schreibt KI-klingende Texte so um, dass sie menschlich wirken, und kann sich an eine Schreibprobe anlehnen. Von blader.",
+   "idee": "KI-Texte haben Muster. Wer die Muster kennt, kann sie gezielt entfernen, ohne den Inhalt anzutasten.",
+   "erklaerung": "35 Muster aus Wikipedias Liste Signs of AI writing werden erkannt und umgeschrieben. Der Skill behält die Aussage, erfindet nichts dazu und kann sich an eine Schreibprobe anlehnen. Die Muster stammen aus einer englischen Liste.",
+   "gutFuer": "KI-Texte natürlicher machen, indem typische KI-Floskeln erkannt und umgeschrieben werden.",
+   "kann": [
+    "Erkennt 35 Muster typischer KI-Texte, abgeleitet aus Wikipedias Liste Signs of AI writing",
+    "Behält die Aussage und erfindet nichts dazu",
+    "Kann mit einer Schreibprobe deinen Stil nachbilden",
+    "Lässt Formulierungen stehen, die auch Menschen nutzen, damit guter Text nicht zerstört wird"
+   ],
+   "beispiel": "Überarbeite diesen Text so, dass er nicht nach KI klingt, aber nichts Neues behauptet: …",
+   "braucht": "Claude.ai (GitHub-ZIP über Customize hochladen), Claude Desktop oder Claude Code",
+   "installation": [
+    "npx skills add blader/humanizer --global",
+    "/plugin marketplace add blader/humanizer",
+    "/plugin install humanizer@humanizer"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Version 2.11.2, Lizenz MIT. Die Muster stammen aus einer englischsprachigen Liste. Wie gut sie bei deutschen Texten greifen, habe ich nicht geprüft. Es gibt viele Forks mit gleichem Namen, achte auf blader/humanizer."
+    }
+   ],
+   "stars": null,
+   "wachstum": null,
+   "release": null,
+   "lizenz": "MIT",
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "einfach"
+  },
+  {
+   "id": "prompt-master",
+   "name": "prompt-master",
+   "repo": "nidhinjs/prompt-master",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "texte",
+    "skills"
+   ],
+   "signale": [
+    "meistgenutzt"
+   ],
+   "kurz": "Baut aus einem Brain-Dump einen fertigen Prompt für über 30 KI-Tools. Der beliebteste Prompt-Skill in meinen Quellen.",
+   "idee": "Jedes KI-Tool will seinen eigenen Prompt. Der Skill kennt die Eigenheiten und baut ihn aus einer groben Idee.",
+   "erklaerung": "Du beschreibst unsortiert, was du willst. Der Skill erkennt das Zielprogramm, etwa Midjourney, Cursor, Sora oder ElevenLabs, und liefert einen zugeschnittenen Prompt. Profile gibt es für über 30 Tools.",
+   "gutFuer": "Aus einer groben Idee den richtigen Prompt für Midjourney, Cursor und Co. bauen.",
+   "kann": [
+    "Grobe Idee rein, fertiger Prompt für das Zieltool raus",
+    "Profile für über 30 Tools, etwa Midjourney, Cursor, Sora, ElevenLabs",
+    "Weniger Nachfragen und Neuversuche"
+   ],
+   "beispiel": "Ich will in Midjourney ein Produktfoto eines E-Bikes im Morgenlicht. Bau mir dafür den Prompt.",
+   "braucht": "Claude.ai (ZIP hochladen) oder Claude Code",
+   "installation": [
+    "git clone https://github.com/nidhinjs/prompt-master.git ~/.claude/skills/prompt-master"
+   ],
+   "mehr": [
+    {
+     "titel": "Was es kann",
+     "text": "Nimmt deine unsortierte Beschreibung, erkennt das Zielprogramm und liefert einen einzelnen, auf dieses Tool zugeschnittenen Prompt. Profile gibt es unter anderem für Claude, ChatGPT, Gemini, Cursor, Claude Code, Midjourney, Sora und ElevenLabs."
+    },
+    {
+     "titel": "Einrichten",
+     "text": "Claude.ai: Repo als ZIP laden, dann Customize, Skills, Upload. Claude Code: den Befehl oben. Danach genügt ein Satz wie: Schreib mir einen Prompt für Midjourney."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Der Skill läuft nur in Claude, die erzeugten Prompts nutzt du überall. Version 1.6.0. Der ausführliche Check steht oben auf der Seite."
+    }
+   ],
+   "stars": 12,
+   "wachstum": null,
+   "release": null,
+   "lizenz": "MIT",
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "einfach"
+  },
+  {
+   "id": "dailyforge",
+   "name": "DailyForge",
+   "repo": "luxie47/DailyForge",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "texte"
+   ],
+   "signale": [],
+   "kurz": "Prompt-Engineering-Skill zum Bauen, Debuggen, Übersetzen, Vergleichen und Bewerten von Prompts.",
+   "idee": "Prompts lassen sich verbessern wie Texte: bauen, vergleichen, bewerten.",
+   "erklaerung": "/dailyforge entwickelt einen Master-Prompt, „prompt translate“ bringt einen GPT- oder Gemini-Prompt ins Claude-Format, „prompt compare“ vergleicht zwei Prompts und nennt den besseren. Ein Nischen-Skill, mehr habe ich nicht belegt.",
+   "gutFuer": "Prompts bauen, vergleichen und bewerten.",
+   "kann": [
+    "/dailyforge: einen Master-Prompt entwickeln",
+    "prompt translate: GPT- oder Gemini-Prompt ins Claude-Format bringen",
+    "prompt compare: zwei Prompts vergleichen und den besseren nennen"
+   ],
+   "beispiel": "prompt compare: Prompt A … Prompt B …",
+   "braucht": "Claude",
+   "installation": [],
+   "mehr": [
+    {
+     "titel": "Was es kann",
+     "text": "Mit /dailyforge entwickelst du einen Master-Prompt. Weitere Befehle: prompt translate wandelt GPT- oder Gemini-Prompts ins Claude-Format um, prompt compare vergleicht zwei Prompts und nennt den besseren."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Das Repo hat noch keine veröffentlichten Releases. Ich habe keine Star-Zahl geprüft, es ist deutlich kleiner als Prompt-Master."
+    }
+   ],
+   "stars": null,
+   "wachstum": null,
+   "release": null,
+   "lizenz": null,
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "terminal"
+  },
+  {
+   "id": "marketingskills",
+   "name": "marketingskills",
+   "repo": "coreyhaines31/marketingskills",
+   "url": null,
+   "typ": "sammlung",
+   "fokus": true,
+   "zwecke": [
+    "marketing",
+    "texte"
+   ],
+   "signale": [
+    "aufsteiger"
+   ],
+   "kurz": "53 Marketing-Skills von Corey Haines: SEO, Texte, Anzeigen, E-Mails, Social Media, Preise und Pläne.",
+   "idee": "Marketing ist ein Handwerk aus Teilaufgaben. 53 Skills zerlegen es: SEO, Texte, Anzeigen, E-Mails, Preise.",
+   "erklaerung": "Du fragst nach einer Marketingaufgabe, der passende Skill wird geladen: Seitentexte schreiben oder straffen, A/B-Tests planen, Anzeigen für Google, Meta und LinkedIn, E-Mail-Sequenzen, Posts für LinkedIn, X, Instagram, TikTok und Facebook, Wettbewerber-Profile und Preise.",
+   "gutFuer": "Marketingaufgaben mit festen Abläufen erledigen: Texte schreiben, Seiten optimieren, Anzeigen, E-Mails und Social-Posts planen.",
+   "kann": [
+    "SEO-Audit, Schema und Sichtbarkeit in KI-Antworten (ai-seo)",
+    "Seitentexte schreiben (copywriting) und bestehende straffen (copy-editing)",
+    "Conversion-Optimierung für Seiten und Formulare, A/B-Tests planen und auswerten",
+    "Anzeigen für Google, Meta und LinkedIn planen und Anzeigentexte schreiben",
+    "E-Mail-Sequenzen, Popups und Lead-Magneten",
+    "Organische Posts für LinkedIn, X, Instagram, TikTok und Facebook (social)",
+    "Wettbewerber-Profile, Preise und Pakete, Launch- und Marketingpläne"
+   ],
+   "beispiel": "Schreibe den Text für meine Produktseite zu E-Bike-Akkus. Zielgruppe: Pendler. Nutze copywriting.",
+   "braucht": "Claude.ai (ZIP aus den Releases hochladen) oder Claude Code",
+   "installation": [
+    "npx skills add coreyhaines31/marketingskills",
+    "npx skills add coreyhaines31/marketingskills --list",
+    "/plugin marketplace add coreyhaines31/marketingskills",
+    "/plugin install marketing-skills"
+   ],
+   "mehr": [
+    {
+     "titel": "Grundlage",
+     "text": "Der Skill product-marketing legt eine Kontextdatei zu deinem Unternehmen an (.agents/product-marketing.md). Alle anderen Skills lesen sie zuerst. Du beschreibst also einmal, wer ihr seid und wen ihr erreichen wollt."
+    },
+    {
+     "titel": "Alle Themen",
+     "text": "Außerdem enthalten: Attribution (welcher Kanal bringt Umsatz), Conversion-Tracking für Google Ads, Meta, GA4, LinkedIn und TikTok, Influencer-Marketing, Empfehlungsprogramme, Backlinks, PR, SMS und WhatsApp, Verzeichniseinträge, Kundenforschung und Vertriebsunterlagen."
+    },
+    {
+     "titel": "Passt es zu euch?",
+     "text": "Meine Einschätzung: Viele Skills sind auf Software-Produkte zugeschnitten (Onboarding, Paywalls, Churn). Für einen E-Bike-Shop passen vor allem copywriting, seo-audit, cro, ads, emails, social, pricing und competitor-profiling."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Die README nennt Partner (Converly, Ploy, AISA, Omnia, Livestorm) und sagt, sie beeinflussen die Empfehlungen der Kern-Skills nicht. Beim Wechsel von Version 1 auf 2 wurden 17 Skills umbenannt. Ein Begleitguide „Coding for Marketers“ ist verlinkt. 64k Stars, 9,4k Forks laut Seite."
+    }
+   ],
+   "stars": null,
+   "wachstum": null,
+   "release": null,
+   "lizenz": "MIT",
+   "status": "gelesen",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "einfach"
+  },
+  {
+   "id": "social-media-research-skills",
+   "name": "social-media-research-skills",
+   "repo": "ScrapeCreators/social-media-research-skills",
+   "url": null,
+   "typ": "sammlung",
+   "fokus": true,
+   "zwecke": [
+    "social",
+    "recherche",
+    "marketing"
+   ],
+   "signale": [
+    "kommend"
+   ],
+   "kurz": "Skills zur Auswertung öffentlicher Social-Media-Daten über die ScrapeCreators-Schnittstelle.",
+   "idee": "Statt zu raten, was funktioniert, schaut man, was bei anderen schon funktioniert hat.",
+   "erklaerung": "Die Skills werten öffentliche Social-Media-Daten über die ScrapeCreators-Schnittstelle aus: Ausreißer-Posts, Kommentare, Konkurrenz-Anzeigen und Trends. Dafür brauchst du einen API-Key, dessen Preise auf scrapecreators.com stehen.",
+   "gutFuer": "Herausfinden, was bei anderen auf Social Media funktioniert: Ausreißer-Posts, Trends, Kommentare und Konkurrenz-Anzeigen auswerten.",
+   "kann": [
+    "Posts finden, die weit über dem Normalwert eines Accounts liegen, und Hooks ableiten",
+    "Kommentare nach Fragen, Einwänden und der Sprache der Zielgruppe durchsuchen",
+    "Anzeigen der Konkurrenz in Meta, Google und LinkedIn analysieren",
+    "Trends, Hashtags und Formate in einer Nische finden",
+    "Videos und Posts in LinkedIn-Posts oder Threads umwandeln"
+   ],
+   "beispiel": "Finde Posts in meiner Nische, die weit über dem Normalwert des Accounts liegen, und leite daraus Hooks ab.",
+   "braucht": "ScrapeCreators-API-Key (Preise auf scrapecreators.com prüfen) und ein Agent wie Claude Code",
+   "installation": [
+    "npx skills add ScrapeCreators/social-media-research-skills"
+   ],
+   "mehr": [
+    {
+     "titel": "Plattformen",
+     "text": "Laut Beschreibung TikTok, Instagram, YouTube, Reddit, X, LinkedIn, Facebook, Threads, Bluesky, Pinterest, Rumble und Anzeigenbibliotheken. Es werden nur öffentliche Daten genutzt."
+    },
+    {
+     "titel": "Alle Skills",
+     "text": "outlier-post-finder, transcript-intelligence, comment-mining, competitor-social-research, ad-library-teardown, trend-discovery, influencer-prospecting, audience-research, social-listening-brief, product-demand-research, creator-profile-teardown, content-repurposing und scrapecreators-api."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Die Seite zählt 13 Skills, andere Ranglisten nennen 11. Der Key kommt von einem externen Anbieter, deine Suchanfragen laufen also über dessen Dienst."
+    }
+   ],
+   "stars": null,
+   "wachstum": null,
+   "release": null,
+   "lizenz": "MIT",
+   "status": "gelesen",
+   "hinweise": [
+    "Braucht API-Key"
+   ],
+   "gelesen": null,
+   "stufe": "terminal"
+  },
+  {
+   "id": "magpie",
+   "name": "magpie",
+   "repo": "yetone/magpie",
+   "url": null,
+   "typ": "werkzeug",
+   "fokus": false,
+   "zwecke": [
+    "extra"
+   ],
+   "signale": [
+    "aufsteiger"
+   ],
+   "kurz": "Lokales Gateway, über das Claude Code, Codex und andere Agenten fremde Modelle und mehrere Abos nutzen.",
+   "idee": "Mehrere KI-Abos wie eines nutzen: Wenn ein Konto leer ist, übernimmt das nächste.",
+   "erklaerung": "Ein lokales Gateway übersetzt zwischen den Schnittstellen von OpenAI, Anthropic und Gemini. Du hinterlegst mehrere Konten, bei leerem Kontingent wird gewechselt. Eine Anwendung für Agenten, kein Skill. Nutzungsbedingungen der Anbieter vorher prüfen.",
+   "gutFuer": "Mehrere bezahlte KI-Abos zusammenschalten: Ist das Kontingent eines Kontos leer, übernimmt automatisch das nächste.",
+   "kann": [
+    "Läuft lokal auf deinem Rechner und übersetzt zwischen den Schnittstellen von OpenAI, Anthropic und Gemini",
+    "Mehrere Konten pro Abo hinterlegen, bei leerem Kontingent wird gewechselt",
+    "Modelle über die Menüleiste auswählen"
+   ],
+   "beispiel": null,
+   "braucht": "Mac, Windows, Linux oder Docker; der Agent muss installiert sein",
+   "installation": [],
+   "mehr": [
+    {
+     "titel": "Für wen",
+     "text": "Für Leute, die mehrere Agenten, Anbieter oder Konten nutzen. Wer nur einen Agenten im eigenen Abo verwendet, braucht es laut Seite nicht."
+    },
+    {
+     "titel": "Risiken",
+     "text": "magpie liest für die Abo-Erkennung die Anmeldedaten der Agenten, auch aus dem Schlüsselbund. Das lässt sich abschalten. Prompts und Antworten gehen an die Anbieter, die du nutzt. Einmal täglich sendet es eine anonyme Nutzungsmeldung, abschaltbar mit DO_NOT_TRACK=1."
+    },
+    {
+     "titel": "Wichtig",
+     "text": "Ob das Wechseln zwischen Abos mit den Nutzungsbedingungen der Anbieter vereinbar ist, behandelt die Seite nicht. Das solltest du selbst prüfen, bevor du es einsetzt. Installation über usemagpie.ai, ein curl-Skript, go install oder Docker."
+    }
+   ],
+   "stars": null,
+   "wachstum": {
+    "wert": 2172,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
+   "release": null,
+   "lizenz": "MIT",
+   "status": "gelesen",
+   "hinweise": [
+    "Nutzungsbedingungen prüfen"
+   ],
+   "gelesen": null,
+   "grund": "Ein Gateway für KI-Konten, kein Skill.",
+   "stufe": "terminal"
+  },
+  {
+   "id": "stickman-video-director",
+   "name": "stickman-video-director",
+   "repo": "kaomei/stickman-video-director",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "video",
+    "social"
+   ],
+   "signale": [
+    "kommend"
+   ],
+   "kurz": "Skill, der aus einem Skript, Thema, Artikel oder Link animierte Strichmännchen-Videos erstellt.",
+   "idee": "Gesichtslose Videos brauchen keine Kamera, wenn Figur, Ton und Schnitt automatisch entstehen.",
+   "erklaerung": "Aus Skript, Thema, Artikel oder Link entsteht ein Strichmännchen-Video in 16:9 oder 9:16, mit Voiceover, Untertiteln, Musik und Effekten in 16 Stilen. Danach liefert der Skill Thumbnail, Titel, Beschreibung und einen angepinnten Kommentar.",
+   "gutFuer": "Gesichtslose Videos für YouTube, Shorts und TikTok bauen, ohne selbst zu filmen oder zu sprechen.",
+   "kann": [
+    "Aus Skript, Thema, Artikel oder Link ein animiertes Strichmännchen-Video erzeugen",
+    "16:9 für YouTube oder 9:16 für Shorts und TikTok",
+    "Voiceover, Untertitel, Hintergrundmusik und Soundeffekte",
+    "16 Stile, etwa Schwarz-Weiß, Höhlenmalerei oder Ghibli-Look",
+    "Danach Thumbnail, Titel, Beschreibung und angepinnten Kommentar"
+   ],
+   "beispiel": "Mach aus diesem Artikel ein 60-Sekunden-Video im Hochformat: …",
+   "braucht": "Claude Code oder Codex. Modus A braucht Guthaben bei einem Videodienst, Modus B rendert lokal ohne Videomodell-Credits",
+   "installation": [],
+   "mehr": [
+    {
+     "titel": "Zwei Modi",
+     "text": "Modus A erstellt Storyboard und Szenen-Prompts für Videomodelle wie Google Flow. Modus B animiert Ebenen-Assets per Code und rendert lokal."
+    },
+    {
+     "titel": "Ablauf",
+     "text": "Du schickst den Repo-Link an den Agenten, er liest SKILL.md. Dann wählst du Stil und Modus, bekommst erst Gliederung und Storyboard bzw. Vorschau und gibst frei. Änderungen sind abschnittsweise möglich."
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Die README enthält Sponsorenhinweise, die nicht Teil des Skills sind. Die Zahl der Stile nennt sie mit 16, die Metadaten mit über 20. Die Rangliste meldete +275 Stars an einem Tag."
+    }
+   ],
+   "stars": null,
+   "wachstum": null,
+   "release": null,
+   "lizenz": "MIT",
+   "status": "gelesen",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "terminal"
+  },
+  {
+   "id": "find-skills",
+   "name": "find-skills (Vercel)",
+   "repo": "vercel-labs/skills",
+   "url": null,
+   "typ": "skill",
+   "fokus": true,
+   "zwecke": [
+    "skills"
+   ],
+   "signale": [
+    "meistgenutzt"
+   ],
+   "kurz": "Der meistinstallierte Skill, der Claude beim Suchen und Installieren weiterer Skills hilft.",
+   "idee": "Skills werden zu viele zum Durchsuchen. Also lässt man Claude suchen.",
+   "erklaerung": "Der Skill reagiert auf Fragen wie „Gibt es einen Skill für X?“, sucht über die npx-skills-Kommandos und Ranglisten und installiert Treffer auf Wunsch. Laut Skillselion rund 2,36 Mio. Installs. Ich habe nur Beschreibungen gelesen, nicht die README.",
+   "gutFuer": "Claude fragen können, ob es für eine Aufgabe schon einen Skill gibt, und ihn gleich finden und installieren lassen.",
+   "kann": [
+    "Reagiert auf Fragen wie: Wie mache ich X? oder: Finde einen Skill für X",
+    "Sucht über die npx-skills-Kommandos und Ranglisten",
+    "Empfiehlt geprüfte Skill-Pakete und installiert sie auf Wunsch"
+   ],
+   "beispiel": "Gibt es einen Skill, der Produktbeschreibungen für einen Onlineshop schreibt?",
+   "braucht": "Claude Code mit Node (npx)",
+   "installation": [
+    "npx skills add https://github.com/vercel-labs/skills --skill find-skills"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Zahlen laut Skillselion: rund 2,36 Mio. Installs und 21,7k Stars. Ich habe nur Beschreibungen gelesen, nicht die README selbst. Die Installs stammen von skills.sh und sind nicht mit den Kopien auf claudepluginhub vergleichbar."
+    }
+   ],
+   "stars": null,
+   "wachstum": null,
+   "release": null,
+   "lizenz": null,
+   "status": "rangliste",
+   "hinweise": [],
+   "gelesen": null,
+   "stufe": "terminal"
+  },
+  {
+   "id": "andrej-karpathy-skills",
+   "name": "andrej-karpathy-skills",
+   "repo": "forrestchang/andrej-karpathy-skills",
+   "typ": "plugin",
+   "zwecke": [
+    "dev"
+   ],
+   "signale": [
+    "meistgenutzt"
+   ],
+   "stars": 237.5,
+   "lizenz": "MIT",
+   "gelesen": "2026-11-30",
+   "kurz": "Eine CLAUDE.md mit vier Grundsätzen, die Claude beim Programmieren weniger vorschnell und weniger ausufernd machen.",
+   "idee": "Viele Fehler der KI beim Programmieren sind Verhaltensfehler: zu schnell losgelegt, zu viel gebaut, zu viel angefasst. Vier kurze Regeln bremsen genau das.",
+   "erklaerung": "Die Datei fasst Beobachtungen über typische KI-Fehler in vier Grundsätze: erst denken, dann programmieren; einfach halten; nur ändern, was nötig ist; mit überprüfbarem Ziel arbeiten. Sie gilt als Plugin oder wird als CLAUDE.md ins Projekt kopiert.",
+   "gutFuer": "Wer will, dass Claude Aufgaben genauer eingrenzt und keine ungefragten Umbauten macht.",
+   "kann": [
+    "Zwingt Claude, Annahmen offen zu nennen, bevor es Code schreibt",
+    "Hält Lösungen klein, ohne ungefragte Zusatzfunktionen",
+    "Beschränkt Änderungen auf das, was die Aufgabe verlangt",
+    "Formuliert Aufgaben als überprüfbares Ziel"
+   ],
+   "beispiel": "(wirkt automatisch) Behebe den Fehler im Warenkorb und ändere nichts anderes.",
+   "braucht": "Claude Code oder ein Projekt mit CLAUDE.md",
+   "installation": [
+    "/plugin marketplace add forrestchang/andrej-karpathy-skills",
+    "/plugin install andrej-karpathy-skills@karpathy-skills"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Die Regeln sind für nichttriviale Aufgaben gedacht, bei Kleinigkeiten bremsen sie eher. Die Sterne-Zahl schwankt je nach Quelle (237,5k laut einer Spiegel-Seite), prüfe sie auf GitHub."
+    }
+   ],
+   "hinweise": [
+    "Sterne-Angabe je nach Quelle unterschiedlich"
+   ],
+   "fokus": true,
+   "url": null,
+   "wachstum": null,
+   "release": null,
+   "status": "gelesen",
+   "stufe": "terminal"
+  },
+  {
+   "id": "i-have-adhd",
+   "name": "i-have-adhd",
+   "repo": "ayghri/i-have-adhd",
+   "typ": "skill",
+   "zwecke": [
+    "texte",
+    "extra"
+   ],
+   "signale": [
+    "aufsteiger"
+   ],
+   "stars": 62.6,
+   "lizenz": "MIT",
+   "gelesen": "2026-11-27",
+   "kurz": "Zehn Regeln, damit Claude kurz, nummeriert und mit klarem nächsten Schritt antwortet.",
+   "idee": "Wer sich schwer in langen Antworten zurechtfindet, braucht Struktur statt Fülltext: Handlung zuerst, ein Schritt nach dem anderen.",
+   "erklaerung": "Der Skill ändert den Antwortstil: Handlung vor Erklärung, nummerierte Schritte, konkrete Minutenangaben, höchstens fünf Punkte pro Liste, kein Einleitungs- und Schlusssatz und am Ende immer der nächste Schritt. Nützlich für alle, die lange KI-Antworten anstrengend finden.",
+   "gutFuer": "Alle, die kurze, klar gegliederte Antworten wollen.",
+   "kann": [
+    "Antwortet mit der Handlung zuerst",
+    "Nummeriert Schritte und nennt Minuten",
+    "Hält Listen auf höchstens fünf Punkte",
+    "Endet mit einem konkreten nächsten Schritt"
+   ],
+   "beispiel": "Plane meinen Vormittag: Newsletter schreiben, Shop-Texte prüfen, Social-Media-Beiträge planen.",
+   "braucht": "Claude Code, Claude.ai oder ein Agent mit Skill-Unterstützung",
+   "installation": [
+    "Siehe README: Skill-Ordner in den Skills-Ordner deines Agenten kopieren"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Der Name verweist auf ADHS, der Skill ist aber ein reiner Schreibstil und keine Therapie."
+    }
+   ],
+   "fokus": true,
+   "url": null,
+   "wachstum": null,
+   "release": null,
+   "status": "gelesen",
+   "hinweise": [],
+   "stufe": "einfach"
+  },
+  {
+   "id": "claude-skills-alirezarezvani",
+   "name": "claude-skills (alirezarezvani)",
+   "repo": "alirezarezvani/claude-skills",
+   "typ": "sammlung",
+   "zwecke": [
+    "marketing",
+    "dev",
+    "office"
+   ],
+   "signale": [],
+   "stars": null,
+   "lizenz": "MIT",
+   "gelesen": "2026-10-25",
+   "kurz": "Riesige Sammlung mit rund 400 Skills in 20 Bereichen, darunter 50 Marketing- und 46 Führungs-Skills.",
+   "idee": "Statt für jede Aufgabe einzeln zu suchen, liegt ein Katalog bereit, der von Marketing über Technik bis zur Geschäftsführung reicht.",
+   "erklaerung": "Die Sammlung ordnet ihre Skills in Bereiche wie Marketing, Produkt, Technik, Compliance und C-Level. Die Zahlen schwanken in der README (zum Beispiel 398 Skills), nimm sie als Größenordnung. Du installierst einzelne Bereiche über den Marketplace.",
+   "gutFuer": "Wer eine breite Auswahl an Fachskills an einem Ort will.",
+   "kann": [
+    "Skills für Marketing, Produkt, Technik und Führung",
+    "Installation bereichsweise",
+    "Auch für andere Agenten nutzbar, laut README"
+   ],
+   "beispiel": null,
+   "braucht": "Claude Code",
+   "installation": [
+    "/plugin marketplace add alirezarezvani/claude-skills"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Bei so vielen Skills lohnt es sich, nur die passenden Bereiche zu installieren. Qualität und Aktualität variieren je Skill, sieh dir einen Skill an, bevor du ihm vertraust."
+    }
+   ],
+   "hinweise": [
+    "Anzahl Skills in der README uneinheitlich",
+    "Sterne nicht belegt"
+   ],
+   "fokus": true,
+   "url": null,
+   "wachstum": null,
+   "release": null,
+   "status": "gelesen",
+   "stufe": "terminal"
+  },
+  {
+   "id": "ai-research-skills",
+   "name": "AI-Research-SKILLs",
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "typ": "sammlung",
+   "zwecke": [
+    "recherche",
+    "dev"
+   ],
+   "signale": [],
+   "stars": 11.4,
+   "lizenz": "MIT",
+   "gelesen": "2026-11-03",
+   "kurz": "98 Skills in 23 Kategorien für KI-Forschung, vom Training bis zur Auswertung.",
+   "idee": "Forschung mit Sprachmodellen hat viele Spezialwerkzeuge. Die Sammlung gibt Claude das Fachwissen dazu in handlichen Stücken.",
+   "erklaerung": "Die Skills decken typische Arbeitsschritte der KI-Forschung ab: Modelle trainieren, feinabstimmen, auswerten und veröffentlichen. Ein eigener Installer wählt passende Skills aus. Das ist Fachmaterial für Menschen, die mit Modellen arbeiten, nicht für den Büroalltag.",
+   "gutFuer": "Entwickler und Forschende, die KI-Modelle trainieren oder auswerten.",
+   "kann": [
+    "98 Skills in 23 Kategorien",
+    "Installer wählt passende Skills",
+    "Deckt Training, Feinabstimmung und Auswertung ab"
+   ],
+   "beispiel": null,
+   "braucht": "Node.js, Claude Code oder ein anderer Agent",
+   "installation": [
+    "npx @orchestra-research/ai-research-skills"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Sehr spezialisiert. Für Marketing oder Büroarbeit bringt die Sammlung nichts."
+    }
+   ],
+   "fokus": true,
+   "url": null,
+   "wachstum": null,
+   "release": null,
+   "status": "gelesen",
+   "hinweise": [],
+   "stufe": "terminal"
+  },
+  {
+   "id": "stop-slop",
+   "name": "stop-slop",
+   "repo": "hardikpandya/stop-slop",
+   "typ": "skill",
+   "zwecke": [
+    "texte",
+    "marketing",
+    "social"
+   ],
+   "signale": [
+    "aufsteiger"
+   ],
+   "stars": 19.1,
+   "lizenz": "MIT",
+   "gelesen": "2026-11-22",
+   "kurz": "Findet und entfernt typische KI-Floskeln aus Texten und bewertet das Ergebnis in fünf Dimensionen.",
+   "idee": "Wer KI-Floskeln benennt, kann sie streichen. Der Skill ist eine Streichliste mit Punktewertung.",
+   "erklaerung": "Der Skill prüft Prosa auf Muster wie Füllphrasen, Pseudo-Spannungsbögen und Floskel-Einstiege. Danach bewertet er den Text in fünf Dimensionen von 1 bis 10 und fordert eine Überarbeitung, wenn die Summe unter 35 von 50 liegt. Die Muster sind englisch, bei deutschen Texten greifen sie nur teilweise.",
+   "gutFuer": "Alle, die Entwürfe von Claude vor dem Veröffentlichen entschlacken wollen.",
+   "kann": [
+    "Erkennt KI-typische Floskeln",
+    "Bewertet Texte in fünf Dimensionen",
+    "Verlangt Überarbeitung unter 35 von 50 Punkten"
+   ],
+   "beispiel": "Prüfe diesen LinkedIn-Entwurf mit stop-slop und überarbeite ihn: …",
+   "braucht": "Claude Code, Claude.ai oder anderer Agent mit Skills",
+   "installation": [
+    "Siehe README: Skill-Ordner in den Skills-Ordner kopieren"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Muster stammen aus dem Englischen. Für deutsche Texte ergänzend den humanizer-Skill ausprobieren und das Ergebnis selbst lesen."
+    }
+   ],
+   "hinweise": [
+    "Muster nur auf Englisch"
+   ],
+   "fokus": true,
+   "url": null,
+   "wachstum": null,
+   "release": null,
+   "status": "gelesen",
+   "stufe": "einfach"
+  },
+  {
+   "id": "frontend-slides",
+   "name": "frontend-slides",
+   "repo": "zarazhangrui/frontend-slides",
+   "typ": "skill",
+   "zwecke": [
+    "design",
+    "office"
+   ],
+   "signale": [],
+   "stars": null,
+   "lizenz": "MIT",
+   "gelesen": "2026-11-01",
+   "kurz": "Baut Präsentationen als HTML-Seiten, mit drei Stilvorschauen zur Auswahl und PPTX-Umwandlung.",
+   "idee": "Eine Präsentation ist eine Webseite mit Seitenwechsel. Als HTML lässt sie sich überall öffnen und schick animieren.",
+   "erklaerung": "Du beschreibst Thema und Stimmung, der Skill zeigt drei Stilvorschauen und baut danach die ganze Präsentation als HTML. Vorhandene PowerPoint-Dateien wandelt er um. Es gibt 34 Bold-Vorlagen.",
+   "gutFuer": "Wer eine optisch auffällige Präsentation ohne PowerPoint bauen will.",
+   "kann": [
+    "Drei Stilvorschauen zur Auswahl",
+    "Baut die Präsentation als HTML",
+    "Wandelt PPTX um",
+    "34 Vorlagen im Bold-Stil"
+   ],
+   "beispiel": "Baue eine Präsentation zu unserer Social-Media-Strategie 2027. Stil: ruhig, großzügig.",
+   "braucht": "Claude Code",
+   "installation": [
+    "/plugin marketplace add https://github.com/zarazhangrui/frontend-slides",
+    "/plugin install frontend-slides@frontend-slides"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Das Ergebnis ist eine HTML-Datei. Wer eine .pptx braucht, muss sie exportieren oder umwandeln und das Ergebnis prüfen."
+    }
+   ],
+   "fokus": true,
+   "url": null,
+   "wachstum": null,
+   "release": null,
+   "status": "gelesen",
+   "hinweise": [],
+   "stufe": "terminal"
+  },
+  {
+   "id": "vercel-agent-skills",
+   "name": "agent-skills (Vercel)",
+   "repo": "vercel-labs/agent-skills",
+   "typ": "sammlung",
+   "zwecke": [
+    "dev",
+    "design"
+   ],
+   "signale": [],
+   "stars": 33.6,
+   "lizenz": "MIT",
+   "gelesen": "2026-11-05",
+   "kurz": "Offizielle Skills von Vercel für React, Web-Design-Prüfung, Schreibstil und Deployment.",
+   "idee": "Das Wissen eines Plattform-Anbieters als Regelwerk: Wie sieht guter React-Code aus, wie gutes Web-Design?",
+   "erklaerung": "Enthalten sind react-best-practices (über 40 Regeln), web-design-guidelines (über 100), writing-guidelines (über 80), react-native-guidelines und deploy-to-vercel. Claude wendet die Regeln beim Schreiben und Prüfen von Code an.",
+   "gutFuer": "React-Entwickler und alle, die Webseiten gegen Richtlinien prüfen lassen wollen.",
+   "kann": [
+    "Über 40 React-Regeln",
+    "Über 100 Web-Design-Regeln zum Prüfen",
+    "Über 80 Schreibregeln",
+    "React-Native-Regeln",
+    "Deployment auf Vercel"
+   ],
+   "beispiel": "Prüfe diese Seite gegen die web-design-guidelines und liste die Verstöße.",
+   "braucht": "Node.js, Claude Code oder anderer Agent",
+   "installation": [
+    "npx skills add vercel-labs/agent-skills"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Das Deployment-Skill setzt ein Vercel-Konto voraus."
+    }
+   ],
+   "enthaelt": [
+    {
+     "name": "react-best-practices",
+     "text": "Über 40 Regeln für performanten React-Code."
+    },
+    {
+     "name": "web-design-guidelines",
+     "text": "Über 100 Prüfregeln für Oberflächen."
+    },
+    {
+     "name": "writing-guidelines",
+     "text": "Über 80 Regeln für Schreibstil."
+    },
+    {
+     "name": "react-native-guidelines",
+     "text": "Regeln für mobile Apps."
+    },
+    {
+     "name": "deploy-to-vercel",
+     "text": "Veröffentlicht ein Projekt bei Vercel."
+    }
+   ],
+   "fokus": true,
+   "url": null,
+   "wachstum": null,
+   "release": null,
+   "status": "gelesen",
+   "hinweise": [],
+   "stufe": "terminal"
+  },
+  {
+   "id": "playwright-skill",
+   "name": "playwright-skill",
+   "repo": "lackeyjb/playwright-skill",
+   "typ": "skill",
+   "zwecke": [
+    "dev"
+   ],
+   "signale": [],
+   "stars": null,
+   "lizenz": "MIT",
+   "gelesen": "2026-11-20",
+   "kurz": "Claude schreibt und startet Playwright-Skripte, um Webseiten im Browser zu testen oder zu bedienen.",
+   "idee": "Eine Webseite zu prüfen heißt, sie zu benutzen. Der Skill lässt Claude einen echten Browser steuern.",
+   "erklaerung": "Claude schreibt für jede Aufgabe ein eigenes Playwright-Skript und führt es aus. Der Browser ist standardmäßig sichtbar, du siehst also zu. Typische Aufgaben: Formulare testen, Links prüfen, Screenshots machen.",
+   "gutFuer": "Wer Seiten oder Formulare automatisch testen lassen will.",
+   "kann": [
+    "Schreibt Browser-Skripte selbst",
+    "Testet Formulare, Links und Layouts",
+    "Macht Screenshots",
+    "Browser sichtbar, damit du zusehen kannst"
+   ],
+   "beispiel": "Teste das Kontaktformular auf localhost:3000 mit einer ungültigen E-Mail-Adresse.",
+   "braucht": "Node.js, Claude Code",
+   "installation": [
+    "Siehe README: Plugin oder Skill-Ordner einrichten, danach Playwright installieren"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Die erzeugten Skripte laufen auf deinem Rechner. Lies sie, bevor du sie auf fremden oder produktiven Seiten laufen lässt."
+    }
+   ],
+   "fokus": true,
+   "url": null,
+   "wachstum": null,
+   "release": null,
+   "status": "gelesen",
+   "hinweise": [],
+   "stufe": "terminal"
+  },
+  {
+   "id": "trailofbits-skills",
+   "name": "trailofbits/skills",
+   "repo": "trailofbits/skills",
+   "typ": "sammlung",
+   "zwecke": [
+    "security",
+    "dev"
+   ],
+   "signale": [],
+   "stars": null,
+   "lizenz": "CC-BY-SA-4.0",
+   "gelesen": "2026-10-18",
+   "kurz": "Sicherheits-Skills der Beratungsfirma Trail of Bits für Code-Analyse und Review.",
+   "idee": "Sicherheitsprüfung nach den Methoden von Profis, als Plugins für Claude.",
+   "erklaerung": "Der Marketplace enthält Plugins wie static-analysis, variant-analysis und differential-review. Sie führen Claude durch Analyse-Verfahren, die Sicherheitsforscher nutzen, etwa den Vergleich zweier Code-Stände auf neue Schwachstellen.",
+   "gutFuer": "Entwickler und Prüfer, die Code auf Schwachstellen untersuchen wollen.",
+   "kann": [
+    "Statische Analyse",
+    "Suche nach Varianten bekannter Fehler",
+    "Review von Code-Unterschieden"
+   ],
+   "beispiel": null,
+   "braucht": "Claude Code",
+   "installation": [
+    "/plugin marketplace add trailofbits/skills"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Lizenz CC-BY-SA-4.0, also mit Namensnennung und gleicher Weitergabe. Nur eigenen oder freigegebenen Code prüfen."
+    }
+   ],
+   "fokus": true,
+   "url": null,
+   "wachstum": null,
+   "release": null,
+   "status": "gelesen",
+   "hinweise": [],
+   "stufe": "terminal"
+  },
+  {
+   "id": "skill-seekers",
+   "name": "Skill_Seekers",
+   "repo": "yusufkaraaslan/Skill_Seekers",
+   "typ": "werkzeug",
+   "zwecke": [
+    "skills"
+   ],
+   "signale": [],
+   "stars": 15.4,
+   "lizenz": "MIT",
+   "gelesen": "2026-12-05",
+   "kurz": "Macht aus Dokus, Repositories und PDFs fertige Skill-Pakete.",
+   "idee": "Wissen liegt oft in Handbüchern und Repos. Das Werkzeug wandelt es in ein Format um, das Claude als Skill laden kann.",
+   "erklaerung": "Das Kommandozeilenprogramm liest bis zu 18 Quellarten (Dokumentationsseiten, GitHub-Repos, PDFs und mehr) und erzeugt daraus SKILL.md-Pakete als ZIP. Du lädst sie in Claude hoch oder legst sie in den Skills-Ordner.",
+   "gutFuer": "Wer das Wissen aus einer bestimmten Dokumentation als Skill braucht.",
+   "kann": [
+    "Liest Doku-Seiten, Repos und PDFs",
+    "Erzeugt SKILL.md-Pakete als ZIP",
+    "Über 18 Quellarten"
+   ],
+   "beispiel": null,
+   "braucht": "Python 3.10 oder neuer",
+   "installation": [
+    "pip install skill-seekers"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Ein Programm, kein Skill. Prüfe erzeugte Skills, bevor du sie nutzt, besonders bei fremden Quellen."
+    }
+   ],
+   "fokus": true,
+   "url": null,
+   "wachstum": null,
+   "release": null,
+   "status": "gelesen",
+   "hinweise": [],
+   "stufe": "terminal"
+  },
+  {
+   "id": "charlie947-social-media-skills",
+   "name": "social-media-skills (charlie947)",
+   "repo": "charlie947/social-media-skills",
+   "typ": "sammlung",
+   "zwecke": [
+    "social",
+    "marketing",
+    "texte"
+   ],
+   "signale": [],
+   "stars": null,
+   "lizenz": "MIT",
+   "gelesen": "2026-11-30",
+   "kurz": "17 Skills für Social Media: eigene Stimme finden, Posts schreiben, Profil und Hooks verbessern.",
+   "idee": "Gute Posts klingen nach einem Menschen. Deshalb kommt zuerst die Stimme, dann alles andere.",
+   "erklaerung": "Der erste Skill, voice-builder, lernt deinen Schreibstil. Danach folgen post-writer, profile-optimizer, hook-generator, content-matrix, analytics-dashboard und weitere. Einige brauchen Zugänge wie Apify oder Gemini.",
+   "gutFuer": "Wer regelmäßig für LinkedIn und Co. schreibt.",
+   "kann": [
+    "Schreibstil lernen",
+    "Posts entwerfen",
+    "Profil optimieren",
+    "Hooks erzeugen",
+    "Inhaltsplan bauen",
+    "Auswertung"
+   ],
+   "beispiel": "Lerne meinen Schreibstil aus diesen drei Posts und schreibe dann einen Post über …",
+   "braucht": "Claude Desktop oder Claude Code; einzelne Skills brauchen Apify oder Gemini",
+   "installation": [
+    "ZIP in Claude Desktop hochladen oder",
+    "/plugin marketplace add charlie947/social-media-skills"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Prüfe vor der Nutzung, welche Skills Zugangsdaten verlangen."
+    }
+   ],
+   "fokus": true,
+   "url": null,
+   "wachstum": null,
+   "release": null,
+   "status": "gelesen",
+   "hinweise": [],
+   "stufe": "einfach"
+  },
+  {
+   "id": "linkedin-skills",
+   "name": "linkedin-skills",
+   "repo": "sergebulaev/linkedin-skills",
+   "typ": "sammlung",
+   "zwecke": [
+    "social",
+    "texte"
+   ],
+   "signale": [],
+   "stars": null,
+   "lizenz": "MIT",
+   "gelesen": "2026-11-15",
+   "kurz": "12 LinkedIn-Skills: Posts, Kommentare, Profil, Inhaltsplan und ein Humanizer.",
+   "idee": "LinkedIn ist ein eigenes Handwerk. Entwürfe zuerst, veröffentlicht wird nur nach deiner Freigabe.",
+   "erklaerung": "Zwölf Skills, darunter Post Writer, Comment Drafter, Humanizer, Content Planner, Profile Optimizer und Interviewer. Laut README läuft das in Claude.ai mit bezahltem Plan und Codeausführung. Die Skills legen Entwürfe vor und veröffentlichen nichts selbst.",
+   "gutFuer": "Wer LinkedIn regelmäßig bespielt und Entwürfe vorbereiten lassen will.",
+   "kann": [
+    "Posts schreiben",
+    "Kommentare vorschlagen",
+    "Profil verbessern",
+    "Inhalte planen",
+    "Humanizer gegen KI-Ton",
+    "Interviewer holt dein Wissen ab"
+   ],
+   "beispiel": "Schreibe drei Post-Entwürfe zu meinem Thema E-Bike-Akkus im Winter.",
+   "braucht": "Claude.ai mit bezahltem Plan und Codeausführung, oder Claude Code",
+   "installation": [
+    "Siehe README: ZIP hochladen oder Plugin installieren"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Veröffentliche nichts, ohne selbst gelesen zu haben."
+    }
+   ],
+   "fokus": true,
+   "url": null,
+   "wachstum": null,
+   "release": null,
+   "status": "gelesen",
+   "hinweise": [],
+   "stufe": "einfach"
+  },
+  {
+   "id": "skillcompass",
+   "name": "SkillCompass",
+   "repo": "Evol-ai/SkillCompass",
+   "typ": "werkzeug",
+   "zwecke": [
+    "skills"
+   ],
+   "signale": [],
+   "stars": 0.212,
+   "lizenz": "MIT",
+   "gelesen": "2026-10-23",
+   "kurz": "Bewertet Skills in sechs Dimensionen und gibt ein Urteil: bestanden, Vorsicht oder durchgefallen.",
+   "idee": "Vor dem Installieren eines Skills sollte man wissen, ob er taugt. SkillCompass macht aus Bauchgefühl eine Prüfung.",
+   "erklaerung": "Der Skill prüft Struktur, Trigger, Sicherheit, Funktion, Vergleich und Einzigartigkeit eines Skills und vergibt PASS, CAUTION oder FAIL. So findest du Skills, die falsch ausgelöst werden oder riskante Befehle enthalten.",
+   "gutFuer": "Wer eigene oder fremde Skills prüfen will.",
+   "kann": [
+    "Bewertet in sechs Dimensionen",
+    "Urteil PASS, CAUTION oder FAIL",
+    "Prüft Sicherheit des Skills"
+   ],
+   "beispiel": "Bewerte den Skill im Ordner ./mein-skill mit SkillCompass.",
+   "braucht": "Node 18 oder neuer",
+   "installation": [
+    "npx skills add Evol-ai/SkillCompass"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Mit rund 200 Sternen ein kleines Projekt. Das Urteil ist eine Hilfe, ersetzt aber nicht das eigene Lesen."
+    }
+   ],
+   "fokus": true,
+   "url": null,
+   "wachstum": null,
+   "release": null,
+   "status": "gelesen",
+   "hinweise": [],
+   "stufe": "terminal"
+  },
+  {
+   "id": "claude-scientific-skills",
+   "name": "claude-scientific-skills",
+   "repo": "K-Dense-AI/claude-scientific-skills",
+   "typ": "sammlung",
+   "zwecke": [
+    "recherche"
+   ],
+   "signale": [],
+   "stars": null,
+   "lizenz": "MIT",
+   "gelesen": "2026-10-27",
+   "kurz": "177 Skills für Wissenschaft: Datenanalyse, Bioinformatik, Chemie, Literaturrecherche.",
+   "idee": "Wissenschaftliche Arbeit braucht Spezialbibliotheken. Die Skills erklären Claude, wie man sie nutzt.",
+   "erklaerung": "Die Sammlung bündelt 177 Skills für wissenschaftliche Datenbanken, Bibliotheken und Arbeitsabläufe. Einige Skills führen Code aus, daher sind Python 3.13 und das Werkzeug uv nötig.",
+   "gutFuer": "Forschende und Datenanalysten.",
+   "kann": [
+    "177 Fachskills",
+    "Wissenschaftliche Datenbanken und Bibliotheken",
+    "Code-Ausführung für Analysen"
+   ],
+   "beispiel": null,
+   "braucht": "Python 3.13 oder neuer, uv",
+   "installation": [
+    "npx skills add K-Dense-AI/scientific-agent-skills"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Skills können Code ausführen. Prüfe Auswahl und Quellen vor dem Einsatz."
+    }
+   ],
+   "hinweise": [
+    "Repo heißt scientific-agent-skills"
+   ],
+   "fokus": true,
+   "url": null,
+   "wachstum": null,
+   "release": null,
+   "status": "gelesen",
+   "stufe": "terminal"
+  },
+  {
+   "id": "get-shit-done",
+   "name": "get-shit-done",
+   "repo": "gsd-build/get-shit-done",
+   "typ": "werkzeug",
+   "fokus": false,
+   "grund": "Archiviert seit 26. Juni 2026, wird als open-gsd/gsd-core weitergeführt.",
+   "zwecke": [
+    "dev"
+   ],
+   "signale": [],
+   "stars": 64.2,
+   "lizenz": "MIT",
+   "gelesen": "2026-10-27",
+   "kurz": "Archiviertes Planungs- und Ausführungssystem für Coding-Agenten, fortgeführt als open-gsd/gsd-core.",
+   "idee": "Große Aufgaben in kleine, überprüfbare Phasen zerlegen.",
+   "erklaerung": "Das ursprüngliche Repository wurde am 26. Juni 2026 archiviert. Die Weiterentwicklung läuft unter open-gsd/gsd-core. Ich habe das Nachfolge-Projekt nicht geprüft.",
+   "gutFuer": "Nur als Hinweis, falls du das Projekt irgendwo erwähnt siehst.",
+   "kann": [
+    "Aufgaben in Phasen planen"
+   ],
+   "beispiel": null,
+   "braucht": "Claude Code",
+   "installation": [],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Nutze besser das Nachfolge-Projekt und prüfe es selbst."
+    }
+   ],
+   "hinweise": [
+    "Archiviert"
+   ],
+   "url": null,
+   "wachstum": null,
+   "release": null,
+   "status": "gelesen",
+   "stufe": "terminal"
+  },
+  {
+   "id": "vibesec-skill",
+   "name": "VibeSec-Skill",
+   "repo": "BehiSecc/VibeSec-Skill",
+   "typ": "skill",
+   "zwecke": [
+    "security",
+    "dev"
+   ],
+   "signale": [],
+   "stars": 1.4,
+   "lizenz": "Apache-2.0",
+   "gelesen": "2026-11-26",
+   "kurz": "Hilft Claude, sicheren Code zu schreiben und bestehenden Code auf typische Schwachstellen zu prüfen.",
+   "idee": "Wer mit KI schnell Code baut, übersieht Sicherheitslücken. Der Skill bringt die Prüfliste mit.",
+   "erklaerung": "Zwei Modi: Beim Bauen achtet Claude auf Fehler wie IDOR, XSS, SSRF und unsichere JWT-Nutzung, im Audit-Modus prüft er vorhandenen Code gezielt darauf.",
+   "gutFuer": "Alle, die mit KI Webanwendungen bauen.",
+   "kann": [
+    "Build-Modus: sicheren Code schreiben",
+    "Audit-Modus: Code prüfen",
+    "Typische Schwachstellen wie IDOR, XSS, SSRF, JWT"
+   ],
+   "beispiel": "Prüfe unsere Login-Funktion im Audit-Modus auf typische Sicherheitslücken.",
+   "braucht": "Claude Code oder anderer Agent",
+   "installation": [
+    "Siehe README: Skill-Ordner kopieren"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Ersetzt keinen professionellen Sicherheitstest."
+    }
+   ],
+   "fokus": true,
+   "url": null,
+   "wachstum": null,
+   "release": null,
+   "status": "gelesen",
+   "hinweise": [],
+   "stufe": "terminal"
+  },
+  {
+   "id": "suede-creator-skills",
+   "name": "suede-creator-skills",
+   "repo": "JasonColapietro/suede-creator-skills",
+   "typ": "sammlung",
+   "zwecke": [
+    "marketing"
+   ],
+   "signale": [],
+   "stars": 0.127,
+   "lizenz": "MIT",
+   "gelesen": "2026-10-12",
+   "kurz": "67 Skills, davon 41 fürs Marketing, mit SEO-Audits und Rückgewinnung von Kunden.",
+   "idee": "Eine kleine, auf Shops zugeschnittene Marketing-Sammlung.",
+   "erklaerung": "Die Sammlung enthält Marketing-Skills, SEO- und AEO-Audits sowie Skills zur Rückgewinnung abgebrochener Käufe. Mit etwa 127 Sternen ist sie klein und neu.",
+   "gutFuer": "Kleine Shops, die Marketing-Aufgaben systematisch abarbeiten wollen.",
+   "kann": [
+    "41 Marketing-Skills",
+    "SEO- und AEO-Audits",
+    "Rückgewinnung von Kunden"
+   ],
+   "beispiel": null,
+   "braucht": "Claude Code",
+   "installation": [
+    "Siehe README"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Kleines Projekt, sieh dir die Skills genau an, bevor du ihnen vertraust."
+    }
+   ],
+   "fokus": true,
+   "url": null,
+   "wachstum": null,
+   "release": null,
+   "status": "gelesen",
+   "hinweise": [],
+   "stufe": "terminal"
+  },
+  {
+   "id": "theme-examples",
+   "name": "theme-examples (offiziell)",
+   "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/theme-examples",
+   "typ": "theme",
+   "zwecke": [
+    "mods",
+    "design"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": null,
+   "lizenz": "Apache-2.0",
+   "kurz": "Das offizielle Theme-Plugin von Anthropic: 38 animierte Hintergründe für die Claude-Code-Desktop-App, hell und dunkel, dazu ein Feuerwerk.",
+   "idee": "Anthropic zeigt mit einem Beispiel, was ein Theme kann, und lädt ausdrücklich dazu ein, es zu lesen, zu kopieren und zu ändern.",
+   "erklaerung": "Mit /custom-theme öffnest du eine Karte mit allen 38 Szenen, etwa Lagune, Koi-Teich, Sternenhimmel oder Abflugtafel, und wählst eine für das Projekt oder nur für diese Sitzung. Achtzehn Szenen reagieren auf den Mauszeiger, zwei haben leisen Ton, den du erst einschalten musst. /fireworks zündet ein kurzes Feuerwerk.",
+   "gutFuer": "Wer der Claude-Code-Desktop-App einen eigenen Look geben will, ohne selbst etwas zu bauen.",
+   "kann": [
+    "38 animierte Szenen, hell und dunkel",
+    "Pro Projekt oder pro Sitzung",
+    "18 Szenen reagieren auf die Maus",
+    "Koi-Teich und Sandfall mit leisem Ton",
+    "/fireworks für ein Feuerwerk",
+    "Ruht, wenn das System weniger Bewegung verlangt"
+   ],
+   "beispiel": "/custom-theme",
+   "braucht": "Claude-Code-Desktop-App in aktueller Version",
+   "installation": [
+    "/plugin install theme-examples@claude-plugins-official"
+   ],
+   "mehr": [
+    {
+     "titel": "Datenschutz laut README",
+     "text": "Liest nur, ob Claude das Wort „merged“ sagt (für das Feuerwerk), speichert nur den gewählten Theme-Namen und sendet nichts."
+    },
+    {
+     "titel": "Grenzen",
+     "text": "Teile der Szene liegen unter Text und Seitenleiste. In einer neuen Sitzung erscheint das Theme erst nach der ersten Nachricht."
+    }
+   ],
+   "hinweise": [
+    "Installationsbefehl nicht aus der README, sondern nach dem üblichen Muster des offiziellen Marketplace"
+   ],
+   "repo": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "gelesen": "2026-12-16",
+   "status": "gelesen",
+   "stufe": "terminal"
+  },
+  {
+   "id": "claude-code-mods-hamzafer",
+   "name": "claude-code-mods (hamzafer)",
+   "repo": "hamzafer/claude-code-mods",
+   "typ": "mod",
+   "zwecke": [
+    "mods",
+    "dev"
+   ],
+   "stars": null,
+   "lizenz": null,
+   "kurz": "Große Mod-Sammlung: Live-Anzeigen über dem Eingabefeld, Schutz vor gefährlichen Befehlen, Kostenanzeige, Spiele und Film-Themes.",
+   "idee": "Claude Code soll zeigen, was es gerade tut. Du hakst nur die Mods an, die du willst.",
+   "erklaerung": "Ein Installer fragt per Checkliste, welche Mods du willst. mission-control zeigt Agenten, Tool-Aufrufe und berührte Dateien live, usage-meter dein Plan-Kontingent, blast-radius zeigt vor rm -rf, was gelöscht würde, secret-guard hält API-Schlüssel aus Kontext und Commits. Dazu Themes wie gotham-night oder matrix-mode und Spiele für Wartezeiten.",
+   "gutFuer": "Wer in Claude Code mehr Überblick und Schutz will.",
+   "kann": [
+    "mission-control: Agenten und Dateien live",
+    "context-bar und usage-meter: Kontext und Kontingent",
+    "blast-radius: zeigt vor dem Löschen, was weg wäre",
+    "secret-guard: schützt API-Schlüssel",
+    "switchboard: günstigere Modelle für Subagenten",
+    "Desktop-Themes: Gotham, Matrix, Stark Lab, Interstellar, Akatsuki"
+   ],
+   "beispiel": null,
+   "braucht": "Claude Code 2.1.287 oder neuer, Node.js",
+   "installation": [
+    "npx claude-code-mods@latest"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Einige Mods brauchen Zusatzwerkzeuge (gh, Chrome, macOS für now-playing). Community-Mods im Installer stammen von anderen Leuten: Code vorher lesen."
+    }
+   ],
+   "hinweise": [
+    "Mods laufen mit deinen Rechten und sind nicht abgeschottet"
+   ],
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "signale": [
+    "neu"
+   ],
+   "gelesen": "2026-12-16",
+   "status": "gelesen",
+   "stufe": "terminal"
+  },
+  {
+   "id": "claude-mods-zovaris",
+   "name": "claude-mods (Zovaris)",
+   "repo": "Zovaris/claude-mods",
+   "typ": "mod",
+   "zwecke": [
+    "mods"
+   ],
+   "stars": null,
+   "lizenz": null,
+   "kurz": "Mods zum Ein- und Ausschalten von Werkzeugen, für Cache, Kontingent und Kontext, ein Mod-Manager und das ruhige Theme „atelier“.",
+   "idee": "Jede Mod ist ein eigenes Plugin. Mit dem Mod-Manager verwaltest du alle an einer Stelle.",
+   "erklaerung": "tool-toggle schaltet Connectors, MCP-Server, einzelne Werkzeuge und Skills ein und aus. usage-bar zeigt deine Plan-Kontingente mit Tagesbudget, context-meter was den Kontext füllt. mod-manager listet alle Mods, Themes und Plugins zum Ein-, Ausschalten und Aktualisieren. Das Theme atelier bringt zehn ruhige Punktraster-Szenen in Claudes warmen Grautönen.",
+   "gutFuer": "Wer Claude Code aufgeräumt halten und sein Kontingent im Blick haben will.",
+   "kann": [
+    "/tools: Werkzeuge und Skills an und aus",
+    "/limits: Kontingent mit Tagesbudget",
+    "/context-meter: Kontext-Anzeige",
+    "/cache: Prompt-Cache-Kosten",
+    "/mods: Mod-Manager",
+    "/atelier: ruhiges Theme in zehn Farbtönen"
+   ],
+   "beispiel": "/limits",
+   "braucht": "Claude Code 2.1.325 oder neuer; für Themes die aktuelle Desktop-App",
+   "installation": [
+    "claude plugin marketplace add Zovaris/claude-mods",
+    "claude plugin install mod-manager@claude-mods"
+   ],
+   "mehr": [
+    {
+     "titel": "Wo es läuft",
+     "text": "Mods im Terminal und in der Desktop-App, Themes nur in der Desktop-App. Mobile App und VS Code laut README nicht getestet."
+    }
+   ],
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [],
+   "signale": [
+    "neu"
+   ],
+   "gelesen": "2026-12-16",
+   "status": "gelesen",
+   "stufe": "terminal"
+  },
+  {
+   "id": "claude-mods-madeline",
+   "name": "themes + pr-tracker (build-with-madeline)",
+   "repo": "build-with-madeline/claude-mods",
+   "typ": "theme",
+   "zwecke": [
+    "mods",
+    "design"
+   ],
+   "stars": null,
+   "lizenz": "MIT",
+   "kurz": "Ein Theme aus einer einzigen Farbe für Desktop- und Handy-App, mit 18 bewegten Szenen, dazu ein Pull-Request-Tracker.",
+   "idee": "Du wählst eine Farbe, der Rest passt sich an: Knöpfe, Links, Hintergründe, sogar die Nachrichtenblase.",
+   "erklaerung": "/themes öffnet ein Fenster mit Vorschau in hell und dunkel, einer Farbtabelle und 18 Szenen wie Schnee, Lichterketten, Polarlicht oder Konfetti. Mit „Try“ siehst du den Look 20 Sekunden lang und behältst ihn oder gehst zurück. Fertige Vorlagen: Cherry, Christmas und Winter. Zu dunkle oder zu helle Farben werden angepasst, damit Text lesbar bleibt. Der pr-tracker zeigt offene Pull Requests mit CI-Status neben dem Chat.",
+   "gutFuer": "Wer Claude passend zur eigenen Marke oder zur Jahreszeit einfärben will.",
+   "kann": [
+    "Theme aus einer Farbe, hell und dunkel",
+    "Laut README auch in der Handy-App sichtbar",
+    "18 Szenen (Schnee, Lichterketten, Polarlicht …)",
+    "Vorlagen Cherry, Christmas, Winter",
+    "20 Sekunden Probe, dann behalten oder zurück",
+    "pr-tracker für GitHub-Pull-Requests"
+   ],
+   "beispiel": "/themes christmas",
+   "braucht": "Claude Code 2.1.334 oder neuer; pr-tracker braucht die GitHub-CLI",
+   "installation": [
+    "claude plugin marketplace add build-with-madeline/claude-mods",
+    "claude plugin install themes@claude-mods"
+   ],
+   "mehr": [
+    {
+     "titel": "Markenfarbe",
+     "text": "Ein Hex-Wert wie #c93a6b reicht. Rot, Grün und Gelb für Fehler, Erfolg und Warnung bleiben die der App."
+    }
+   ],
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [],
+   "signale": [
+    "neu"
+   ],
+   "gelesen": "2026-12-16",
+   "status": "gelesen",
+   "stufe": "terminal"
+  },
+  {
+   "id": "desktop-statusline",
+   "name": "desktop-statusline",
+   "url": "https://github.com/centminmod/claude-plugins/tree/master/plugins/desktop-statusline",
+   "typ": "mod",
+   "zwecke": [
+    "mods"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": 0.016,
+   "lizenz": null,
+   "gelesen": null,
+   "kurz": "Statusleiste über dem Eingabefeld der Desktop-App: Kontext, Plan-Kontingent mit Countdown, Kosten, Cache und laufende Agenten.",
+   "idee": "Alles, was du über die laufende Sitzung wissen willst, in einer Zeile.",
+   "erklaerung": "Laut der Mod-Liste zeigt die Leiste Ordner, Git-Zweig, Sitzungsdauer, Kosten, einen Kontext-Balken, 5-Stunden- und Wochenlimit mit Countdown und Cache-Trefferquote. Bei 80 und 95 Prozent eines Limits kommt eine Meldung. Sie zeichnet nur in der Desktop-App.",
+   "gutFuer": "Wer nicht vom Limit überrascht werden will.",
+   "kann": [
+    "Kontext- und Limit-Balken",
+    "Countdown bis zum Reset",
+    "Warnung bei 80 und 95 Prozent",
+    "Kosten und Cache-Quote"
+   ],
+   "beispiel": null,
+   "braucht": "Claude-Code-Desktop-App",
+   "installation": [
+    "claude plugin marketplace add testy-cool/awesome-claude-code-mods",
+    "claude plugin install desktop-statusline@awesome-claude-code-mods"
+   ],
+   "mehr": [
+    {
+     "titel": "Quelle",
+     "text": "Beschreibung aus der Liste awesome-claude-code-mods, README nicht selbst gelesen."
+    }
+   ],
+   "repo": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [],
+   "status": "rangliste",
+   "stufe": "terminal"
+  },
+  {
+   "id": "human-in-the-loop",
+   "name": "human-in-the-loop",
+   "repo": "tzafrir/human-in-the-loop",
+   "typ": "mod",
+   "zwecke": [
+    "mods"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": 0.03,
+   "lizenz": null,
+   "gelesen": null,
+   "kurz": "Claude legt dir Aufgaben, die nur du erledigen kannst, in eine eigene Liste, statt sie im Chat zu verstecken.",
+   "idee": "Was Claude von dir braucht, soll nicht im Gesprächsverlauf untergehen.",
+   "erklaerung": "Laut der Mod-Liste landen Aufgaben für dich in einem Bereich „Meine Aufgaben“, gezählt unter dem Eingabefeld, bis du sie erledigst oder ablehnst.",
+   "gutFuer": "Wer lange Sitzungen hat und Rückfragen nicht verpassen will.",
+   "kann": [
+    "Eigene Aufgabenliste neben dem Chat",
+    "Zähler unter dem Eingabefeld",
+    "Erledigen oder ablehnen"
+   ],
+   "beispiel": null,
+   "braucht": "Claude Code",
+   "installation": [
+    "claude plugin marketplace add testy-cool/awesome-claude-code-mods",
+    "claude plugin install human-in-the-loop@awesome-claude-code-mods"
+   ],
+   "mehr": [
+    {
+     "titel": "Quelle",
+     "text": "Beschreibung aus der Liste awesome-claude-code-mods, README nicht selbst gelesen."
+    }
+   ],
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [],
+   "status": "rangliste",
+   "stufe": "terminal"
+  },
+  {
+   "id": "rea-video",
+   "name": "rea-video",
+   "repo": "JuneYaooo/rea-video",
+   "typ": "plugin",
+   "zwecke": [
+    "video",
+    "recherche"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": 17.1,
+   "lizenz": null,
+   "kurz": "Zerlegt jedes Video Einstellung für Einstellung: gefilmt, KI oder Code, und wie man es nachbaut.",
+   "idee": "Wer verstehen will, warum ein Video wirkt, muss es zerlegen. Das übernimmt der Agent, Schnitt für Schnitt.",
+   "erklaerung": "Du gibst eine Videodatei an. rea-video bestimmt für jede Einstellung, ob sie echt gefilmt, KI-erzeugt, 3D oder Code ist, und beschreibt Kamera, Licht, Schnitt, Untertitel, Musik und Effekte. Heraus kommen ein lesbarer Bericht (HTML oder PDF) mit Nachbau-Plan und eine VIDEO.md für die KI. Mit einem Videomodell wie Gemini werden die Urteile genauer und jede Einstellung bekommt einen nachgebauten Prompt.",
+   "gutFuer": "Wer Werbe- und Social-Videos der Konkurrenz verstehen und nachbauen will.",
+   "kann": [
+    "Pro Einstellung: echt, KI, 3D oder Code",
+    "Kamera, Licht und Farbe bei echten Aufnahmen",
+    "Untertitel als SRT, Schnitttempo, Musik-BPM",
+    "Bericht als HTML/PDF mit Nachbau-Plan",
+    "Optional Gemini für genauere Urteile"
+   ],
+   "beispiel": "Zerlege dieses Video mit rea-video: ~/Downloads/werbung.mp4",
+   "braucht": "ffmpeg, Python 3.10+, Claude Code",
+   "installation": [
+    "claude plugin marketplace add JuneYaooo/rea-video",
+    "claude plugin install rea-video@rea-video"
+   ],
+   "mehr": [
+    {
+     "titel": "Vorsicht",
+     "text": "Laut README gibt es keinen Krypto-Token zum Projekt; Tokens mit dem Namen sind Betrug."
+    }
+   ],
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [],
+   "gelesen": "2026-12-16",
+   "status": "gelesen",
+   "stufe": "terminal"
+  },
+  {
+   "id": "unslop-anything",
+   "name": "unslop-anything",
+   "repo": "erkamyaman/unslop-anything",
+   "typ": "skill",
+   "zwecke": [
+    "design"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": 3.4,
+   "lizenz": "MIT",
+   "kurz": "Findet, was eine App oder Website nach KI aussehen lässt, und behebt es, zuerst die Dinge, über die Nutzer sich beschweren.",
+   "idee": "KI-Oberflächen haben Muster: Karten in Karten, ein blauer Akzent, „Oops! Something went wrong“. Wer sie benennt, kann sie gezielt ersetzen.",
+   "erklaerung": "Der Skill liest dein Theme, sucht Probleme und repariert zuerst die gemeinsamen Bausteine, mit den Mitteln der jeweiligen Plattform. Er erkennt zum Beispiel Hamburger-Menüs in Handy-Apps, Emojis statt Icons, erfundene Kennzahlen, zu wenig Kontrast oder die Tastatur über dem Eingabefeld. Deine Markenfarbe bleibt. Auf Wunsch stylt er nach Material 3, Apples Richtlinien, Schwarzweiß oder Serifen.",
+   "gutFuer": "Wer einen Shop oder eine App gebaut hat, die zu sehr nach Vorlage aussieht.",
+   "kann": [
+    "/unslop-anything review my app",
+    "Bewertung bis 24 Punkte, vorher und nachher",
+    "Handy-Apps und Websites (React, Vue, Flutter, SwiftUI …)",
+    "Prüft Kontrast, Touch-Flächen, Fehlermeldungen",
+    "Vier Stile, Markenfarbe bleibt"
+   ],
+   "beispiel": "/unslop-anything review my app",
+   "braucht": "Node.js, Claude Code oder anderer Agent",
+   "installation": [
+    "npx unslop-anything"
+   ],
+   "mehr": [
+    {
+     "titel": "Test im README",
+     "text": "An einer Quiz-App stieg der Wert von 10 auf 18 von 24 Punkten, ohne Handarbeit."
+    }
+   ],
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [],
+   "gelesen": "2026-12-16",
+   "status": "gelesen",
+   "stufe": "terminal"
+  },
+  {
+   "id": "boring-marketing-skills",
+   "name": "boring-marketing-skills",
+   "repo": "boringmarketer/boring-marketing-skills",
+   "typ": "sammlung",
+   "zwecke": [
+    "marketing",
+    "social",
+    "texte"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": 1.0,
+   "lizenz": "MIT",
+   "kurz": "32 Marketing-Skills aus echten Kampagnen, ohne Bezahl-Tools: Positionierung, lokale SEO, Google-Profil, Bewertungen, Anzeigen, KI-Suche.",
+   "idee": "Marketing in der Reihenfolge, in der ein Kunde ein Geschäft erlebt: gefunden werden, ausgewählt werden, anrufen, wiederkommen.",
+   "erklaerung": "/start-here liest die Website und die Bewertungen eines Geschäfts, legt Markendateien an und sagt dir, welcher Skill als Nächstes passt. Danach gibt es Skills für Google-Unternehmensprofil, lokale Seiten pro Ort, Sichtbarkeit in ChatGPT und Perplexity, Antworten auf Bewertungen, Landingpages, Google- und Meta-Anzeigen und vieles mehr. Besonders stark für lokale Geschäfte.",
+   "gutFuer": "Lokale Läden mit Onlineshop, die mehr Anfragen aus der Region wollen.",
+   "kann": [
+    "start-here: Geschäft analysieren, Markendateien",
+    "google-business-profile: Profil gegen Top 3 prüfen, Posts für einen Monat",
+    "local-seo-plan und service-area-pages",
+    "ai-search: wird das Geschäft in KI-Suchen genannt?",
+    "reviews: Antworten auf Bewertungen",
+    "first-screen-check: Website mit Handy-Augen",
+    "paid-ads und meta-ads"
+   ],
+   "beispiel": "/start-here mein-shop.de",
+   "braucht": "Claude Code oder anderer Agent; keine Bezahl-Tools nötig",
+   "installation": [
+    "/plugin marketplace add boringmarketer/boring-marketing-skills",
+    "/plugin install boring-marketing@boring-marketing-skills"
+   ],
+   "mehr": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Der erste Lauf dauert laut README etwa drei Minuten. Die Skills sind auf Englisch ausgerichtet, Texte für deutsche Kunden prüfen."
+    }
+   ],
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [],
+   "gelesen": "2026-12-16",
+   "status": "gelesen",
+   "stufe": "terminal"
+  },
+  {
+   "id": "rederive",
+   "name": "rederive",
+   "repo": "EricJujianZou/rederive",
+   "typ": "skill",
+   "zwecke": [
+    "dev"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": 2.3,
+   "lizenz": "MIT",
+   "kurz": "Fragt dich so lange zu deinem Code, bis du KI-geschriebene Entscheidungen selbst erklären kannst.",
+   "idee": "Verstehen statt auswendig lernen: Der Skill erklärt nichts, er stellt nur Fragen.",
+   "erklaerung": "/rederive kartiert im Hintergrund dein Repository in 5 bis 10 Problemen, in der Reihenfolge, in der man das System bauen würde. Dann fragst du dich durch: Wie würdest du das lösen? Wenn du feststeckst, engt er die Auswahl ein. Danach zeigt er, wo die Lösung im Code steht. Alles bleibt lokal.",
+   "gutFuer": "Wer mit KI gebaute Projekte wirklich verstehen will, etwa vor einem Gespräch.",
+   "kann": [
+    "Fragt statt zu erklären",
+    "5 bis 10 Kernprobleme pro Repo",
+    "Hilfe bei zwei Fehlversuchen",
+    "Notizen zu deinen Schwächen",
+    "Funktioniert auch mit fremden Repos"
+   ],
+   "beispiel": "/rederive",
+   "braucht": "git, bash, python3",
+   "installation": [
+    "npx skills add EricJujianZou/rederive"
+   ],
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [],
+   "gelesen": "2026-12-16",
+   "status": "gelesen",
+   "mehr": [],
+   "stufe": "terminal"
+  },
+  {
+   "id": "100x-engineer-skill",
+   "name": "100x-engineer-skill",
+   "repo": "DeadInternetStudios/100x-engineer-skill",
+   "typ": "skill",
+   "zwecke": [
+    "dev"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": 5.4,
+   "lizenz": null,
+   "kurz": "Lässt den Agenten eine Funktion planen, bauen, selbst ausprobieren und formal prüfen, bis sie wirklich funktioniert.",
+   "idee": "„Fertig“ heißt erst fertig, wenn der neue Knopf auch tut, was er soll.",
+   "erklaerung": "Du beschreibst die Aufgabe in normalen Worten. 100x plant, baut, testet die Funktion selbst und macht weiter, wenn etwas nicht klappt. Anforderungen werden zu Regeln, die nach jeder Änderung gelten müssen, und formal geprüft. Am Ende steht ein Bericht mit Screenshots und Einwänden eines Prüfers. Ein normaler Lauf dauert Stunden, /100x-mockup liefert in etwa 15 Minuten einen ersten Eindruck.",
+   "gutFuer": "Größere Funktionen, die zuverlässig laufen müssen.",
+   "kann": [
+    "Plant, baut und probiert selbst aus",
+    "Formale Prüfung von Regeln",
+    "Bericht mit Screenshots",
+    "/100x-mockup für einen schnellen Entwurf"
+   ],
+   "beispiel": "/100x Füge eine Merkliste mit Teilen-Funktion hinzu",
+   "braucht": "Claude Code; Installation über eine geprüfte Release-Datei",
+   "installation": [
+    "Siehe README: geprüftes Release installieren, danach /100x-setup"
+   ],
+   "mehr": [
+    {
+     "titel": "Kosten",
+     "text": "Läufe dauern Stunden und verbrauchen entsprechend viel Kontingent. README hat einen eigenen Abschnitt dazu."
+    }
+   ],
+   "hinweise": [
+    "Lange Laufzeit, hoher Verbrauch"
+   ],
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "gelesen": "2026-12-16",
+   "status": "gelesen",
+   "stufe": "terminal"
+  },
+  {
+   "id": "antialgorithm",
+   "name": "antialgorithm",
+   "repo": "mankidev/antialgorithm",
+   "typ": "skill",
+   "zwecke": [
+    "design",
+    "texte"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": 1.3,
+   "lizenz": "MIT",
+   "kurz": "Für kreative Arbeit: Claude nennt zuerst die naheliegendste Idee und weicht dann begründet davon ab.",
+   "idee": "Die erste Idee einer KI ist meist die durchschnittlichste. Wer sie ausspricht, kann bewusst davon weg.",
+   "erklaerung": "Bei Namen, Geschichten, Spielideen, Postern oder Oberflächen muss das Modell erst seinen Standardvorschlag nennen und dann mit einem Grund aus dem Projekt davon abweichen. Skripte würfeln Startpunkte, merken sich bereits genutzte Ideen und prüfen SVGs auf abgeschnittenen Text und schwachen Kontrast.",
+   "gutFuer": "Namen, Slogans, Poster und Kampagnenideen, die nicht nach KI klingen.",
+   "kann": [
+    "Nennt die Standardidee und weicht ab",
+    "Startpunkte würfeln bei dünnen Vorgaben",
+    "Merkt sich genutzte Ideen",
+    "Prüft SVG-Poster auf Lesbarkeit"
+   ],
+   "beispiel": "Nutze antialgorithm: Entwirf ein Poster für unseren Winterservice.",
+   "braucht": "Python 3; für check.py numpy, Pillow und rsvg-convert",
+   "installation": [
+    "npx skills add mankidev/antialgorithm"
+   ],
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [],
+   "gelesen": "2026-12-16",
+   "status": "gelesen",
+   "mehr": [],
+   "stufe": "terminal"
+  },
+  {
+   "id": "reanimate",
+   "name": "reanimate",
+   "repo": "NiazMorshed2007/reanimate",
+   "typ": "skill",
+   "zwecke": [
+    "design",
+    "video"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": 3.6,
+   "lizenz": null,
+   "kurz": "Baut Animationen von Websites, Videos oder GIFs im eigenen Code nach und vergleicht so lange, bis sie passen.",
+   "idee": "Ein Agent kann Bewegung nicht sehen. reanimate filmt Original und Kopie und misst den Unterschied.",
+   "erklaerung": "Du nennst eine Animation, etwa den Einstieg einer Website, eine Bildschirmaufnahme oder ein GIF. Der Skill filmt sie, schreibt eine Tabelle mit Zeiten und Bewegungen, baut sie mit CSS, Framer Motion, GSAP oder three.js nach, filmt die Kopie und vergleicht. Meist 2 bis 5 Runden.",
+   "gutFuer": "Wer eine schöne Animation als Ausgangspunkt für die eigene Seite nutzen will.",
+   "kann": [
+    "Quelle: Website, Video, GIF oder Lottie",
+    "Misst Zeit, Easing und Pixel",
+    "Baut in deinem Framework",
+    "„match it exactly“ für pixelgenau"
+   ],
+   "beispiel": "/reanimate the hero entrance on https://example.com, into components/Hero.tsx",
+   "braucht": "Bun 1.1+, macOS oder Linux; lädt beim ersten Lauf rund 250 MB",
+   "installation": [
+    "npx skills add NiazMorshed2007/reanimate -g"
+   ],
+   "mehr": [
+    {
+     "titel": "Fair bleiben",
+     "text": "Fremde Animationen als Ausgangspunkt nutzen, nicht eins zu eins als eigenes Design übernehmen."
+    }
+   ],
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [],
+   "gelesen": "2026-12-16",
+   "status": "gelesen",
+   "stufe": "terminal"
+  },
+  {
+   "id": "skill-distill",
+   "name": "skill-distill",
+   "repo": "sybil-solutions/skill-distill",
+   "typ": "skill",
+   "zwecke": [
+    "skills",
+    "dev"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": 1.4,
+   "lizenz": null,
+   "kurz": "Macht aus einer gelungenen Claude-Sitzung einen Skill, mit dem auch ein günstigeres Modell dieselbe Aufgabe schafft.",
+   "idee": "Was ein Spitzenmodell einmal gut gemacht hat, soll ein kleineres Modell mit der richtigen Anleitung wiederholen.",
+   "erklaerung": "Am Ende einer guten Sitzung nennst du ein Zielmodell. Claude schreibt einen Skill, lässt das Zielmodell die Aufgabe dreimal lösen, vergleicht, verbessert den Skill an der ersten Fehlerstelle und wiederholt das, bis das Ergebnis passt. Du entscheidest am Schluss.",
+   "gutFuer": "Wer wiederkehrende Aufgaben auf billigere oder lokale Modelle verlagern will.",
+   "kann": [
+    "Skill aus einer Sitzung ableiten",
+    "Automatische Testläufe mit dem Zielmodell",
+    "Verbessern bis zum Ergebnis",
+    "Adapter für mehrere Agenten"
+   ],
+   "beispiel": null,
+   "braucht": "tmux, git, Python 3.10+, ein zweiter Agent mit Zielmodell",
+   "installation": [
+    "Siehe README: Repository klonen und den Skill-Ordner verlinken"
+   ],
+   "hinweise": [
+    "Für Fortgeschrittene"
+   ],
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "gelesen": "2026-12-16",
+   "status": "gelesen",
+   "mehr": [],
+   "stufe": "terminal"
+  },
+  {
+   "id": "ste80-humanizer",
+   "name": "STE80 Humanizer",
+   "repo": "Dodaios/ste80-humanizer",
+   "typ": "skill",
+   "zwecke": [
+    "texte"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": 1.4,
+   "lizenz": null,
+   "kurz": "Macht KI-Text in zwei Durchgängen lesbar: erst typische KI-Floskeln weg, dann kurze, klare Sätze nach Luftfahrt-Regeln.",
+   "idee": "Floskeln streichen reicht nicht. Lange, verschachtelte Sätze klingen weiter nach KI. Also auch die Sätze umbauen.",
+   "erklaerung": "Durchgang 1 entfernt 26 Merkmale aus Wikipedias Liste typischer KI-Formulierungen. Durchgang 2 baut die Sätze nach einer gelockerten Form von ASD-STE100 um, der Sprache für Wartungshandbücher: eine Aussage pro Satz, aktiv, kurz. Ziel ist Lesbarkeit, nicht das Umgehen von KI-Erkennung.",
+   "gutFuer": "Anleitungen, Produkttexte und Erklärungen, die schnell verständlich sein müssen.",
+   "kann": [
+    "26 KI-Merkmale entfernen",
+    "Ein Gedanke pro Satz, aktiv",
+    "80-Prozent-Modus oder strenger Modus",
+    "Inhalt bleibt gleich"
+   ],
+   "beispiel": "Überarbeite diese Anleitung mit dem STE80 Humanizer: …",
+   "braucht": "Claude Code oder anderer Agent",
+   "installation": [
+    "Siehe README"
+   ],
+   "hinweise": [
+    "Regeln für Englisch gemacht"
+   ],
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "gelesen": "2026-12-16",
+   "status": "gelesen",
+   "mehr": [],
+   "stufe": "terminal"
+  },
+  {
+   "id": "opengame",
+   "name": "OpenGame",
+   "repo": "nexu-io/opengame",
+   "typ": "werkzeug",
+   "fokus": false,
+   "grund": "Eine ganze Spiele-Plattform mit Cloud-Angebot, der Skill ist nur der Einstieg.",
+   "zwecke": [
+    "extra"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": 6.1,
+   "lizenz": null,
+   "kurz": "Spiele-Studio für Coding-Agenten mit 25 spielbaren Vorlagen, Tests und Veröffentlichung auf Spieleplattformen.",
+   "idee": "Vom Spiel-Einfall zum veröffentlichten Spiel in einem Ablauf.",
+   "erklaerung": "OpenGame verbindet einen Agenten wie Claude Code mit einem Spiele-Studio. Es gibt 25 Vorlagen zum Umbauen, automatische Spieltests und Veröffentlichung auf mehreren Plattformen. Lokal braucht es Node 22.18+ und Git LFS, alternativ läuft es in einer Cloud des Anbieters.",
+   "gutFuer": "Wer Browser- oder Mini-Spiele bauen will.",
+   "kann": [
+    "25 spielbare Vorlagen",
+    "Spieltests ohne Bildschirm",
+    "Veröffentlichung auf Spieleplattformen"
+   ],
+   "beispiel": null,
+   "braucht": "Node.js 22.18+, Git LFS",
+   "installation": [
+    "npx skills add https://github.com/nexu-io/opengame/tree/skills --skill opengame"
+   ],
+   "hinweise": [
+    "README stark werblich, Versprechen nicht geprüft"
+   ],
+   "url": null,
+   "wachstum": null,
+   "release": null,
+   "gelesen": "2026-12-16",
+   "status": "gelesen",
+   "mehr": [],
+   "stufe": "terminal"
+  }
+ ],
+ "verzeichnisse": [
+  {
+   "name": "awesome-claude-skills (ComposioHQ)",
+   "repo": "ComposioHQ/awesome-claude-skills",
+   "stars": 78.5,
+   "text": "Große Liste mit laut README über 1000 Skills. Das Connect-Apps-Plugin braucht einen Composio-API-Schlüssel."
+  },
+  {
+   "name": "awesome-claude-skills (travisvn)",
+   "repo": "travisvn/awesome-claude-skills",
+   "stars": 16.0,
+   "text": "Gepflegte Liste mit Anleitung und Überblick über die Anthropic-Skills."
+  },
+  {
+   "name": "awesome-claude-skills (BehiSecc)",
+   "repo": "BehiSecc/awesome-claude-skills",
+   "stars": null,
+   "text": "Weitere Sammlung von Skills und Ressourcen."
+  },
+  {
+   "name": "awesome-claude-code (jqueryscript)",
+   "repo": "jqueryscript/awesome-claude-code",
+   "stars": null,
+   "text": "Liste rund um Claude Code mit Skills, Plugins und Werkzeugen."
+  },
+  {
+   "name": "awesome-claude-code-mods (testy-cool)",
+   "repo": "varun369/testy-cool-awesome-claude-code-mods",
+   "stars": null,
+   "text": "Gepflegte Liste mit rund 70 Mods, gleichzeitig ein Marketplace: jede Mod installierst du mit zwei Befehlen. Wöchentlich kommen neue dazu."
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+name: Skill vorschlagen
+description: Schlage einen Skill, ein Plugin, eine Mod oder ein Theme für Claski vor
+title: "Vorschlag: "
+labels: ["vorschlag"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub-Adresse
+      description: Zum Beispiel owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: wofuer
+    attributes:
+      label: Wofür ist er gut?
+      description: Ein bis zwei Sätze, was der Skill konkret kann.
+    validations:
+      required: true
+  - type: textarea
+    id: gelesen
+    attributes:
+      label: Hast du ihn selbst gelesen oder genutzt?
+      description: Bitte ehrlich angeben. Wir kennzeichnen Einträge danach, ob die README wirklich gelesen wurde.
+  - type: checkboxes
+    id: check
+    attributes:
+      label: Prüfung
+      options:
+        - label: Es ist ein Skill, ein Plugin, eine Mod, ein Theme oder eine Sammlung für Claude (kein reines Werkzeug).
+        - label: Ich habe die Dateien auf offensichtlich Schädliches geprüft.

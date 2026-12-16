@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Claski – Die Landkarte der Claude-Skills</title>
+<meta name="description" content="Claski: Claude-Skills, Plugins, Mods und Themes im Überblick. Wofür jeder gut ist, die Idee dahinter, Einrichtung und Prüfhinweise.">
+<meta name="theme-color" content="#F5F1E6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A1029" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Claski – Die Landkarte der Claude-Skills">
+<meta property="og:description" content="Claude-Skills auf einer Karte: wofür sie gut sind, die Idee dahinter, Einrichtung und Prüfhinweise.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{OGIMG}}">
+{{HEADEXTRA}}
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="{{FAVICON}}">
+<link rel="apple-touch-icon" href="{{TOUCH}}">
+<meta name="apple-mobile-web-app-title" content="Claski">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>{{CSS}}</style>
+</head>
+<body>
+<a class="skip" href="#view">Zum Inhalt springen</a>
+<header class="top">
+  <div class="bar1">
+    <div class="brand">
+      <img class="logo" src="{{LOGO}}" alt="" width="30" height="30">
+      <h1 aria-label="Claski"><span aria-hidden="true">Clask<span class="wi"><b></b></span></span></h1>
+    </div>
+    <nav class="tabs" id="tabs" aria-label="Ansichten"></nav>
+    <label class="search"><span class="sr">Suche</span><input id="q" type="search" placeholder="Suchen" autocomplete="off" enterkeyhint="search"></label>
+    <div class="acts">
+      <button id="favBtn" class="ibtn" aria-pressed="false" aria-label="Nur Merkliste zeigen"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M7 4h10v16l-5-3.5L7 20z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><b id="favN"></b></button>
+      <button id="themeBtn" class="ibtn" aria-label="Erscheinungsbild wechseln"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path id="themeIco" d="M12 3a9 9 0 1 0 0 18z" fill="currentColor" stroke="currentColor" stroke-width="2"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="filters" id="filters">
+  <div class="chips" id="chips" role="group" aria-label="Bereich filtern"></div>
+  <label class="tog"><input type="checkbox" id="tool"><span>Randfälle zeigen (<b id="toolN"></b>)</span></label>
+</div>
+<main id="view" tabindex="-1"></main>
+<footer class="foot">
+  <p id="meta"></p>
+  <p>Inoffiziell, nicht von Anthropic. Sterne und Zuwächse stammen aus Ranglisten oder READMEs zum genannten Datum und ändern sich laufend. Lies jeden Skill, bevor du ihn installierst: Skills können Befehle ausführen. <a href="https://github.com/" id="repoLink" rel="noopener">Eintrag vorschlagen auf GitHub</a></p>
+</footer>
+<nav class="bnav" id="bnav" aria-label="Ansichten"></nav>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle" hidden></aside>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script type="application/json" id="data">{{DATA}}</script>
+<script>{{JS}}</script>
+</body>
+</html>
