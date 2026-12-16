@@ -3560,5 +3560,237 @@
    "stars": null,
    "text": "Gepflegte Liste mit rund 70 Mods, gleichzeitig ein Marketplace: jede Mod installierst du mit zwei Befehlen. Wöchentlich kommen neue dazu."
   }
+ ],
+ "passt": [
+  {
+   "a": "stop-slop",
+   "b": "humanizer",
+   "grund": "Beide entfernen KI-Ton: stop-slop streicht Floskeln, humanizer schreibt Muster um."
+  },
+  {
+   "a": "humanizer",
+   "b": "ste80-humanizer",
+   "grund": "humanizer entfernt KI-Muster, STE80 macht die Sätze danach kurz und klar."
+  },
+  {
+   "a": "stop-slop",
+   "b": "ste80-humanizer",
+   "grund": "Erst Floskeln streichen, dann Sätze vereinfachen."
+  },
+  {
+   "a": "prompt-master",
+   "b": "dailyforge",
+   "grund": "Prompts bauen und danach vergleichen und verbessern."
+  },
+  {
+   "a": "linkedin-skills",
+   "b": "charlie947-social-media-skills",
+   "grund": "Zwei Sammlungen für LinkedIn: Stimme lernen und Posts entwerfen."
+  },
+  {
+   "a": "linkedin-skills",
+   "b": "stop-slop",
+   "grund": "LinkedIn-Entwürfe vor dem Posten entschlacken."
+  },
+  {
+   "a": "charlie947-social-media-skills",
+   "b": "social-media-research-skills",
+   "grund": "Erst recherchieren, was ankommt, dann im eigenen Ton schreiben."
+  },
+  {
+   "a": "claude-seo",
+   "b": "boring-marketing-skills",
+   "grund": "Technisches SEO-Audit plus lokale Sichtbarkeit und Google-Profil."
+  },
+  {
+   "a": "marketingskills",
+   "b": "suede-creator-skills",
+   "grund": "Zwei Marketing-Sammlungen mit unterschiedlichen Schwerpunkten."
+  },
+  {
+   "a": "marketingskills",
+   "b": "claude-skills-alirezarezvani",
+   "grund": "Breite Fachsammlungen, die sich bei Marketing ergänzen."
+  },
+  {
+   "a": "last30days",
+   "b": "social-media-research-skills",
+   "grund": "Themen finden und dann sehen, welche Posts dazu funktionieren."
+  },
+  {
+   "a": "hallmark",
+   "b": "unslop-anything",
+   "grund": "Neue Seite ohne KI-Look bauen oder eine bestehende entschlacken."
+  },
+  {
+   "a": "taste-skill",
+   "b": "impeccable",
+   "grund": "Gestalten und danach mit klaren Befehlen feinschleifen."
+  },
+  {
+   "a": "ui-ux-pro-max",
+   "b": "impeccable",
+   "grund": "Design-System festlegen und dann gezielt prüfen."
+  },
+  {
+   "a": "unslop-anything",
+   "b": "impeccable",
+   "grund": "Beide prüfen Oberflächen auf typische Schwächen."
+  },
+  {
+   "a": "antialgorithm",
+   "b": "logo-design-skill",
+   "grund": "Weg vom Durchschnitt: erst die Idee, dann das Logo."
+  },
+  {
+   "a": "reanimate",
+   "b": "hyperframes",
+   "grund": "Animationen nachbauen und als Video aus HTML rendern."
+  },
+  {
+   "a": "rea-video",
+   "b": "hyperframes",
+   "grund": "Ein Vorbild zerlegen und mit HyperFrames nachbauen."
+  },
+  {
+   "a": "rea-video",
+   "b": "remotion-dev-skills",
+   "grund": "Analyse eines Videos als Vorlage für ein Video aus Code."
+  },
+  {
+   "a": "hyperframes",
+   "b": "remotion-dev-skills",
+   "grund": "Zwei Wege zu Videos aus Code: HTML oder React."
+  },
+  {
+   "a": "stickman-video-director",
+   "b": "lemo-opuscar",
+   "grund": "Videos ohne Kamera: Strichmännchen oder ganzer Film im Stil."
+  },
+  {
+   "a": "visual-explainer",
+   "b": "diagram-design",
+   "grund": "Pläne als Seite und Diagramme im Markenstil."
+  },
+  {
+   "a": "archify",
+   "b": "diagram-design",
+   "grund": "Interaktive Architekturbilder und gestaltete Diagramme."
+  },
+  {
+   "a": "frontend-slides",
+   "b": "visual-explainer",
+   "grund": "Präsentationen und erklärende Seiten in HTML."
+  },
+  {
+   "a": "anthropics-skills",
+   "b": "frontend-slides",
+   "grund": "Office-Präsentationen oder auffällige HTML-Folien."
+  },
+  {
+   "a": "superpowers",
+   "b": "andrej-karpathy-skills",
+   "grund": "Feste Abläufe plus Grundregeln gegen ausufernden Code."
+  },
+  {
+   "a": "ponytail",
+   "b": "andrej-karpathy-skills",
+   "grund": "Beide halten Code klein und Änderungen gezielt."
+  },
+  {
+   "a": "agent-skills",
+   "b": "superpowers",
+   "grund": "Zwei Wege durch den ganzen Entwicklungszyklus."
+  },
+  {
+   "a": "mattpocock-skills",
+   "b": "rederive",
+   "grund": "grill-me befragt deinen Plan, rederive dein Verständnis vom Code."
+  },
+  {
+   "a": "gstack",
+   "b": "agent-skills",
+   "grund": "Rollen und Qualitätstore für größere Vorhaben."
+  },
+  {
+   "a": "100x-engineer-skill",
+   "b": "playwright-skill",
+   "grund": "Funktionen bauen und im echten Browser prüfen."
+  },
+  {
+   "a": "vercel-agent-skills",
+   "b": "impeccable",
+   "grund": "Web-Design-Regeln und Feinschliff für Oberflächen."
+  },
+  {
+   "a": "caveman",
+   "b": "ponytail",
+   "grund": "Weniger Text in Antworten und weniger Code."
+  },
+  {
+   "a": "vibesec-skill",
+   "b": "trailofbits-skills",
+   "grund": "Sicher bauen und danach mit Profi-Methoden prüfen."
+  },
+  {
+   "a": "trailofbits-skills",
+   "b": "claude-bughunter",
+   "grund": "Code-Analyse und Methoden für erlaubte Tests."
+  },
+  {
+   "a": "find-skills",
+   "b": "skillcompass",
+   "grund": "Skills finden und vor der Installation bewerten."
+  },
+  {
+   "a": "skill-seekers",
+   "b": "skill-distill",
+   "grund": "Skills aus Doku erzeugen oder aus einer gelungenen Sitzung ableiten."
+  },
+  {
+   "a": "skill-seekers",
+   "b": "skillcompass",
+   "grund": "Erzeugte Skills prüfen lassen."
+  },
+  {
+   "a": "anthropics-skills",
+   "b": "skill-seekers",
+   "grund": "skill-creator zeigt den Aufbau, Skill_Seekers füllt ihn mit Wissen."
+  },
+  {
+   "a": "theme-examples",
+   "b": "claude-mods-madeline",
+   "grund": "Fertige Szenen oder ein Theme in deiner Markenfarbe."
+  },
+  {
+   "a": "claude-mods-zovaris",
+   "b": "desktop-statusline",
+   "grund": "Kontingent und Kosten im Blick, als Leiste oder Befehl."
+  },
+  {
+   "a": "claude-code-mods-hamzafer",
+   "b": "human-in-the-loop",
+   "grund": "Mehr Überblick in langen Sitzungen."
+  },
+  {
+   "a": "claude-code-mods-hamzafer",
+   "b": "vibesec-skill",
+   "grund": "secret-guard schützt Schlüssel, VibeSec den Code."
+  },
+  {
+   "a": "ai-research-skills",
+   "b": "claude-scientific-skills",
+   "grund": "Fachsammlungen für Forschung und Datenanalyse."
+  },
+  {
+   "a": "i-have-adhd",
+   "b": "caveman",
+   "grund": "Kürzere, klarere Antworten von Claude."
+  },
+  {
+   "a": "pixelfx",
+   "b": "reanimate",
+   "grund": "Effekte für Spiele und nachgebaute Animationen."
+  }
  ]
 }

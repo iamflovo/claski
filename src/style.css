@@ -465,3 +465,7 @@ main:focus{outline:none}
   .mc-chip{flex:none}
   .mc-go{margin-top:10px;padding:9px}
 }
+
+.m-edge.passt{stroke-opacity:.38;stroke-width:1.8}
+.lg-line.passt{border-top:2px solid #F2A93B}
+.mc-chip.passt{border-color:rgba(242,169,59,.5)}

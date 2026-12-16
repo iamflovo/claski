@@ -13,8 +13,9 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g
 
 const skills = JSON.parse(rd('data/skills.json'));
 const routes = JSON.parse(rd('data/routes.json'));
-const m = (process.env.REPO_URL || '').match(/^https:\/\/github\.com\/([\w.-]+)\/([\w.-]+)$/);
-const repoUrl = m ? process.env.REPO_URL : null;
+const pkg = JSON.parse(rd('package.json'));
+const m = (process.env.REPO_URL || (pkg.repository && pkg.repository.url) || '').match(/^https:\/\/github\.com\/([\w.-]+)\/([\w.-]+)$/);
+const repoUrl = m ? `https://github.com/${m[1]}/${m[2]}` : null;
 const pages = process.env.PAGES === '1';
 const siteUrl = m ? `https://${m[1].toLowerCase()}.github.io/${m[2]}/` : null;
 const data = JSON.stringify({ ...skills, ...routes, repoUrl }).replace(/</g, '\\u003c').replace(/[\u2028\u2029]/g, ' ');

@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 const read = (p) => JSON.parse(readFileSync(new URL('../' + p, import.meta.url), 'utf8'));
 const schema = read('data/schema.json');
-const { skills } = read('data/skills.json');
+const { skills, passt = [] } = read('data/skills.json');
 const { routen } = read('data/routes.json');
 const errs = [];
 const typeOk = (v, t) => (Array.isArray(t) ? t : [t]).some(x =>
@@ -25,6 +25,7 @@ for (const e of skills) {
   if (!e.repo && !e.url) errs.push(`${w}: weder repo noch url`);
   if (e.status === 'gelesen' && !e.gelesen && !e.hinweise) errs.push(`${w}: Status gelesen ohne Angaben`);
 }
+for (const x of passt) { if (!x.a || !x.b || !x.grund) errs.push('passt: Eintrag unvollständig'); for (const k of [x.a, x.b]) if (k && !skills.some(e => e.id === k)) errs.push(`passt: unbekannter Skill ${k}`); }
 for (const r of routen) for (const s of r.schritte) if (!ids.has(s.skill)) errs.push(`Route ${r.id}: unbekannter Skill ${s.skill}`);
 if (errs.length) { console.error(errs.join('\n')); process.exit(1); }
 console.log(`OK: ${skills.length} Einträge, ${routen.length} Routen`);

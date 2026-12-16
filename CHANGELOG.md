@@ -1,5 +1,13 @@
 # Änderungen
 
+## 1.2.0 (16.12.2026)
+
+- Fehler behoben: Zurück-Taste und Wisch-Geste wechseln jetzt zwischen Ansichten und schließen die Detailseite; nach dem Neuladen ist der richtige Reiter markiert; direkt geteilte Links auf einen Skill verlassen beim Schließen nicht mehr die App
+- Suche findet auch Teil-Skills (z. B. „skill-creator“) und Beispielanfragen
+- 46 „Passt gut zu“-Paare mit Begründung: als Linien auf der Karte und als eigener Abschnitt in der Detailseite
+- Verlässt man die Karte, werden Route und Auswahl zurückgesetzt
+- Link „Eintrag vorschlagen“ funktioniert auch in der Artifact-Version
+
 ## 1.1.0 (16.12.2026)
 
 - Karte neu: Nachtatlas mit Verbindungen zwischen Skills und Infokarte mit Partnern

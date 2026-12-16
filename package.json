@@ -1,6 +1,6 @@
 {
   "name": "claski",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Claski: Claude-Skills, Plugins, Mods und Themes im Überblick. Eine eigenständige HTML-App aus Daten, die du selbst pflegen kannst.",
   "private": true,
   "type": "module",
@@ -15,5 +15,10 @@
     "refresh": "node scripts/refresh-stars.mjs",
     "refresh:dry": "node scripts/refresh-stars.mjs --dry",
     "serve": "npx --yes http-server dist -p 8080 -c-1"
+  },
+  "homepage": "https://iamflovo.github.io/claski/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iamflovo/claski"
   }
 }

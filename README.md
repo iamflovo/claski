@@ -22,7 +22,7 @@ Skills, Plugins, Mods und Themes für Claude im Überblick: wofür jeder gut ist
 - **Karte:** Nachtatlas mit leuchtenden Bereichen; Linien zeigen, welche Skills zusammen genutzt werden. Antippen zeigt alle Partner, Routen erscheinen als Pfad
 - **Routen:** empfohlene Reihenfolgen für ein Ziel, zum Beispiel „Onlineshop & Marketing“ oder „Claude Code aufpimpen“
 - **Finder:** zwei Fragen, drei passende Vorschläge
-- **Detailseite** mit den Reitern *Was es kann*, *Idee*, *Einrichten* und *Prüfung*, inklusive Befehlen zum Kopieren
+- **Detailseite** mit den Reitern *Was es kann*, *Idee*, *Einrichten* und *Prüfung*, inklusive Befehlen zum Kopieren und „Passt gut zu“ mit passenden Partnern
 - **Mods & Themes:** eigener Bereich für Claude-Code-Mods und Desktop-Themes
 - Merkliste, helles und dunkles Design, auf dem iPhone wie eine App bedienbar und auf den Homescreen legbar
 
@@ -55,6 +55,7 @@ Jeder Push auf `main` baut die Seite, legt sie in den Zweig `gh-pages` und verö
 |---|---|
 | `data/skills.json` | alle Einträge |
 | `data/routes.json` | die Routen |
+| `data/skills.json` → `passt` | Paare, die gut zusammenpassen, jeweils mit Begründung |
 | `data/schema.json` | Pflichtfelder und erlaubte Werte |
 
 Einen Eintrag hinzufügen: Eintrag ergänzen, `npm run build` ausführen. Die Regeln stehen in [CONTRIBUTING.md](CONTRIBUTING.md). Vorschläge gehen auch über ein Issue mit der Vorlage *Skill vorschlagen*.
