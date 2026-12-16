@@ -5,6 +5,8 @@
 <p align="center"><b>Der richtige Claude-Skill. Sofort gefunden.</b><br>
 Skills, Plugins, Mods und Themes für Claude im Überblick: wofür jeder gut ist, die Idee dahinter, wie du ihn sicher einrichtest.</p>
 
+<p align="center"><a href="https://iamflovo.github.io/claski/"><b>→ Claski öffnen</b></a></p>
+
 <p align="center">
   <img src="assets/screenshots/iphone-start-hell.png" width="220" alt="Claski auf dem iPhone, Startseite hell">
   <img src="assets/screenshots/iphone-detail.png" width="220" alt="Detailseite eines Skills">
@@ -33,16 +35,9 @@ npm run serve      # lokal ansehen unter http://localhost:8080
 
 Benötigt wird nur Node.js ab Version 20. Es gibt keine Pakete zu installieren.
 
-## Auf GitHub veröffentlichen
+## Veröffentlichung
 
-1. Neues Repository auf GitHub anlegen, zum Beispiel `claski`.
-2. Diesen Ordner hochladen:
-   ```bash
-   git remote add origin https://github.com/DEIN-NAME/claski.git
-   git push -u origin main
-   ```
-3. Im Repository unter **Settings → Pages** als Quelle **GitHub Actions** wählen.
-4. Fertig: Der Workflow baut bei jedem Push auf `main` die Seite und veröffentlicht sie unter `https://DEIN-NAME.github.io/claski/`.
+Jeder Push auf `main` baut die Seite und veröffentlicht sie auf GitHub Pages unter **https://iamflovo.github.io/claski/**. Für einen eigenen Fork: unter **Settings → Pages** als Quelle **GitHub Actions** wählen.
 
 | Workflow | Was er tut |
 |---|---|
