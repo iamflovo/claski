@@ -527,7 +527,7 @@
    "mehr": [
     {
      "titel": "Was ich nicht klären konnte",
-     "text": "Die gelesene Autorenseite war eine gespeicherte Kopie vom September und zeigte dort 2,8k Stars und 643 Forks. Die Ranglisten nennen über 9k. Die genaue Skill-Liste habe ich nicht gelesen. Schau vor der Nutzung in die README."
+     "text": "Die gelesene Autorenseite war eine gespeicherte Kopie vom September. Die genaue Skill-Liste habe ich nicht gelesen. Schau vor der Nutzung in die README."
     },
     {
      "titel": "Wichtig",
@@ -1864,7 +1864,7 @@
     },
     {
      "titel": "Gut zu wissen",
-     "text": "Die README nennt Partner (Converly, Ploy, AISA, Omnia, Livestorm) und sagt, sie beeinflussen die Empfehlungen der Kern-Skills nicht. Beim Wechsel von Version 1 auf 2 wurden 17 Skills umbenannt. Ein Begleitguide „Coding for Marketers“ ist verlinkt. 64k Stars, 9,4k Forks laut Seite."
+     "text": "Die README nennt Partner (Converly, Ploy, AISA, Omnia, Livestorm) und sagt, sie beeinflussen die Empfehlungen der Kern-Skills nicht. Beim Wechsel von Version 1 auf 2 wurden 17 Skills umbenannt. Ein Begleitguide „Coding for Marketers“ ist verlinkt."
     }
    ],
    "stars": 66.6,
@@ -2068,7 +2068,7 @@
    "mehr": [
     {
      "titel": "Gut zu wissen",
-     "text": "Zahlen laut Skillselion: rund 2,36 Mio. Installs und 21,7k Stars. Ich habe nur Beschreibungen gelesen, nicht die README selbst. Die Installs stammen von skills.sh und sind nicht mit den Kopien auf claudepluginhub vergleichbar."
+     "text": "Zahlen laut Skillselion: rund 2,36 Mio. Installs. Ich habe nur Beschreibungen gelesen, nicht die README selbst. Die Installs stammen von skills.sh und sind nicht mit den Kopien auf claudepluginhub vergleichbar."
     }
    ],
    "stars": 43.9,
@@ -2113,12 +2113,10 @@
    "mehr": [
     {
      "titel": "Gut zu wissen",
-     "text": "Die Regeln sind für nichttriviale Aufgaben gedacht, bei Kleinigkeiten bremsen sie eher. Die Sterne-Zahl schwankt je nach Quelle (237,5k laut einer Spiegel-Seite), prüfe sie auf GitHub."
+     "text": "Die Regeln sind für nichttriviale Aufgaben gedacht, bei Kleinigkeiten bremsen sie eher."
     }
    ],
-   "hinweise": [
-    "Sterne-Angabe je nach Quelle unterschiedlich"
-   ],
+   "hinweise": [],
    "fokus": true,
    "url": null,
    "wachstum": null,
@@ -2205,8 +2203,7 @@
     }
    ],
    "hinweise": [
-    "Anzahl Skills in der README uneinheitlich",
-    "Sterne nicht belegt"
+    "Anzahl Skills in der README uneinheitlich"
    ],
    "fokus": true,
    "url": null,
@@ -2651,7 +2648,7 @@
    "mehr": [
     {
      "titel": "Gut zu wissen",
-     "text": "Mit rund 200 Sternen ein kleines Projekt. Das Urteil ist eine Hilfe, ersetzt aber nicht das eigene Lesen."
+     "text": "Ein kleines Projekt mit wenigen Sternen. Das Urteil ist eine Hilfe, ersetzt aber nicht das eigene Lesen."
     }
    ],
    "fokus": true,
@@ -2798,7 +2795,7 @@
    "gelesen": "2026-10-12",
    "kurz": "67 Skills, davon 41 fürs Marketing, mit SEO-Audits und Rückgewinnung von Kunden.",
    "idee": "Eine kleine, auf Shops zugeschnittene Marketing-Sammlung.",
-   "erklaerung": "Die Sammlung enthält Marketing-Skills, SEO- und AEO-Audits sowie Skills zur Rückgewinnung abgebrochener Käufe. Mit etwa 127 Sternen ist sie klein und neu.",
+   "erklaerung": "Die Sammlung enthält Marketing-Skills, SEO- und AEO-Audits sowie Skills zur Rückgewinnung abgebrochener Käufe. Die Sammlung ist klein und neu.",
    "gutFuer": "Kleine Shops, die Marketing-Aufgaben systematisch abarbeiten wollen.",
    "kann": [
     "41 Marketing-Skills",

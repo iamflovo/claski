@@ -10,14 +10,16 @@ Skills, Plugins, Mods und Themes für Claude im Überblick: wofür jeder gut ist
 <p align="center">
   <img src="assets/screenshots/iphone-start-hell.png" width="220" alt="Claski auf dem iPhone, Startseite hell">
   <img src="assets/screenshots/iphone-detail.png" width="220" alt="Detailseite eines Skills">
-  <img src="assets/screenshots/iphone-start-dunkel.png" width="220" alt="Claski auf dem iPhone, Startseite dunkel">
+  <img src="assets/screenshots/iphone-karte.png" width="220" alt="Karte mit Verbindungen">
 </p>
+
+<p align="center"><img src="assets/screenshots/desktop-karte.png" width="720" alt="Karte am Desktop"></p>
 
 ## Was Claski kann
 
 - **Entdecken:** Titelkarte zu Neuheiten, Regale „Frisch eingetroffen“, „Am beliebtesten“ und „Im Kommen“, Routen und alle Bereiche als Kacheln
 - **Skills:** durchsuchbare Liste mit Filtern nach Bereich, Neu, Aufsteiger, Top und „Ohne Terminal“
-- **Karte:** jeder Bereich eine Insel, jeder Eintrag ein Punkt, Größe nach GitHub-Sternen, mit Zoom und Routen als Pfad
+- **Karte:** Nachtatlas mit leuchtenden Bereichen; Linien zeigen, welche Skills zusammen genutzt werden. Antippen zeigt alle Partner, Routen erscheinen als Pfad
 - **Routen:** empfohlene Reihenfolgen für ein Ziel, zum Beispiel „Onlineshop & Marketing“ oder „Claude Code aufpimpen“
 - **Finder:** zwei Fragen, drei passende Vorschläge
 - **Detailseite** mit den Reitern *Was es kann*, *Idee*, *Einrichten* und *Prüfung*, inklusive Befehlen zum Kopieren
