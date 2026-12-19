@@ -1,5 +1,12 @@
 # Änderungen
 
+## 1.3.0 (19.12.2026)
+
+- Neu: Context Mode, Understand Anything, claude-code-best-practice, Jane Street socratic-tutor und core-update-prep (Google-Update Dezember 2026)
+- 9 weitere „Passt gut zu“-Paare (jetzt 55)
+- Routen ergänzt: core-update-prep in „Shop-Marketing“, claude-code-best-practice in „Eigene Skills“
+- GitHub-Sterne aller Einträge auf Stand 19.12.2026
+
 ## 1.2.0 (16.12.2026)
 
 - Fehler behoben: Zurück-Taste und Wisch-Geste wechseln jetzt zwischen Ansichten und schließen die Detailseite; nach dem Neuladen ist der richtige Reiter markiert; direkt geteilte Links auf einen Skill verlassen beim Schließen nicht mehr die App

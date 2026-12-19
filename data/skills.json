@@ -3527,6 +3527,257 @@
    "status": "gelesen",
    "mehr": [],
    "stufe": "terminal"
+  },
+  {
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [],
+   "gelesen": "2026-12-19",
+   "status": "gelesen",
+   "lizenz": "ELv2",
+   "beispiel": "Lies die Logs im Ordner logs/ und sag mir, warum der Build fehlschlägt.",
+   "mehr": [
+    {
+     "titel": "Lizenz",
+     "text": "Quelloffen, aber Elastic License 2.0 statt MIT: kostenlos nutzbar, nicht als eigener gehosteter Dienst weiterverkaufen."
+    },
+    {
+     "titel": "Bezahlversion",
+     "text": "Das Plugin bleibt kostenlos. Daneben gibt es das separate „Context Mode Gateway“ mit Konto und Abo; das brauchst du nicht."
+    }
+   ],
+   "id": "context-mode",
+   "name": "Context Mode",
+   "repo": "mksglu/context-mode",
+   "typ": "plugin",
+   "zwecke": [
+    "dev",
+    "extra"
+   ],
+   "signale": [
+    "aufsteiger"
+   ],
+   "stars": 43,
+   "stufe": "terminal",
+   "kurz": "Hält lange Werkzeug-Ausgaben aus dem Kontext heraus: Claude bekommt nur den Teil, den es braucht.",
+   "idee": "Jede Datei, jeder Befehl und jede Webseite landet sonst komplett im Gedächtnis von Claude. Context Mode legt das ab und gibt nur das Nötige zurück, damit lange Sitzungen nicht volllaufen.",
+   "erklaerung": "Das Plugin führt Befehle und Dateizugriffe in einer lokalen Sandbox aus und speichert die volle Ausgabe in einer SQLite-Datenbank auf deinem Rechner. Claude sucht darin gezielt oder schreibt ein kurzes Skript, und nur dessen Ergebnis kommt in den Kontext. Laut Benchmark im README sinkt die Datenmenge im Kontext um rund 99 Prozent. Nach dem Komprimieren einer langen Sitzung kann Claude dort weitermachen, wo es war.",
+   "gutFuer": "Lange Coding-Sitzungen, große Logs und Projekte, bei denen Claude sonst schnell an sein Limit kommt.",
+   "kann": [
+    "Ausgaben in lokaler Sandbox statt im Kontext",
+    "Volltextsuche über alles, was gelesen wurde",
+    "Weitermachen nach dem Komprimieren",
+    "Läuft offline, keine Telemetrie",
+    "Für 11 Agenten, darunter Claude Code und Codex"
+   ],
+   "braucht": "Node.js 24.15 oder neuer, Claude Code",
+   "installation": [
+    "claude plugin marketplace add mksglu/context-mode",
+    "claude plugin install context-mode@context-mode"
+   ]
+  },
+  {
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [],
+   "gelesen": "2026-12-19",
+   "status": "gelesen",
+   "lizenz": "MIT",
+   "beispiel": "/understand",
+   "mehr": [
+    {
+     "titel": "Tokenverbrauch",
+     "text": "Der erste Durchlauf analysiert das ganze Projekt und verbraucht bei großen Projekten viele Tokens. Laut README am besten mit Abo oder lokalem Modell."
+    },
+    {
+     "titel": "Cloud-Angebot",
+     "text": "Optional gibt es eine Cloud zum Teilen der Karte (ab 5 $ im Monat). Das Plugin selbst ist kostenlos und MIT-lizenziert."
+    }
+   ],
+   "id": "understand-anything",
+   "name": "Understand Anything",
+   "repo": "KnowifyLab/Understand-Anything",
+   "typ": "plugin",
+   "zwecke": [
+    "dev",
+    "visual"
+   ],
+   "signale": [
+    "meistgenutzt"
+   ],
+   "stars": 85,
+   "stufe": "terminal",
+   "kurz": "Macht aus einem Code-Projekt oder Wiki eine interaktive Wissenskarte zum Erkunden und Fragen.",
+   "idee": "Statt 200.000 Zeilen Code zu lesen, siehst du erst die Landkarte: was zusammenhängt, wo was passiert und wofür jedes Teil da ist.",
+   "erklaerung": "Mehrere Agenten lesen dein Projekt und bauen einen Wissensgraphen aus Dateien, Funktionen, Klassen und Abhängigkeiten. Jeder Knoten bekommt eine Erklärung in einfacher Sprache. Mit /understand-dashboard öffnest du die Karte im Browser: zoomen, suchen, nach Schichten (Oberfläche, Logik, Daten) gruppieren und Fragen stellen. /understand-knowledge macht dasselbe mit einem Notiz-Wiki.",
+   "gutFuer": "Wer fremden Code verstehen, ein Projekt übernehmen oder Nicht-Entwicklern die Struktur zeigen will.",
+   "kann": [
+    "Wissensgraph über Dateien, Funktionen und Abhängigkeiten",
+    "Erklärungen in einfacher Sprache pro Knoten",
+    "Interaktives Dashboard im Browser",
+    "Auch für Notiz-Wikis und Dokumentation",
+    "Danach nur geänderte Dateien neu analysieren"
+   ],
+   "braucht": "Claude Code; beim ersten Lauf viele Tokens",
+   "installation": [
+    "/plugin marketplace add KnowifyLab/Understand-Anything",
+    "/plugin install understand-anything",
+    "/understand"
+   ]
+  },
+  {
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [],
+   "gelesen": "2026-12-19",
+   "status": "gelesen",
+   "lizenz": null,
+   "beispiel": "Lies best-practice/claude-skills.md und prüfe danach meinen Skill im Ordner .claude/skills/.",
+   "mehr": [
+    {
+     "titel": "Kein Plugin",
+     "text": "Das ist eine Lern- und Vorlagen-Sammlung, kein installierbares Plugin. Du übernimmst einzelne Teile gezielt."
+    }
+   ],
+   "id": "claude-code-best-practice",
+   "name": "claude-code-best-practice",
+   "repo": "shanraisshan/claude-code-best-practice",
+   "typ": "sammlung",
+   "zwecke": [
+    "dev",
+    "skills"
+   ],
+   "signale": [
+    "aufsteiger"
+   ],
+   "stars": 73.2,
+   "stufe": "einfach",
+   "kurz": "Nachschlagewerk mit Beispielen für alles in Claude Code: Subagents, Commands, Skills, Hooks, MCP und Memory.",
+   "idee": "Statt Tipps aus zehn Threads zusammenzusuchen: ein Repo, das jede Funktion von Claude Code erklärt und gleich ein funktionierendes Beispiel mitliefert.",
+   "erklaerung": "Zu jedem Baustein (Subagents, Slash-Commands, Skills, Hooks, MCP-Server, Plugins, Einstellungen, Statuszeile, Memory) gibt es eine Best-Practice-Seite und eine echte Umsetzung im Repo. Dazu kommt ein Beispiel-Workflow, der mehrere Teile zusammen orchestriert. Das Repo wird laufend mit Claude Code selbst aktualisiert.",
+   "gutFuer": "Wer Claude Code richtig lernen und eigene Skills, Hooks oder Agents sauber aufsetzen will.",
+   "kann": [
+    "Erklärt alle Bausteine von Claude Code",
+    "Zu jedem Baustein eine fertige Umsetzung",
+    "Beispiel für einen orchestrierten Workflow",
+    "Links zur offiziellen Doku",
+    "Wird laufend aktualisiert"
+   ],
+   "braucht": "Nur zum Lesen; Claude Code zum Ausprobieren",
+   "installation": [
+    "git clone https://github.com/shanraisshan/claude-code-best-practice",
+    "Dateien unter best-practice/ lesen oder die Beispiele aus .claude/ ins eigene Projekt kopieren"
+   ]
+  },
+  {
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [],
+   "gelesen": "2026-12-19",
+   "status": "gelesen",
+   "lizenz": "MIT",
+   "beispiel": "Bring mir mit dem socratic-tutor bei, wie HubSpot-Workflows funktionieren.",
+   "mehr": [
+    {
+     "titel": "Nur ein Skill",
+     "text": "Das Repo enthält bisher nur socratic-tutor. Jane Street nimmt keine neuen Skills oder Textänderungen per Pull Request an."
+    }
+   ],
+   "id": "janestreet-agent-skills",
+   "name": "Jane Street socratic-tutor",
+   "repo": "janestreet/agent_skills",
+   "typ": "skill",
+   "zwecke": [
+    "recherche",
+    "extra"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": 18.4,
+   "stufe": "einfach",
+   "kurz": "Macht Claude zum strengen Nachhilfelehrer, der dir ein Thema mit Fragen beibringt statt Antworten vorzusagen.",
+   "idee": "Die Handelsfirma Jane Street nutzt den Skill intern. Lernen klappt besser, wenn man selbst denken muss: Der Tutor fragt, statt die Lösung hinzuschreiben.",
+   "erklaerung": "Der Skill socratic-tutor startet mit einem Einstufungstest und legt eine Kompetenzkarte mit Stufen 0 bis 5 an. Danach stellt er immer genau eine Frage, wartet auf deine Antwort, wiederholt Schwaches in Abständen und schließt mit einer Abschlussprüfung ab. Funktioniert in Claude Code und auch im normalen Chat, wenn du den Text der SKILL.md einfügst.",
+   "gutFuer": "Wer sich ein neues Thema wirklich aneignen will, etwa für eine Prüfung oder ein neues Werkzeug.",
+   "kann": [
+    "Einstufungstest am Anfang",
+    "Kompetenzkarte mit Stufen 0 bis 5",
+    "Eine Frage nach der anderen",
+    "Wiederholung in Abständen",
+    "Abschlussprüfung"
+   ],
+   "braucht": "Nichts; geht auch im normalen Claude-Chat",
+   "installation": [
+    "Ordner socratic-tutor aus janestreet/agent_skills nach ~/.claude/skills/ kopieren",
+    "Oder: Inhalt der SKILL.md in den Chat oder ein Projekt einfügen",
+    "Dann: „Bring mir X bei“"
+   ],
+   "enthaelt": [
+    {
+     "name": "socratic-tutor",
+     "text": "Strenger Tutor nach der sokratischen Methode"
+    }
+   ]
+  },
+  {
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [
+    "Kleines, neues Repo mit wenigen Sternen: Plan vor dem Umsetzen selbst prüfen."
+   ],
+   "gelesen": "2026-12-19",
+   "status": "gelesen",
+   "lizenz": null,
+   "beispiel": "Bereite mein-shop.de mit core-update-prep auf das Google-Update vor. Hier ist der Search-Console-Export.",
+   "mehr": [
+    {
+     "titel": "Zeitpunkt",
+     "text": "Laut README wurde das Update am 24.11.2026 angekündigt. Eine faire Auswertung ist erst etwa eine Woche nach dem Ende des Rollouts möglich, also wohl im Januar 2027."
+    },
+    {
+     "titel": "Während des Rollouts",
+     "text": "Keine hektischen Änderungen: Rankings schwanken in dieser Zeit stark."
+    }
+   ],
+   "id": "core-update-prep",
+   "name": "core-update-prep",
+   "repo": "traqseo/google-december-2026-core-update",
+   "typ": "skill",
+   "zwecke": [
+    "marketing"
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": 0.3,
+   "stufe": "terminal",
+   "kurz": "Bereitet einen Shop oder eine Website auf Googles Core Update im Dezember 2026 vor und misst danach die Wirkung.",
+   "idee": "Google hat das Update vorher angekündigt: Es geht um lange, komplexe Suchfragen. Wer jetzt eine Ausgangsmessung macht und seine Seiten gezielt verbessert, kann danach sauber vergleichen.",
+   "erklaerung": "Der Skill arbeitet die Vorbereitung Schritt für Schritt ab: Search-Console-Daten als Ausgangswert sichern, lange Fragen mit Regex-Filtern finden, nach Bedarf gruppieren, prüfen welche Seite sie schon beantwortet und bestehende Seiten ausbauen statt neue dünne Seiten anzulegen. Am Ende steht ein Plan, den du freigibst. Nach dem Rollout vergleicht er vorher und nachher.",
+   "gutFuer": "Onlineshops und Websites, die bei Google sichtbar bleiben wollen, besonders mit Ratgeber- und Produktseiten.",
+   "kann": [
+    "Ausgangsmessung aus der Search Console",
+    "Regex-Filter für lange Suchfragen",
+    "Fragen nach Bedarf gruppieren",
+    "Seitenplan zur Freigabe",
+    "Vorher-nachher-Vergleich nach dem Rollout"
+   ],
+   "braucht": "Zugang zur Google Search Console (Export), Claude Code",
+   "installation": [
+    "npx skills add traqseo/google-december-2026-core-update",
+    "Oder Ordner skills/core-update-prep/ nach ~/.claude/skills/ kopieren"
+   ]
   }
  ],
  "verzeichnisse": [
@@ -3791,6 +4042,51 @@
    "a": "pixelfx",
    "b": "reanimate",
    "grund": "Effekte für Spiele und nachgebaute Animationen."
+  },
+  {
+   "a": "context-mode",
+   "b": "caveman",
+   "grund": "Beide sparen Tokens: caveman kürzt Claudes Antworten, Context Mode hält Werkzeug-Ausgaben aus dem Kontext."
+  },
+  {
+   "a": "context-mode",
+   "b": "claude-mem",
+   "grund": "claude-mem merkt sich Wissen über Sitzungen hinweg, Context Mode hält die einzelne Sitzung schlank."
+  },
+  {
+   "a": "understand-anything",
+   "b": "archify",
+   "grund": "Understand Anything erkundet den Code interaktiv, archify macht daraus ein sauberes Architekturbild."
+  },
+  {
+   "a": "understand-anything",
+   "b": "visual-explainer",
+   "grund": "Erst die Struktur als Karte verstehen, dann einzelne Abläufe als Erklärseite aufbereiten."
+  },
+  {
+   "a": "claude-code-best-practice",
+   "b": "superpowers",
+   "grund": "Die Best-Practice-Sammlung erklärt die Bausteine, superpowers liefert einen fertigen Arbeitsablauf damit."
+  },
+  {
+   "a": "claude-code-best-practice",
+   "b": "find-skills",
+   "grund": "Erst lernen, wie Skills aufgebaut sind, dann passende fertige Skills finden."
+  },
+  {
+   "a": "janestreet-agent-skills",
+   "b": "mattpocock-skills",
+   "grund": "Beide fragen zurück statt vorzusagen: der Tutor zum Lernen, grill-me zum Prüfen eines Plans."
+  },
+  {
+   "a": "core-update-prep",
+   "b": "claude-seo",
+   "grund": "claude-seo prüft die Technik der Seite, core-update-prep plant die Inhalte für das Google-Update."
+  },
+  {
+   "a": "core-update-prep",
+   "b": "marketingskills",
+   "grund": "Der Seitenplan aus core-update-prep lässt sich mit den Texter-Skills direkt umsetzen."
   }
  ]
 }

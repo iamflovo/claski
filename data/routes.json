@@ -37,6 +37,10 @@
      "hinweis": "Zuerst den Ist-Zustand: ein SEO-Audit zeigt, wo es hakt."
     },
     {
+     "skill": "core-update-prep",
+     "hinweis": "Vor dem Google-Update: Ausgangswert sichern, Seiten gezielt ausbauen."
+    },
+    {
      "skill": "boring-marketing-skills",
      "hinweis": "Für lokale Läden: Google-Profil, Bewertungen, Seiten pro Ort."
     },
@@ -210,6 +214,10 @@
    "titel": "Eigene Skills bauen",
    "ziel": "Das eigene Wissen als Skill festhalten und prüfen.",
    "schritte": [
+    {
+     "skill": "claude-code-best-practice",
+     "hinweis": "Erst verstehen, wie Skills, Hooks und Agents aufgebaut sind."
+    },
     {
      "skill": "find-skills",
      "hinweis": "Zuerst schauen, ob es das schon gibt."
