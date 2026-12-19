@@ -3559,7 +3559,7 @@
    "signale": [
     "aufsteiger"
    ],
-   "stars": 43,
+   "stars": 42.7,
    "stufe": "terminal",
    "kurz": "Hält lange Werkzeug-Ausgaben aus dem Kontext heraus: Claude bekommt nur den Teil, den es braucht.",
    "idee": "Jede Datei, jeder Befehl und jede Webseite landet sonst komplett im Gedächtnis von Claude. Context Mode legt das ab und gibt nur das Nötige zurück, damit lange Sitzungen nicht volllaufen.",
@@ -3609,7 +3609,7 @@
    "signale": [
     "meistgenutzt"
    ],
-   "stars": 85,
+   "stars": 97,
    "stufe": "terminal",
    "kurz": "Macht aus einem Code-Projekt oder Wiki eine interaktive Wissenskarte zum Erkunden und Fragen.",
    "idee": "Statt 200.000 Zeilen Code zu lesen, siehst du erst die Landkarte: was zusammenhängt, wo was passiert und wofür jedes Teil da ist.",
@@ -3656,7 +3656,7 @@
    "signale": [
     "aufsteiger"
    ],
-   "stars": 73.2,
+   "stars": 73.9,
    "stufe": "einfach",
    "kurz": "Nachschlagewerk mit Beispielen für alles in Claude Code: Subagents, Commands, Skills, Hooks, MCP und Memory.",
    "idee": "Statt Tipps aus zehn Threads zusammenzusuchen: ein Repo, das jede Funktion von Claude Code erklärt und gleich ein funktionierendes Beispiel mitliefert.",
@@ -3702,7 +3702,7 @@
    "signale": [
     "neu"
    ],
-   "stars": 18.4,
+   "stars": 20.6,
    "stufe": "einfach",
    "kurz": "Macht Claude zum strengen Nachhilfelehrer, der dir ein Thema mit Fragen beibringt statt Antworten vorzusagen.",
    "idee": "Die Handelsfirma Jane Street nutzt den Skill intern. Lernen klappt besser, wenn man selbst denken muss: Der Tutor fragt, statt die Lösung hinzuschreiben.",
@@ -3760,7 +3760,7 @@
    "signale": [
     "neu"
    ],
-   "stars": 0.3,
+   "stars": 0,
    "stufe": "terminal",
    "kurz": "Bereitet einen Shop oder eine Website auf Googles Core Update im Dezember 2026 vor und misst danach die Wirkung.",
    "idee": "Google hat das Update vorher angekündigt: Es geht um lange, komplexe Suchfragen. Wer jetzt eine Ausgangsmessung macht und seine Seiten gezielt verbessert, kann danach sauber vergleichen.",
