@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16",
+ "stand": "2026-12-19",
  "skills": [
   {
    "id": "claude-seo",
@@ -49,7 +49,7 @@
      "text": "Die README warnt selbst vor Einzeilern mit curl oder irm und empfiehlt den Plugin-Weg oder git clone. Lies Installationsskripte vorher. Version 2.2.4, Lizenz MIT. Es gibt eine öffentliche und eine private Community-Variante mit Frühzugang."
     }
    ],
-   "stars": 36,
+   "stars": 36.3,
    "wachstum": null,
    "release": null,
    "lizenz": "MIT",
@@ -106,7 +106,7 @@
      "text": "Arbeitet am besten mit einem Modell, das Bilder ansehen kann, weil es seine Entwürfe als PNG rendert und prüft. Für PNG- und ICO-Export braucht es einen Renderer wie cairosvg oder Inkscape. Die Referenz-Logos sind Marken ihrer Inhaber und nicht von der MIT-Lizenz abgedeckt."
     }
    ],
-   "stars": 9.4,
+   "stars": 9.6,
    "wachstum": {
     "wert": 553,
     "einheit": "Stars",
@@ -166,7 +166,7 @@
      "text": "Remotion selbst hat eine besondere Lizenz. Firmen können für kommerzielle Nutzung eine Lizenz brauchen. Prüfe remotion.dev/license, bevor ihr es im Betrieb einsetzt. Der Skill läuft sonst nur sinnvoll mit Node und einem Remotion-Projekt."
     }
    ],
-   "stars": 9.5,
+   "stars": 9.8,
    "wachstum": null,
    "release": null,
    "lizenz": null,
@@ -220,7 +220,7 @@
      "text": "Entweder die Desktop-App aus den Releases (bringt einen eigenen Agenten mit) oder der Skill im eigenen Agenten. Die Skill-Variante braucht Node 22.2 oder neuer und ffmpeg."
     }
    ],
-   "stars": 10.8,
+   "stars": 10.9,
    "wachstum": {
     "wert": 402,
     "einheit": "Stars",
@@ -329,7 +329,7 @@
      "text": "Die Installation läuft über ein Setup-Skript, das du vorher lesen solltest. Die Windows-Programme sind laut README nicht signiert, SmartScreen kann also warnen. Die iOS-Begleit-App ist experimentell."
     }
    ],
-   "stars": 17.1,
+   "stars": 18.3,
    "wachstum": {
     "wert": 3553,
     "einheit": "Stars",
@@ -387,7 +387,7 @@
      "text": "Der Lizenztyp stand im gelesenen Teil der Seite nicht. Prüfe die Datei LICENSE im Repository, bevor du Filme kommerziell nutzt."
     }
    ],
-   "stars": 30.2,
+   "stars": 31,
    "wachstum": {
     "wert": 2934,
     "einheit": "Stars",
@@ -435,7 +435,7 @@
      "text": "Laut README wird jeder Schritt gegen das Original geprüft. Wie der Vergleich technisch läuft, steht nicht im gelesenen Text. Die Installationsschritte und Befehle für Agenten stehen in der Datei rustanything.ai/llms.txt, die ich nicht gelesen habe. Lizenz MIT oder Apache-2.0 nach Wahl. Ports und generierter Code in deinem Repository gehören dir."
     }
    ],
-   "stars": 17,
+   "stars": 17.5,
    "wachstum": {
     "wert": 2319,
     "einheit": "Stars",
@@ -486,7 +486,7 @@
      "text": "Lizenz MIT, laut README auch kommerziell nutzbar. Die Schrift Patch Pixel im Ordner gallery/fonts ist nicht von der MIT-Lizenz abgedeckt, Details stehen in NOTICE.md. Eigene Effekte legst du mit node tools/new.mjs an."
     }
    ],
-   "stars": 13,
+   "stars": 13.3,
    "wachstum": {
     "wert": 1284,
     "einheit": "Stars",
@@ -534,7 +534,7 @@
      "text": "Das ist keine Anlageberatung. Ich prüfe die inhaltliche Qualität der Analysen nicht. Verwandte Repos des Autors: finviz-mcp-server (Aktienscreening) und ein Beispiel-Agent auf Basis von Claude Managed Agents."
     }
    ],
-   "stars": 11,
+   "stars": 11.1,
    "wachstum": {
     "wert": 1200,
     "einheit": "Stars",
@@ -638,7 +638,7 @@
      "text": "Claude kann Anfragen zu Angriffstechniken standardmäßig blockieren. Die README verweist auf das kostenlose, antragsbasierte Cyber Verification Program und rät davon ab, Anfragen umzuformulieren. Die Hunt-Skills stammen laut Seite aus 681 offengelegten HackerOne-Berichten. Lizenz: Code MIT, Inhalte CC BY 4.0 mit Namensnennung."
     }
    ],
-   "stars": 38.8,
+   "stars": 39.6,
    "wachstum": null,
    "release": null,
    "lizenz": null,
@@ -691,7 +691,7 @@
      "text": "Von HeyGen, Lizenz Apache 2.0. Es gibt außerdem HyperFrames Studio, einen KI-Videoeditor im Browser oder als App."
     }
    ],
-   "stars": 107.7,
+   "stars": 110.3,
    "wachstum": {
     "wert": 534,
     "einheit": "Forks",
@@ -746,7 +746,7 @@
      "text": "Lizenz Apache 2.0. Für den Code ist es ein Werkzeug, für dich nützlich vor allem für Ablauf- und Prozessdiagramme."
     }
    ],
-   "stars": 111.2,
+   "stars": 112.2,
    "wachstum": {
     "wert": 406,
     "einheit": "Forks",
@@ -800,7 +800,7 @@
      "text": "Das Projekt wird vorab gelesen, nach fehlendem Material wie Fotos und Zahlen wird einmal gefragt. Das Hero-Element wird zuerst gebaut und geprüft. Am Ende prüft ein Subagent mit frischem Kontext. Das Ergebnis ist eigenständiges HTML und CSS. Lizenz MIT, die Fotos haben eigene Lizenzen und werden genannt."
     }
    ],
-   "stars": 70.7,
+   "stars": 71.4,
    "wachstum": null,
    "release": null,
    "lizenz": "MIT",
@@ -853,7 +853,7 @@
      "text": "Briefing als Markdown oder JSON, optional mit lokaler Datenbank für wiederkehrende Auswertungen. Lizenz MIT. Die Beispiele in der README (Meeting-Vorbereitung, Produktvergleiche) habe ich nicht unabhängig geprüft."
     }
    ],
-   "stars": 84.9,
+   "stars": 85.8,
    "wachstum": null,
    "release": null,
    "lizenz": "MIT",
@@ -901,7 +901,7 @@
      "text": "Laut Seite hängt das Ergebnis vom Modell ab, und dieselbe Anfrage kann unterschiedlich aussehen. Es gibt keine editierbare Quelldatei. Für Diagramme, die sich oft ändern, empfiehlt die Seite Mermaid. Lizenz MIT."
     }
    ],
-   "stars": 82.4,
+   "stars": 82.9,
    "wachstum": null,
    "release": null,
    "lizenz": "MIT",
@@ -952,7 +952,7 @@
      "text": "Lizenz MIT. Für Claude.ai oder Desktop macht die README keine Angaben. Gedacht für Softwareprojekte, für Marketing oder Texte bringt es dir wenig."
     }
    ],
-   "stars": 338.9,
+   "stars": 340.6,
    "wachstum": {
     "wert": 537,
     "einheit": "Forks",
@@ -1010,7 +1010,7 @@
      "text": "Lizenz MIT. Pro Agent nur einen Installationsweg wählen, sonst sind alle Skills doppelt. Es gibt auch Wege für Codex, Copilot, Gemini CLI und andere über npx skills. Einige Skills wie grill-me, handoff und research sind auch ohne Programmieren nützlich, laufen aber in einem Coding-Agenten."
     }
    ],
-   "stars": 348.9,
+   "stars": 352.5,
    "wachstum": {
     "wert": 810,
     "einheit": "Forks",
@@ -1068,7 +1068,7 @@
      "text": "Lizenz MIT. Am besten unterstützt ist Claude Code, daneben gibt es Plugins für Codex und Qoder und eingeschränkte Adapter für Cursor, Gemini, Copilot und weitere. Wegen der Größe lieber erst das minimale Profil probieren."
     }
    ],
-   "stars": 323.7,
+   "stars": 324.9,
    "wachstum": {
     "wert": 790,
     "einheit": "Forks",
@@ -1123,7 +1123,7 @@
      "text": "Beziehe es nur über DietrichGebert/ponytail auf GitHub oder @dietrichgebert/ponytail auf npm. Laut README enthält das Original keine .exe- oder .dll-Dateien. Kopien mit solchen Dateien stammen nicht von den Autoren."
     }
    ],
-   "stars": 214.3,
+   "stars": 216.3,
    "wachstum": {
     "wert": 421,
     "einheit": "Forks",
@@ -1183,7 +1183,7 @@
      "text": "Lizenz Apache 2.0. Wer vor Version 4.0 installiert hat, nutzt @latest, sonst gewinnt die alte Kopie. Für Claude im Web, Mobil und Cowork ist die Einrichtung laut README noch nicht Ende-zu-Ende getestet."
     }
    ],
-   "stars": 127,
+   "stars": 127.6,
    "wachstum": {
     "wert": 118,
     "einheit": "Forks",
@@ -1233,7 +1233,7 @@
      "text": "Lizenz MIT. Es gibt zusätzlich eine kostenpflichtige Premium-Version mit Markenidentität und Logodesign, die nicht im Repository liegt."
     }
    ],
-   "stars": 164.3,
+   "stars": 165.5,
    "wachstum": {
     "wert": 417,
     "einheit": "Forks",
@@ -1288,7 +1288,7 @@
      "text": "Die genaue Liste der Einzel-Skills stand auf der geprüften Seite nicht vollständig. Sie findest du im Ordner skills/ des Repos. Dort liegen außerdem die Spezifikation für Agent Skills und eine Vorlage für eigene Skills."
     }
    ],
-   "stars": 208.6,
+   "stars": 209.7,
    "wachstum": {
     "wert": 392,
     "einheit": "Forks",
@@ -1404,7 +1404,7 @@
      "text": "Lizenz MIT. Die genannten Messwerte stammen aus November 2026, vor Änderungen vom 2. Dezember, und sind laut README noch nicht neu gemessen."
     }
    ],
-   "stars": 144.3,
+   "stars": 144.9,
    "wachstum": {
     "wert": 198,
     "einheit": "Forks",
@@ -1457,7 +1457,7 @@
      "text": "Lizenz Apache-2.0. Das Projekt entstand aus Anthropics Skill frontend-design. Es schreibt Dateien wie PRODUCT.md und DESIGN.md in dein Projekt."
     }
    ],
-   "stars": 127.1,
+   "stars": 128.3,
    "wachstum": {
     "wert": 372,
     "einheit": "Forks",
@@ -1512,7 +1512,7 @@
      "text": "Das Gedächtnis greift erst ab der zweiten Sitzung eines Projekts. Screenshots werden standardmäßig lokal gespeichert. Mit npx claude-mem doctor prüfst du die Installation. npm install -g claude-mem reicht nicht, das installiert nur das SDK. Lizenz Apache 2.0, die Grenze zu kommerziellen Teilen steht in docs/ip-boundary.md."
     }
    ],
-   "stars": 123.1,
+   "stars": 123.4,
    "wachstum": {
     "wert": 148,
     "einheit": "Forks",
@@ -1568,7 +1568,7 @@
      "text": "Lizenz MIT. In Claude Code heißt der Review-Befehl /agent-skills:review, weil /review schon eingebaut ist. Eine Einzel-Installation per npx kopiert den Ordner references nicht, dann fehlen einige gemeinsame Checklisten. Für Marketing und Texte bringt es wenig, es ist ein Programmier-Werkzeug."
     }
    ],
-   "stars": 125.2,
+   "stars": 125.7,
    "wachstum": {
     "wert": 198,
     "einheit": "Forks",
@@ -1616,7 +1616,7 @@
      "text": "Version 2.5.1, Lizenz MIT. Laut Repository sollen die Ergebnisse auf dem Niveau von figma.com oder x.ai liegen, das ist eine Eigenaussage des Autors. Beispiele liegen im Ordner examples/v2."
     }
    ],
-   "stars": 129.8,
+   "stars": 131.2,
    "wachstum": {
     "wert": 260,
     "einheit": "Forks",
@@ -1663,7 +1663,7 @@
      "text": "Für optionale Kanäle wird eine bestehende Anmeldung aus Chrome in einen Hintergrundbrowser kopiert, meist ist das dein Hauptkonto. Die README empfiehlt ein Zweitkonto, weil Plattformen automatisierte Zugriffe einschränken können. Schlüssel nie im Chat teilen. Lizenz MIT."
     }
    ],
-   "stars": 121.1,
+   "stars": 122.1,
    "wachstum": {
     "wert": 288,
     "einheit": "Forks",
@@ -1712,7 +1712,7 @@
      "text": "Version 2.11.2, Lizenz MIT. Die Muster stammen aus einer englischsprachigen Liste. Wie gut sie bei deutschen Texten greifen, habe ich nicht geprüft. Es gibt viele Forks mit gleichem Namen, achte auf blader/humanizer."
     }
    ],
-   "stars": 81.3,
+   "stars": 82.3,
    "wachstum": null,
    "release": null,
    "lizenz": "MIT",
@@ -1763,7 +1763,7 @@
      "text": "Der Skill läuft nur in Claude, die erzeugten Prompts nutzt du überall. Version 1.6.0. Der ausführliche Check steht oben auf der Seite."
     }
    ],
-   "stars": 17,
+   "stars": 17.2,
    "wachstum": null,
    "release": null,
    "lizenz": "MIT",
@@ -1867,7 +1867,7 @@
      "text": "Die README nennt Partner (Converly, Ploy, AISA, Omnia, Livestorm) und sagt, sie beeinflussen die Empfehlungen der Kern-Skills nicht. Beim Wechsel von Version 1 auf 2 wurden 17 Skills umbenannt. Ein Begleitguide „Coding for Marketers“ ist verlinkt."
     }
    ],
-   "stars": 66.6,
+   "stars": 67.1,
    "wachstum": null,
    "release": null,
    "lizenz": "MIT",
@@ -1921,7 +1921,7 @@
      "text": "Die Seite zählt 13 Skills, andere Ranglisten nennen 11. Der Key kommt von einem externen Anbieter, deine Suchanfragen laufen also über dessen Dienst."
     }
    ],
-   "stars": 9.6,
+   "stars": 9.8,
    "wachstum": null,
    "release": null,
    "lizenz": "MIT",
@@ -1971,7 +1971,7 @@
      "text": "Ob das Wechseln zwischen Abos mit den Nutzungsbedingungen der Anbieter vereinbar ist, behandelt die Seite nicht. Das solltest du selbst prüfen, bevor du es einsetzt. Installation über usemagpie.ai, ein curl-Skript, go install oder Docker."
     }
    ],
-   "stars": 49.4,
+   "stars": 50.3,
    "wachstum": {
     "wert": 2172,
     "einheit": "Stars",
@@ -2029,7 +2029,7 @@
      "text": "Die README enthält Sponsorenhinweise, die nicht Teil des Skills sind. Die Zahl der Stile nennt sie mit 16, die Metadaten mit über 20. Die Rangliste meldete +275 Stars an einem Tag."
     }
    ],
-   "stars": 12,
+   "stars": 12.6,
    "wachstum": null,
    "release": null,
    "lizenz": "MIT",
@@ -2071,7 +2071,7 @@
      "text": "Zahlen laut Skillselion: rund 2,36 Mio. Installs. Ich habe nur Beschreibungen gelesen, nicht die README selbst. Die Installs stammen von skills.sh und sind nicht mit den Kopien auf claudepluginhub vergleichbar."
     }
    ],
-   "stars": 43.9,
+   "stars": 44.2,
    "wachstum": null,
    "release": null,
    "lizenz": null,
@@ -2091,7 +2091,7 @@
    "signale": [
     "meistgenutzt"
    ],
-   "stars": 241.5,
+   "stars": 242,
    "lizenz": "MIT",
    "gelesen": "2026-11-30",
    "kurz": "Eine CLAUDE.md mit vier Grundsätzen, die Claude beim Programmieren weniger vorschnell und weniger ausufernd machen.",
@@ -2136,7 +2136,7 @@
    "signale": [
     "aufsteiger"
    ],
-   "stars": 66.7,
+   "stars": 67.1,
    "lizenz": "MIT",
    "gelesen": "2026-11-27",
    "kurz": "Zehn Regeln, damit Claude kurz, nummeriert und mit klarem nächsten Schritt antwortet.",
@@ -2179,7 +2179,7 @@
     "office"
    ],
    "signale": [],
-   "stars": 31.3,
+   "stars": 31.4,
    "lizenz": "MIT",
    "gelesen": "2026-10-25",
    "kurz": "Riesige Sammlung mit rund 400 Skills in 20 Bereichen, darunter 50 Marketing- und 46 Führungs-Skills.",
@@ -2309,7 +2309,7 @@
     "office"
    ],
    "signale": [],
-   "stars": 34.6,
+   "stars": 34.8,
    "lizenz": "MIT",
    "gelesen": "2026-11-01",
    "kurz": "Baut Präsentationen als HTML-Seiten, mit drei Stilvorschauen zur Auswahl und PPTX-Umwandlung.",
@@ -2352,7 +2352,7 @@
     "design"
    ],
    "signale": [],
-   "stars": 36,
+   "stars": 36.1,
    "lizenz": "MIT",
    "gelesen": "2026-11-05",
    "kurz": "Offizielle Skills von Vercel für React, Web-Design-Prüfung, Schreibstil und Deployment.",
@@ -2585,7 +2585,7 @@
     "texte"
    ],
    "signale": [],
-   "stars": 6.6,
+   "stars": 6.7,
    "lizenz": "MIT",
    "gelesen": "2026-11-15",
    "kurz": "12 LinkedIn-Skills: Posts, Kommentare, Profil, Inhaltsplan und ein Humanizer.",
@@ -2668,7 +2668,7 @@
     "recherche"
    ],
    "signale": [],
-   "stars": 60.7,
+   "stars": 61,
    "lizenz": "MIT",
    "gelesen": "2026-10-27",
    "kurz": "177 Skills für Wissenschaft: Datenanalyse, Bioinformatik, Chemie, Literaturrecherche.",
@@ -2882,7 +2882,7 @@
     "mods",
     "dev"
    ],
-   "stars": 0.562,
+   "stars": 0.566,
    "lizenz": null,
    "kurz": "Große Mod-Sammlung: Live-Anzeigen über dem Eingabefeld, Schutz vor gefährlichen Befehlen, Kostenanzeige, Spiele und Film-Themes.",
    "idee": "Claude Code soll zeigen, was es gerade tut. Du hakst nur die Mods an, die du willst.",
@@ -3113,7 +3113,7 @@
    "signale": [
     "neu"
    ],
-   "stars": 19.5,
+   "stars": 20.3,
    "lizenz": null,
    "kurz": "Zerlegt jedes Video Einstellung für Einstellung: gefilmt, KI oder Code, und wie man es nachbaut.",
    "idee": "Wer verstehen will, warum ein Video wirkt, muss es zerlegen. Das übernimmt der Agent, Schnitt für Schnitt.",
@@ -3158,7 +3158,7 @@
    "signale": [
     "neu"
    ],
-   "stars": 4,
+   "stars": 4.6,
    "lizenz": "MIT",
    "kurz": "Findet, was eine App oder Website nach KI aussehen lässt, und behebt es, zuerst die Dinge, über die Nutzer sich beschweren.",
    "idee": "KI-Oberflächen haben Muster: Karten in Karten, ein blauer Akzent, „Oops! Something went wrong“. Wer sie benennt, kann sie gezielt ersetzen.",
@@ -3290,7 +3290,7 @@
    "signale": [
     "neu"
    ],
-   "stars": 7.4,
+   "stars": 7.9,
    "lizenz": null,
    "kurz": "Lässt den Agenten eine Funktion planen, bauen, selbst ausprobieren und formal prüfen, bis sie wirklich funktioniert.",
    "idee": "„Fertig“ heißt erst fertig, wenn der neue Knopf auch tut, was er soll.",
@@ -3336,7 +3336,7 @@
    "signale": [
     "neu"
    ],
-   "stars": 1.5,
+   "stars": 1.8,
    "lizenz": "MIT",
    "kurz": "Für kreative Arbeit: Claude nennt zuerst die naheliegendste Idee und weicht dann begründet davon ab.",
    "idee": "Die erste Idee einer KI ist meist die durchschnittlichste. Wer sie ausspricht, kann bewusst davon weg.",
@@ -3375,7 +3375,7 @@
    "signale": [
     "neu"
    ],
-   "stars": 4,
+   "stars": 4.1,
    "lizenz": null,
    "kurz": "Baut Animationen von Websites, Videos oder GIFs im eigenen Code nach und vergleicht so lange, bis sie passen.",
    "idee": "Ein Agent kann Bewegung nicht sehen. reanimate filmt Original und Kopie und misst den Unterschied.",
@@ -3501,7 +3501,7 @@
    "signale": [
     "neu"
    ],
-   "stars": 7,
+   "stars": 7.2,
    "lizenz": null,
    "kurz": "Spiele-Studio für Coding-Agenten mit 25 spielbaren Vorlagen, Tests und Veröffentlichung auf Spieleplattformen.",
    "idee": "Vom Spiel-Einfall zum veröffentlichten Spiel in einem Ablauf.",
