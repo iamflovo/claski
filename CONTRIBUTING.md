@@ -4,7 +4,7 @@ Die Karte lebt von den Daten in `data/skills.json`. Einen Skill hinzufügen hei�
 
 ## Regeln für Einträge
 
-1. **Nur, was du gelesen hast.** Setze `status` auf `gelesen` und trage in `gelesen` das Datum ein, an dem du die README geöffnet hast. Stammt etwas nur aus einer Rangliste, nimm `rangliste` und `gelesen: null`.
+1. **Nur, was du gelesen hast.** Setze `status` auf `gelesen` und trage in `gelesen` das Datum ein, an dem du die README geöffnet hast. Stammt etwas nur aus einer Rangliste, nimm `rangliste` und `gelesen: null`. Trage in `aufgenommen` das Datum ein, an dem der Eintrag dazukam. `signale` und `wachstum` bleiben leer (`[]` und `null`), die berechnet `npm run refresh`.
 2. **Eigene Worte.** `kurz`, `idee` und `erklaerung` schreibst du selbst. Keine Textblöcke aus der README kopieren.
 3. **Beispielanfragen sind Vorschläge.** Das Feld `beispiel` ist dein Vorschlag, kein Zitat. Ist unklar, wie man den Skill anspricht, lass es `null`.
 4. **Zahlen mit Datum.** `stars` ist in Tausend (8,9k = `8.9`), unter 1000 mit drei Nachkommastellen. Unbekannt = `null`. Die Sterne werden wöchentlich automatisch aktualisiert.

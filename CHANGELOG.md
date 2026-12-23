@@ -1,5 +1,13 @@
 # Änderungen
 
+## 1.4.0 (23.12.2026)
+
+- Sicherheitshinweis zu den gefälschten Skills auf skills.sh: auf der Startseite und bei jedem Eintrag, der über `npx skills` installiert wird
+- Alle Einträge am README nachgelesen. Korrigiert unter anderem: humanizer (26 statt 35 Muster), diagram-design (54 statt 45 Diagrammtypen), taste-skill 2.6, claude-seo (Python 3.11), neue Installationswege für desktop-statusline und human-in-the-loop
+- Neu: Knowledge Work Plugins (Anthropic), Graphify, planning-with-files und prismantis, dazu 6 neue „Passt gut zu“-Paare
+- „Neu“, „Aufsteiger“, „Im Kommen“ und „Top“ werden jetzt bei jeder Sterne-Aktualisierung aus echten Zahlen berechnet (`data/verlauf.json`)
+- Fehler behoben: Das Regal „Frisch eingetroffen“ verschwand nach jeder Sterne-Aktualisierung; Zahlen auf der Karte zählten ausgeblendete Einträge mit; das Symbol für Hell/Dunkel war nur halb zu sehen
+
 ## 1.3.0 (19.12.2026)
 
 - Neu: Context Mode, Understand Anything, claude-code-best-practice, Jane Street socratic-tutor und core-update-prep (Google-Update Dezember 2026)

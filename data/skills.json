@@ -11,21 +11,19 @@
    "zwecke": [
     "marketing"
    ],
-   "signale": [
-    "kommend"
-   ],
-   "kurz": "SEO-Audits für ganze Websites mit parallelen Subagenten und einem Gesundheitswert von 0 bis 100.",
-   "idee": "Eine SEO-Prüfung soll nicht aus zehn getrennten Werkzeugen bestehen. Ein Befehl startet mehrere Prüfer gleichzeitig und fasst alles zu einem Wert und einer Aufgabenliste zusammen.",
-   "erklaerung": "Mit /seo audit prüft der Skill eine ganze Website technisch und inhaltlich. Er erkennt, ob es ein Onlineshop, eine lokale Seite oder ein Verlag ist, und passt die Prüfung an. Dazu kommen Schema-Markup, Sitemaps und die Optimierung für KI-Suche.",
+   "signale": [],
+   "kurz": "SEO-Audits für ganze Websites mit bis zu 18 Agenten gleichzeitig und einem nach Wichtigkeit sortierten Maßnahmenplan.",
+   "idee": "Eine SEO-Prüfung soll nicht aus zehn getrennten Werkzeugen bestehen. Ein Befehl startet mehrere Prüfer gleichzeitig und fasst alles zu einer Aufgabenliste zusammen.",
+   "erklaerung": "Du nennst eine Website, /seo audit prüft sie in 10 bis 15 Minuten: Technik, Inhalte, strukturierte Daten, KI-Suche, lokale Suche und Shop-Seiten. Bis zu 18 Agenten arbeiten gleichzeitig. Heraus kommt ein Maßnahmenplan, sortiert nach Wichtigkeit, mit Begründung zu jedem Punkt.",
    "gutFuer": "Den Onlineshop auf SEO-Schwächen prüfen und eine priorisierte To-do-Liste bekommen.",
    "kann": [
-    "/seo audit: ganze Website prüfen, mit Gesundheitswert 0 bis 100 und Maßnahmenplan",
+    "/seo audit: ganze Website prüfen, mit sortiertem Maßnahmenplan",
     "Schema-Markup und Sitemap erzeugen",
     "Seite für KI-Suche optimieren (GEO)",
     "Erkennt E-Commerce-Seiten und passt die Prüfung an"
    ],
    "beispiel": "/seo audit https://www.beispiel-shop.de",
-   "braucht": "Claude Code, Python 3.10 oder neuer",
+   "braucht": "Claude Code, Python 3.11 bis 3.14 und Node.js",
    "installation": [
     "/plugin marketplace add AgriciDaniel/claude-seo",
     "/plugin install claude-seo@agricidaniel-claude-seo",
@@ -42,21 +40,30 @@
     },
     {
      "titel": "Voraussetzungen",
-     "text": "Python 3.10 oder neuer. Der Schritt /seo setup legt eine eigene Python-Umgebung an, es werden keine globalen Pakete installiert."
+     "text": "Python 3.11 bis 3.14 und Node.js. Der Schritt /seo setup legt eine eigene Python-Umgebung an und installiert den Browser für die Prüfung."
     },
     {
      "titel": "Gut zu wissen",
      "text": "Die README warnt selbst vor Einzeilern mit curl oder irm und empfiehlt den Plugin-Weg oder git clone. Lies Installationsskripte vorher. Version 2.2.4, Lizenz MIT. Es gibt eine öffentliche und eine private Community-Variante mit Frühzugang."
+    },
+    {
+     "titel": "Umfang und Verbrauch",
+     "text": "30 Teil-Skills und 20 spezialisierte Agenten. Ein volles Audit verbraucht deutlich mehr von deinem Claude-Kontingent als die Prüfung einer einzelnen Seite. Ohne Google-API-Schlüssel sind die Ladezeit-Werte Laborschätzungen."
     }
    ],
    "stars": 36.6,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 600,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "lizenz": "MIT",
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
-   "stufe": "terminal"
+   "gelesen": "2026-12-23",
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "logo-design-skill",
@@ -69,9 +76,7 @@
     "design",
     "marketing"
    ],
-   "signale": [
-    "kommend"
-   ],
+   "signale": [],
    "kurz": "Macht Claude zum Identity-Designer: vom Briefing bis zu fertigen SVG-Logos und Markenregeln.",
    "idee": "Gute Logos entstehen aus Auswahl, nicht aus dem ersten Wurf. Der Skill arbeitet wie ein Designer: viele Ideen, ein Stopp zur Entscheidung, dann die Ausarbeitung.",
    "erklaerung": "Aus deinem Briefing entstehen 8 bis 12 Logo-Konzepte, drei davon als SVG. Erst wenn du eines wählst, baut der Skill das komplette Paket mit Favicon, App-Icon und Web-Manifest. Zwischendurch testet er das Logo auf 16 Pixel und in nur einer Farbe.",
@@ -108,16 +113,17 @@
    ],
    "stars": 9.8,
    "wachstum": {
-    "wert": 553,
+    "wert": 400,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": null,
    "lizenz": "MIT",
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
-   "stufe": "einfach"
+   "gelesen": "2026-12-23",
+   "stufe": "einfach",
+   "aufgenommen": null
   },
   {
    "id": "remotion-dev-skills",
@@ -167,13 +173,18 @@
     }
    ],
    "stars": 10.1,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 600,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "lizenz": null,
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
-   "stufe": "terminal"
+   "gelesen": "2026-12-23",
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "openfilm",
@@ -185,9 +196,7 @@
    "zwecke": [
     "video"
    ],
-   "signale": [
-    "kommend"
-   ],
+   "signale": [],
    "kurz": "Open-Source-Videoagent: Der Agent sucht Material, schreibt Shots und schneidet sie zusammen.",
    "idee": "Ein Agent als Cutter: Er besorgt Material, schreibt Shots und schneidet. Du korrigierst wie in einem Editor, nur eben per Text.",
    "erklaerung": "OpenFilm ist ein Open-Source-Videoagent mit Desktop-App für Mac und Windows. Du markierst Clips oder Untertitel im Schnitt und sagst, was anders sein soll. Am Ende exportierst du für Final Cut, Premiere oder DaVinci.",
@@ -222,16 +231,17 @@
    ],
    "stars": 11.1,
    "wachstum": {
-    "wert": 402,
+    "wert": 300,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": null,
    "lizenz": "MIT",
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
-   "stufe": "einfach"
+   "gelesen": "2026-12-23",
+   "stufe": "einfach",
+   "aufgenommen": null
   },
   {
    "id": "visual-explainer",
@@ -243,9 +253,7 @@
    "zwecke": [
     "visual"
    ],
-   "signale": [
-    "kommend"
-   ],
+   "signale": [],
    "kurz": "Verwandelt lange Terminal-Ausgaben, Pläne und Tabellen in übersichtliche HTML-Seiten.",
    "idee": "Lange Terminal-Ausgaben liest niemand gern. Dieselben Informationen als Seite mit Diagramm und Tabelle werden verständlich.",
    "erklaerung": "Der Skill verwandelt Pläne, Auswertungen und Tabellen in HTML-Seiten. Befehle wie /generate-slides, /diff-review, /plan-review und /fact-check decken Präsentationen, Prüfungen und Faktenchecks gegen den Code ab. Tabellen ab vier Zeilen werden automatisch als Seite ausgegeben.",
@@ -277,13 +285,18 @@
     }
    ],
    "stars": 11.9,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 100,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "lizenz": "MIT",
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
-   "stufe": "terminal"
+   "gelesen": "2026-12-23",
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "phonebox",
@@ -303,6 +316,7 @@
    "erklaerung": "Das Handy zeigt CPU, GPU, RAM und Netzwerk des Computers sowie Status und Kontingent von Claude Code und Codex. Dazu gibt es Touch-Tasten für Apps, Makros, Audio und OBS, außerdem Uhr, Wetter, Kalender, Notizen und Timer. Eine Android-App mit Desktop-Agent, kein Skill im engeren Sinn.",
    "gutFuer": "Ein altes Handy als Zusatzdisplay am Schreibtisch nutzen.",
    "kann": [
+    "167 Bausteine und 36 Vorlagen, im Browser zusammengestellt",
     "Handy zeigt CPU, GPU, RAM und Netzwerk des Computers",
     "Status und Kontingent von Claude Code, Codex und anderen",
     "Touch-Tasten für Apps, Makros, Audio und OBS",
@@ -327,23 +341,28 @@
     {
      "titel": "Gut zu wissen",
      "text": "Die Installation läuft über ein Setup-Skript, das du vorher lesen solltest. Die Windows-Programme sind laut README nicht signiert, SmartScreen kann also warnen. Die iOS-Begleit-App ist experimentell."
+    },
+    {
+     "titel": "Auch ohne Android",
+     "text": "Die Anzeige läuft auch im Browser eines iPhones, iPads oder alten Tablets im selben WLAN."
     }
    ],
    "stars": 19.2,
    "wachstum": {
-    "wert": 3553,
+    "wert": 2100,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": null,
    "lizenz": "MIT",
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [
     "Setup-Skript vor der Ausführung lesen, Windows-Programme nicht signiert"
    ],
-   "gelesen": null,
+   "gelesen": "2026-12-23",
    "grund": "Eine Handy-App, kein Skill.",
-   "stufe": "einfach"
+   "stufe": "einfach",
+   "aufgenommen": null
   },
   {
    "id": "lemo-opuscar",
@@ -357,7 +376,7 @@
     "design"
    ],
    "signale": [
-    "kommend"
+    "aufsteiger"
    ],
    "kurz": "Werkzeugkasten mit 99 Filmstilen, die im Code gebaut sind, auch mit eigenen Stilen erweiterbar.",
    "idee": "Ein Filmstil ist eine Anleitung. Wenn Claude sie genau kennt, kann es den ganzen Film bauen, ganz ohne Videomodell.",
@@ -389,7 +408,7 @@
    ],
    "stars": 32.1,
    "wachstum": {
-    "wert": 2934,
+    "wert": 1900,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -398,7 +417,8 @@
    "status": "gelesen",
    "hinweise": [],
    "gelesen": "2026-12-09",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "rust-anything",
@@ -437,7 +457,7 @@
    ],
    "stars": 18.1,
    "wachstum": {
-    "wert": 2319,
+    "wert": 1100,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -447,7 +467,8 @@
    "hinweise": [],
    "gelesen": "2026-11-27",
    "grund": "Ein Entwicklungswerkzeug, kein Skill.",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "pixelfx",
@@ -488,7 +509,7 @@
    ],
    "stars": 13.7,
    "wachstum": {
-    "wert": 1284,
+    "wert": 700,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -497,7 +518,8 @@
    "status": "gelesen",
    "hinweise": [],
    "gelesen": "2026-11-04",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "claude-trading-skills",
@@ -509,80 +531,79 @@
    "zwecke": [
     "extra"
    ],
-   "signale": [
-    "kommend"
-   ],
-   "kurz": "Skills für Anleger von tradermonty, in der letzten Woche stark gewachsen.",
+   "signale": [],
+   "kurz": "Werkzeugkasten für Privatanleger: Marktüberblick, Risiko-Check, Strategien testen und Handelstagebuch.",
    "idee": "Marktanalyse folgt immer ähnlichen Schritten. Als Skills festgehalten, kann Claude sie jedes Mal gleich abarbeiten.",
-   "erklaerung": "Der Autor beschreibt das Paket als Claude-Code-Skills für Aktienanleger und Trader: Marktanalyse, Charting, Wirtschaftskalender, Screener und Strategien. Die genaue Skill-Liste habe ich nicht gelesen. Keine Anlageberatung.",
+   "erklaerung": "Zwei Schwerpunkte: langfristiges Anlegen mit ETFs und Dividenden, ergänzt um diszipliniertes Swing-Trading, und das Prüfen von Handelsideen mit Backtests und realistischen Kosten. Ein Navigator-Skill empfiehlt dir den passenden Einstieg. Das Projekt gibt ausdrücklich keine Kauf- oder Verkaufssignale.",
    "gutFuer": "Aktienmarkt-Analyse mit Claude: Marktbild, Charts, Wirtschaftskalender, Screener. Keine Anlageberatung.",
    "kann": [
-    "Skills für Marktanalyse, technisches Charting, Wirtschaftskalender, Screener und Entwicklung von Handelsstrategien",
-    "Beschreibung laut Autor: Claude-Code-Skills für Aktienanleger und Trader",
-    "In Python geschrieben"
+    "Marktüberblick und Marktbreite einordnen",
+    "Risiko und Positionsgröße prüfen",
+    "Handelsideen mit Backtests testen",
+    "Handelstagebuch und Auswertung",
+    "Navigator, der den passenden Einstieg empfiehlt"
    ],
    "beispiel": "Gib mir ein Marktbild für diese Woche und die wichtigsten Termine im Wirtschaftskalender.",
-   "braucht": "Claude Code",
-   "installation": [],
+   "braucht": "Claude Code; für die Rechen-Skripte Python 3.11.5 bis 3.13",
+   "installation": [
+    "claude plugin marketplace add tradermonty/claude-trading-skills",
+    "claude plugin install trading-skills-analysis@claude-trading-skills"
+   ],
    "mehr": [
     {
-     "titel": "Was ich nicht klären konnte",
-     "text": "Die gelesene Autorenseite war eine gespeicherte Kopie vom September. Die genaue Skill-Liste habe ich nicht gelesen. Schau vor der Nutzung in die README."
+     "titel": "Wichtig",
+     "text": "Laut README nur für Lern- und Forschungszwecke, keine Anlageberatung und keine Gewinnzusage. Trading kann zum Verlust deines Geldes führen."
     },
     {
-     "titel": "Wichtig",
-     "text": "Das ist keine Anlageberatung. Ich prüfe die inhaltliche Qualität der Analysen nicht. Verwandte Repos des Autors: finviz-mcp-server (Aktienscreening) und ein Beispiel-Agent auf Basis von Claude Managed Agents."
+     "titel": "Weitere Pakete",
+     "text": "Statt trading-skills-analysis gibt es auch trading-skills-screeners, trading-skills-backtesting und trading-skills-portfolio."
     }
    ],
    "stars": 11.2,
    "wachstum": {
-    "wert": 1200,
+    "wert": 200,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": null,
-   "lizenz": null,
-   "status": "rangliste",
+   "lizenz": "MIT",
+   "status": "gelesen",
    "hinweise": [
     "Keine Anlageberatung"
    ],
-   "gelesen": null,
-   "stufe": "terminal"
+   "gelesen": "2026-12-23",
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "promptfoo-evals",
-   "name": "promptfoo-evals",
+   "name": "promptfoo",
    "repo": null,
    "url": "https://github.com/promptfoo/promptfoo",
-   "typ": "werkzeug",
+   "typ": "plugin",
    "fokus": false,
    "zwecke": [
     "dev"
    ],
-   "signale": [
-    "kommend"
-   ],
-   "kurz": "Hilft Agenten, Testreihen für promptfoo zu bauen und zu pflegen, um Prompts systematisch zu prüfen.",
+   "signale": [],
+   "kurz": "Testet Prompts und KI-Apps automatisch: Ergebnisse vergleichen und Sicherheitslücken finden.",
    "idee": "Prompts sollte man testen wie Software: mit festen Testfällen und Vergleich.",
-   "erklaerung": "promptfoo ist ein eigenständiges Werkzeug zum Prüfen und Vergleichen von Prompts und Modellen, mit Red-Teaming. Einen Skill namens promptfoo-evals habe ich nicht bestätigen können, deshalb steht der Eintrag nur unter den Randfällen.",
-   "gutFuer": "Prompts und KI-Apps automatisch testen und vergleichen. Den Skill promptfoo-evals selbst konnte ich nicht bestätigen.",
+   "erklaerung": "Du legst Testfälle fest, lässt mehrere Prompts oder Modelle dagegen laufen und vergleichst die Ergebnisse im Browser. Dazu kommt Red-Teaming, also das gezielte Suchen nach Schwachstellen. Das offizielle Claude-Code-Plugin schreibt die Testreihen für dich und richtet Sicherheitsscans ein; promptfoo selbst läuft auch ohne Claude.",
+   "gutFuer": "Entwickler, die Prompts und KI-Apps vor dem Einsatz prüfen wollen.",
    "kann": [
-    "promptfoo (nicht der Skill): Evals zum Prüfen und Vergleichen von Prompts und Modellen mit automatischen Tests",
+    "Evals zum Prüfen und Vergleichen von Prompts und Modellen mit automatischen Tests",
     "Red-Teaming: KI-Apps auf Sicherheitslücken prüfen",
     "Automatisierung in CI/CD und Code-Scanning für Pull Requests",
     "Ablauf: promptfoo init, promptfoo eval, promptfoo view für die Ergebnisse im Browser"
    ],
    "beispiel": null,
-   "braucht": "Für promptfoo selbst Node.js oder Python und für die meisten Modelle einen API-Key",
+   "braucht": "Node.js und für die meisten Modelle einen API-Schlüssel",
    "installation": [
-    "npx promptfoo@latest",
+    "/plugin marketplace add promptfoo/promptfoo",
+    "/plugin install promptfoo@promptfoo",
     "npm install -g promptfoo"
    ],
    "mehr": [
-    {
-     "titel": "Was unklar ist",
-     "text": "Auf der gelesenen Seite stand kein Skill namens promptfoo-evals. Im Repository gibt es Ordner .claude und .claude-plugin, deren Inhalt ich nicht gesehen habe. Die Angaben hier gelten für promptfoo selbst, nicht für den Skill."
-    },
     {
      "titel": "Gut zu wissen",
      "text": "Lizenz MIT. Laut README gehört das Projekt inzwischen zu OpenAI und bleibt Open Source. Eher für Entwickler."
@@ -592,11 +613,12 @@
    "wachstum": null,
    "release": null,
    "lizenz": "MIT",
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
-   "grund": "Der Skill ließ sich nicht bestätigen, promptfoo selbst ist ein eigenes Werkzeug.",
-   "stufe": "terminal"
+   "gelesen": "2026-12-23",
+   "grund": "Ein Prüfwerkzeug für Entwickler, für den Alltag nicht nötig.",
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "claude-bughunter",
@@ -639,7 +661,11 @@
     }
    ],
    "stars": 40.4,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 1600,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "lizenz": null,
    "status": "gelesen",
@@ -647,7 +673,8 @@
     "Nur für autorisierte Tests"
    ],
    "gelesen": "2026-12-02",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "hyperframes",
@@ -660,8 +687,7 @@
     "video"
    ],
    "signale": [
-    "aufsteiger",
-    "neu"
+    "aufsteiger"
    ],
    "kurz": "Der Agent schreibt HTML, CSS und JavaScript und rendert daraus MP4-Videos.",
    "idee": "Ein Video, das nur aus HTML besteht, kann ein Agent schreiben, prüfen und verändern wie jede andere Webseite.",
@@ -693,16 +719,17 @@
    ],
    "stars": 112.2,
    "wachstum": {
-    "wert": 534,
-    "einheit": "Forks",
+    "wert": 4500,
+    "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": "2026-12-08",
    "lizenz": "Apache 2.0",
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
-   "stufe": "terminal"
+   "gelesen": "2026-12-23",
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "archify",
@@ -715,8 +742,7 @@
     "visual"
    ],
    "signale": [
-    "aufsteiger",
-    "neu"
+    "aufsteiger"
    ],
    "kurz": "Macht aus einer Beschreibung, einem Plan oder einem Repo ein interaktives, teilbares HTML-Diagramm.",
    "idee": "Wer einen Plan erklären will, braucht ein Bild zum Anklicken statt einer Textwand.",
@@ -731,7 +757,9 @@
    ],
    "beispiel": "Zeichne den Ablauf einer Bestellung vom Warenkorb bis zum Versand als Workflow-Diagramm.",
    "braucht": "Ein KI-Agent mit Node.js. In Claude.ai über die Datei archify.zip, das hängt vom Node-Zugriff dort ab",
-   "installation": [],
+   "installation": [
+    "npx -y skills@latest add https://archify.si --skill archify --agent claude-code --global --copy --yes"
+   ],
    "mehr": [
     {
      "titel": "Eingaben",
@@ -739,7 +767,7 @@
     },
     {
      "titel": "Einrichten",
-     "text": "Der einfachste Weg laut README: dem Agenten den Prompt geben, der die Datei llms.txt im Repo liest. Unterstützt werden Cursor, Claude Code, Codex CLI, OpenCode, GitHub Copilot und Devin."
+     "text": "Einfachster Weg laut README: dem Agenten schreiben „Install Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt“. Für claude.ai gibt es archify.zip in den GitHub-Releases."
     },
     {
      "titel": "Gut zu wissen",
@@ -748,16 +776,17 @@
    ],
    "stars": 113.4,
    "wachstum": {
-    "wert": 406,
-    "einheit": "Forks",
+    "wert": 2200,
+    "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": "2026-12-06",
    "lizenz": "Apache 2.0",
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
-   "stufe": "einfach"
+   "gelesen": "2026-12-23",
+   "stufe": "einfach",
+   "aufgenommen": null
   },
   {
    "id": "hallmark",
@@ -801,13 +830,18 @@
     }
    ],
    "stars": 72.1,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 1400,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "lizenz": "MIT",
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
-   "stufe": "terminal"
+   "gelesen": "2026-12-23",
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "last30days",
@@ -854,13 +888,18 @@
     }
    ],
    "stars": 86.8,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 1900,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "lizenz": "MIT",
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
-   "stufe": "einfach"
+   "gelesen": "2026-12-23",
+   "stufe": "einfach",
+   "aufgenommen": null
   },
   {
    "id": "diagram-design",
@@ -873,23 +912,23 @@
     "visual",
     "design"
    ],
-   "signale": [
-    "aufsteiger"
-   ],
+   "signale": [],
    "kurz": "Diagramme und Charts im Markenstil als HTML und SVG, mit Export als SVG und PNG.",
    "idee": "Diagramme sollen zur Marke passen und nicht nach Standardvorlage aussehen.",
-   "erklaerung": "45 Diagrammtypen, von Flowchart über Gantt bis Sankey. Farben und Schriften werden aus einer URL übernommen. Jedes Diagramm gibt es in drei Varianten, minimal hell, minimal dunkel und editorial, mit Export als SVG und PNG.",
+   "erklaerung": "54 Diagrammtypen, von Flowchart über Gantt bis Sankey. Farben und Schriften werden aus einer URL übernommen. Jedes Diagramm gibt es in drei Varianten, minimal hell, minimal dunkel und editorial, mit Export als SVG und PNG.",
    "gutFuer": "Saubere Diagramme als einzelne HTML-Datei erstellen, im Stil deiner Marke, und als SVG oder PNG exportieren.",
    "kann": [
-    "45 Diagrammtypen, zum Beispiel Flowchart, Timeline, Gantt, Kanban, Sankey, ER-Modell",
+    "54 Diagrammtypen, zum Beispiel Flowchart, Timeline, Gantt, Kanban, Sankey, ER-Modell",
     "Markenfarben und Schriften aus einer URL übernehmen",
     "Jedes Diagramm in drei Varianten: minimal hell, minimal dunkel, editorial",
-    "Export als SVG und PNG"
+    "Export als SVG und PNG",
+    "Zeichnet bestehende Mermaid-, draw.io-, Excalidraw- und PlantUML-Dateien neu"
    ],
    "beispiel": "Erstelle eine Zeitleiste unseres Produktlaunchs im Stil dieser Website: https://…",
    "braucht": "Claude Code oder anderer Agent; PNG-Export läuft über Playwright",
    "installation": [
-    "npx skills add cathrynlavery/diagram-design"
+    "/plugin marketplace add cathrynlavery/diagram-design",
+    "/plugin install diagram-design@diagram-design"
    ],
    "mehr": [
     {
@@ -899,16 +938,25 @@
     {
      "titel": "Grenzen",
      "text": "Laut Seite hängt das Ergebnis vom Modell ab, und dieselbe Anfrage kann unterschiedlich aussehen. Es gibt keine editierbare Quelldatei. Für Diagramme, die sich oft ändern, empfiehlt die Seite Mermaid. Lizenz MIT."
+    },
+    {
+     "titel": "Einrichten ohne Plugin",
+     "text": "Alternativ: npx skills add cathrynlavery/diagram-design. Das Plugin bringt laut README Updates und die Slash-Befehle mit."
     }
    ],
    "stars": 83.6,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 1200,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "lizenz": "MIT",
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
-   "stufe": "terminal"
+   "gelesen": "2026-12-23",
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "superpowers",
@@ -954,8 +1002,8 @@
    ],
    "stars": 342.4,
    "wachstum": {
-    "wert": 537,
-    "einheit": "Forks",
+    "wert": 3500,
+    "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": "2026-11-03",
@@ -963,7 +1011,8 @@
    "status": "gelesen",
    "hinweise": [],
    "gelesen": "2026-11-29",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "mattpocock-skills",
@@ -1012,8 +1061,8 @@
    ],
    "stars": 355.4,
    "wachstum": {
-    "wert": 810,
-    "einheit": "Forks",
+    "wert": 6500,
+    "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": "2026-10-29",
@@ -1021,7 +1070,8 @@
    "status": "gelesen",
    "hinweise": [],
    "gelesen": "2026-11-21",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "ecc",
@@ -1070,8 +1120,8 @@
    ],
    "stars": 326.9,
    "wachstum": {
-    "wert": 790,
-    "einheit": "Forks",
+    "wert": 3200,
+    "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": "2026-10-01",
@@ -1081,7 +1131,8 @@
     "Nur offizielle Quellen nutzen, inoffizielle Spiegel können Malware enthalten"
    ],
    "gelesen": "2026-12-07",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "ponytail",
@@ -1125,8 +1176,8 @@
    ],
    "stars": 218.3,
    "wachstum": {
-    "wert": 421,
-    "einheit": "Forks",
+    "wert": 4000,
+    "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": "2026-10-29",
@@ -1136,7 +1187,8 @@
     "Nur das Original von DietrichGebert/ponytail nutzen, Kopien mit .exe oder .dll stammen nicht von den Autoren"
    ],
    "gelesen": "2026-11-26",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "caveman",
@@ -1149,7 +1201,7 @@
     "dev"
    ],
    "signale": [
-    "meistgenutzt"
+    "aufsteiger"
    ],
    "kurz": "Claude antwortet knapp, Code und Befehle bleiben exakt. Dazu werden Logs und Webseiten vor dem Lesen komprimiert. Die Einsparungen schwanken laut README stark.",
    "idee": "Wenn Claude knapper antwortet und Eingaben vor dem Lesen komprimiert werden, sinkt der Tokenverbrauch.",
@@ -1185,8 +1237,8 @@
    ],
    "stars": 128.3,
    "wachstum": {
-    "wert": 118,
-    "einheit": "Forks",
+    "wert": 1300,
+    "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": "2026-11-30",
@@ -1196,7 +1248,8 @@
     "Sendet standardmäßig Nutzungsstatistiken und die Auto-Funktion Anfragedaten an die Caveman Cloud, Details im Reiter Prüfung"
    ],
    "gelesen": "2026-10-21",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "ui-ux-pro-max",
@@ -1235,16 +1288,17 @@
    ],
    "stars": 167.3,
    "wachstum": {
-    "wert": 417,
-    "einheit": "Forks",
+    "wert": 3000,
+    "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": "2026-08-13",
    "lizenz": "MIT",
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
-   "stufe": "terminal"
+   "gelesen": "2026-12-23",
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "anthropics-skills",
@@ -1290,15 +1344,15 @@
    ],
    "stars": 210.9,
    "wachstum": {
-    "wert": 392,
-    "einheit": "Forks",
+    "wert": 2300,
+    "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": null,
    "lizenz": null,
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
+   "gelesen": "2026-12-23",
    "enthaelt": [
     {
      "name": "docx",
@@ -1357,7 +1411,8 @@
      "text": "Eigene Skills erstellen und verbessern."
     }
    ],
-   "stufe": "einfach"
+   "stufe": "einfach",
+   "aufgenommen": null
   },
   {
    "id": "gstack",
@@ -1371,7 +1426,7 @@
     "security"
    ],
    "signale": [
-    "neu"
+    "meistgenutzt"
    ],
    "kurz": "Macht aus Claude Code ein Engineering-Team mit Review, QA im Browser und Security-Audit per Befehl.",
    "idee": "Ein Entwicklerteam besteht aus Rollen. gstack gibt Claude diese Rollen als Befehle.",
@@ -1406,8 +1461,8 @@
    ],
    "stars": 145.4,
    "wachstum": {
-    "wert": 198,
-    "einheit": "Forks",
+    "wert": 1100,
+    "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": "2026-12-08",
@@ -1415,7 +1470,8 @@
    "status": "gelesen",
    "hinweise": [],
    "gelesen": "2026-12-04",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "impeccable",
@@ -1428,11 +1484,11 @@
     "design"
    ],
    "signale": [
-    "neu"
+    "meistgenutzt"
    ],
-   "kurz": "24 Befehle und 62 Prüfregeln, die Frontend-Arbeit vom Standard-Look wegführen.",
+   "kurz": "24 Befehle und 63 Prüfregeln, die Frontend-Arbeit vom Standard-Look wegführen.",
    "idee": "Gutes Design ist oft Feinschliff mit klaren Begriffen: kühner, ruhiger, klarer. Impeccable macht daraus Befehle.",
-   "erklaerung": "24 Befehle zum Steuern, Prüfen und Abschließen (zum Beispiel bolder, quieter, polish, critique, audit) und 62 feste Prüfregeln, die ohne KI und ohne API-Schlüssel laufen. /impeccable init richtet es im Projekt ein.",
+   "erklaerung": "24 Befehle zum Steuern, Prüfen und Abschließen (zum Beispiel bolder, quieter, polish, critique, audit) und 63 feste Prüfregeln, die ohne KI und ohne API-Schlüssel laufen. /impeccable init richtet es im Projekt ein.",
    "gutFuer": "Bestehende Weboberflächen per Befehl gezielt verbessern: kritisieren, polieren, Farbe, Schrift, Animation und Randfälle.",
    "kann": [
     "Steuern: bolder, quieter, distill, colorize, typeset, layout, animate, delight, overdrive",
@@ -1450,7 +1506,7 @@
    "mehr": [
     {
      "titel": "Detektor",
-     "text": "62 feste Regeln erkennen typische KI-Muster und Qualitätsprobleme wie zu enge Abstände oder übersprungene Überschriften. Das läuft ohne KI und ohne API-Schlüssel. Regeln wie niedriger Kontrast brauchen eine gerenderte Seite, also eine URL statt einer Datei."
+     "text": "63 feste Regeln erkennen typische KI-Muster und Qualitätsprobleme wie zu enge Abstände oder übersprungene Überschriften. Das läuft ohne KI und ohne API-Schlüssel. Regeln wie niedriger Kontrast brauchen eine gerenderte Seite, also eine URL statt einer Datei."
     },
     {
      "titel": "Gut zu wissen",
@@ -1459,16 +1515,17 @@
    ],
    "stars": 129.7,
    "wachstum": {
-    "wert": 372,
-    "einheit": "Forks",
+    "wert": 2600,
+    "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": "2026-12-08",
    "lizenz": "Apache-2.0",
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
-   "stufe": "terminal"
+   "gelesen": "2026-12-23",
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "claude-mem",
@@ -1480,9 +1537,7 @@
    "zwecke": [
     "dev"
    ],
-   "signale": [
-    "neu"
-   ],
+   "signale": [],
    "kurz": "Speichert komprimierte Zusammenfassungen jeder Session, damit spätere Sessions den Kontext behalten.",
    "idee": "Ein Gedächtnis, das nicht alles speichert, sondern verdichtet und bei Bedarf nachlädt.",
    "erklaerung": "Hooks geben jeden Tool-Aufruf an einen lokalen Worker, ein zweiter Agent schreibt daraus Notizen und eine Zusammenfassung. Die nächste Sitzung startet mit einem kompakten Index. Ein Plugin mit Datenbank und MCP-Werkzeugen, kein Skill im engeren Sinn.",
@@ -1514,8 +1569,8 @@
    ],
    "stars": 123.9,
    "wachstum": {
-    "wert": 148,
-    "einheit": "Forks",
+    "wert": 800,
+    "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": "2026-12-08",
@@ -1526,7 +1581,8 @@
    ],
    "gelesen": "2026-12-07",
    "grund": "Ein Plugin mit Datenbank, kein Skill im engeren Sinn.",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "agent-skills",
@@ -1538,9 +1594,7 @@
    "zwecke": [
     "dev"
    ],
-   "signale": [
-    "neu"
-   ],
+   "signale": [],
    "kurz": "Skills von Addy Osmani für jede Phase des Bauens, von Spezifikation und Plan bis Test, Review und Release.",
    "idee": "Der ganze Entwicklungszyklus als Checkliste mit Qualitätstoren: Spezifikation, Plan, Bau, Test, Review, Release.",
    "erklaerung": "10 Befehle (/spec bis /ship) und 26 Skills von interview-me bis shipping-and-launch. /build auto setzt nach einmaliger Freigabe selbstständig um, jede Aufgabe einzeln getestet und committet.",
@@ -1570,8 +1624,8 @@
    ],
    "stars": 126.3,
    "wachstum": {
-    "wert": 198,
-    "einheit": "Forks",
+    "wert": 1100,
+    "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": "2026-12-03",
@@ -1579,7 +1633,8 @@
    "status": "gelesen",
    "hinweise": [],
    "gelesen": "2026-11-29",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "taste-skill",
@@ -1591,43 +1646,46 @@
    "zwecke": [
     "design"
    ],
-   "signale": [],
-   "kurz": "Gibt dem Agenten Art Direction, echte Fotos und Browser-Checks, damit gestaltete Seiten weniger generisch wirken.",
+   "signale": [
+    "meistgenutzt"
+   ],
+   "kurz": "Hilft dem Agenten, Websites, Portfolios und Dashboards zu gestalten: Layout wählen, Texte schreiben, im Browser prüfen.",
    "idee": "Wer Geschmack in Regeln fasst, bekommt weniger Einheitslook: erst das Geschäft verstehen, dann gestalten.",
-   "erklaerung": "Der Skill ordnet das Unternehmen einer Kategorie zu, wählt Farben, Schriften und Hero-Layout, baut Seiten mit echten Inhalten und prüft sie in Headless Chrome bei vier Bildschirmbreiten, in höchstens drei Korrekturrunden.",
+   "erklaerung": "Du gibst ein Briefing und dein Material, zum Beispiel Fotos oder ein Plakat. Der Skill wählt ein Layout, schreibt die Texte und prüft das Ergebnis im Browser. Version 2.6 enthält dazu einen Leitfaden fürs Texten, den es auch einzeln gibt (taste-copywriting).",
    "gutFuer": "Eine Firmenwebsite aus einem Briefing bauen lassen, die professionell und nicht nach Standard-Landingpage aussieht.",
    "kann": [
-    "Ordnet das Unternehmen einer Kategorie zu (Software, Gaming, Tech, Produkt, Service, Ort) und wählt Farben, Schriften und Hero-Layout",
-    "Eine Sektion pro Bildschirm, einheitliche Ränder, feste Navigation",
-    "Echte Inhalte: UI-Ausschnitte bei Software, lizenzierte Fotos bei anderen Seiten",
-    "Prüft die Seite in Headless Chrome bei 1440, 1024, 768 und 390 Pixel Breite",
-    "Höchstens drei Korrekturrunden vor der Abgabe"
+    "Websites, Portfolios und Dashboards aus einem Briefing",
+    "Wählt Layout und Stil passend zum Zweck",
+    "Schreibt die Texte mit eigenem Schreib-Leitfaden",
+    "Prüft die fertige Seite lokal im Browser",
+    "Arbeitet mit deinen eigenen Fotos und Vorlagen"
    ],
    "beispiel": "Baue eine Website für unseren Fahrradladen. Zielgruppe: Pendler. Stil: ruhig und hochwertig.",
    "braucht": "Claude Code oder Codex, Node.js 22 oder neuer, Chrome, Edge oder Chromium. Keine API-Keys",
    "installation": [
-    "npx skills add https://github.com/Leonxlnx/taste-skill --skill design-taste-frontend",
     "/plugin marketplace add Leonxlnx/taste-skill",
-    "/plugin install taste-skill@taste-skill"
+    "/plugin install taste-skill@taste-skill",
+    "npx skills add https://github.com/Leonxlnx/taste-skill --skill design-taste-frontend"
    ],
    "mehr": [
     {
      "titel": "Gut zu wissen",
-     "text": "Version 2.5.1, Lizenz MIT. Laut Repository sollen die Ergebnisse auf dem Niveau von figma.com oder x.ai liegen, das ist eine Eigenaussage des Autors. Beispiele liegen im Ordner examples/v2."
+     "text": "Version 2.6, Lizenz MIT. Kein Konto und kein API-Schlüssel nötig. In claude.ai lässt sich das Repo unter Customize, Plugins als Marktplatz hinzufügen. Prüfe nur eigene, vertrauenswürdige Projekte: Die Seite führt beim Check ihre Skripte aus."
     }
    ],
    "stars": 132.5,
    "wachstum": {
-    "wert": 260,
-    "einheit": "Forks",
+    "wert": 2700,
+    "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": "2026-11-07",
    "lizenz": "MIT",
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
-   "stufe": "terminal"
+   "gelesen": "2026-12-23",
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "agent-reach",
@@ -1652,7 +1710,9 @@
    ],
    "beispiel": null,
    "braucht": "Claude Code oder anderer Agent mit Befehlsausführung. Für optionale Kanäle meist ein Login, für Sprache zu Text ein Groq- oder OpenAI-Key",
-   "installation": [],
+   "installation": [
+    "Dem Agenten schreiben: „Installiere Agent Reach: https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md“"
+   ],
    "mehr": [
     {
      "titel": "Einrichten",
@@ -1665,17 +1725,18 @@
    ],
    "stars": 123,
    "wachstum": {
-    "wert": 288,
-    "einheit": "Forks",
+    "wert": 1900,
+    "einheit": "Stars",
     "zeitraum": "Woche"
    },
    "release": "2026-11-01",
    "lizenz": "MIT",
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
+   "gelesen": "2026-12-23",
    "grund": "Ein Kommandozeilenwerkzeug, kein Skill.",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "humanizer",
@@ -1688,13 +1749,15 @@
     "texte",
     "social"
    ],
-   "signale": [],
-   "kurz": "Schreibt KI-klingende Texte so um, dass sie menschlich wirken, und kann sich an eine Schreibprobe anlehnen. Von blader.",
+   "signale": [
+    "aufsteiger"
+   ],
+   "kurz": "Schreibt KI-klingende Texte so um, dass sie menschlich wirken, und kann sich an eine Schreibprobe anlehnen.",
    "idee": "KI-Texte haben Muster. Wer die Muster kennt, kann sie gezielt entfernen, ohne den Inhalt anzutasten.",
-   "erklaerung": "35 Muster aus Wikipedias Liste Signs of AI writing werden erkannt und umgeschrieben. Der Skill behält die Aussage, erfindet nichts dazu und kann sich an eine Schreibprobe anlehnen. Die Muster stammen aus einer englischen Liste.",
+   "erklaerung": "26 Muster aus Wikipedias Liste Signs of AI writing werden erkannt und umgeschrieben. Der Skill behält die Aussage, erfindet nichts dazu und kann sich an eine Schreibprobe anlehnen. Die Muster stammen aus einer englischen Liste.",
    "gutFuer": "KI-Texte natürlicher machen, indem typische KI-Floskeln erkannt und umgeschrieben werden.",
    "kann": [
-    "Erkennt 35 Muster typischer KI-Texte, abgeleitet aus Wikipedias Liste Signs of AI writing",
+    "Erkennt 26 Muster typischer KI-Texte, abgeleitet aus Wikipedias Liste Signs of AI writing",
     "Behält die Aussage und erfindet nichts dazu",
     "Kann mit einer Schreibprobe deinen Stil nachbilden",
     "Lässt Formulierungen stehen, die auch Menschen nutzen, damit guter Text nicht zerstört wird"
@@ -1702,24 +1765,33 @@
    "beispiel": "Überarbeite diesen Text so, dass er nicht nach KI klingt, aber nichts Neues behauptet: …",
    "braucht": "Claude.ai (GitHub-ZIP über Customize hochladen), Claude Desktop oder Claude Code",
    "installation": [
-    "npx skills add blader/humanizer --global",
     "/plugin marketplace add blader/humanizer",
-    "/plugin install humanizer@humanizer"
+    "/plugin install humanizer@humanizer",
+    "npx skills add blader/humanizer --global"
    ],
    "mehr": [
     {
      "titel": "Gut zu wissen",
-     "text": "Version 2.11.2, Lizenz MIT. Die Muster stammen aus einer englischsprachigen Liste. Wie gut sie bei deutschen Texten greifen, habe ich nicht geprüft. Es gibt viele Forks mit gleichem Namen, achte auf blader/humanizer."
+     "text": "Lizenz MIT. Der Skill ist laut README für englische Texte gemacht. Wie gut er bei deutschen Texten greift, ist nicht geprüft. Es gibt viele Kopien mit gleichem Namen, achte auf blader/humanizer."
+    },
+    {
+     "titel": "Ohne Terminal",
+     "text": "SKILL.md auf GitHub öffnen, den Text in den Chat kopieren und deinen Entwurf darunter einfügen."
     }
    ],
    "stars": 83.6,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 2300,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "lizenz": "MIT",
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
-   "stufe": "einfach"
+   "gelesen": "2026-12-23",
+   "stufe": "einfach",
+   "aufgenommen": null
   },
   {
    "id": "prompt-master",
@@ -1732,21 +1804,21 @@
     "texte",
     "skills"
    ],
-   "signale": [
-    "meistgenutzt"
-   ],
-   "kurz": "Baut aus einem Brain-Dump einen fertigen Prompt für über 30 KI-Tools. Der beliebteste Prompt-Skill in meinen Quellen.",
+   "signale": [],
+   "kurz": "Baut aus einem Brain-Dump einen fertigen, zugeschnittenen Prompt für das KI-Tool, das du nutzt.",
    "idee": "Jedes KI-Tool will seinen eigenen Prompt. Der Skill kennt die Eigenheiten und baut ihn aus einer groben Idee.",
-   "erklaerung": "Du beschreibst unsortiert, was du willst. Der Skill erkennt das Zielprogramm, etwa Midjourney, Cursor, Sora oder ElevenLabs, und liefert einen zugeschnittenen Prompt. Profile gibt es für über 30 Tools.",
+   "erklaerung": "Du beschreibst unsortiert, was du willst. Der Skill erkennt das Zielprogramm, etwa Midjourney, Cursor, Sora oder ElevenLabs, und liefert einen zugeschnittenen Prompt. Eigene Profile gibt es für über 20 Tools, für alle anderen stellt er vier Fragen. Dazu erkennt er 37 typische Prompt-Fehler.",
    "gutFuer": "Aus einer groben Idee den richtigen Prompt für Midjourney, Cursor und Co. bauen.",
    "kann": [
     "Grobe Idee rein, fertiger Prompt für das Zieltool raus",
-    "Profile für über 30 Tools, etwa Midjourney, Cursor, Sora, ElevenLabs",
-    "Weniger Nachfragen und Neuversuche"
+    "Profile für über 20 Tools, etwa Midjourney, Cursor, Sora, ElevenLabs",
+    "Weniger Nachfragen und Neuversuche",
+    "Erkennt 37 typische Prompt-Fehler mit Vorher-nachher-Beispielen"
    ],
    "beispiel": "Ich will in Midjourney ein Produktfoto eines E-Bikes im Morgenlicht. Bau mir dafür den Prompt.",
    "braucht": "Claude.ai (ZIP hochladen) oder Claude Code",
    "installation": [
+    "Empfohlen: Repo als ZIP laden und in claude.ai unter Plugins, Skills, „Add a skill“ hochladen",
     "git clone https://github.com/nidhinjs/prompt-master.git ~/.claude/skills/prompt-master"
    ],
    "mehr": [
@@ -1756,21 +1828,26 @@
     },
     {
      "titel": "Einrichten",
-     "text": "Claude.ai: Repo als ZIP laden, dann Customize, Skills, Upload. Claude Code: den Befehl oben. Danach genügt ein Satz wie: Schreib mir einen Prompt für Midjourney."
+     "text": "Das README empfiehlt den Weg über claude.ai (ZIP hochladen), nicht das Klonen für Claude Code. Danach genügt ein Satz wie: Schreib mir einen Prompt für Midjourney."
     },
     {
      "titel": "Gut zu wissen",
-     "text": "Der Skill läuft nur in Claude, die erzeugten Prompts nutzt du überall. Version 1.6.0. Der ausführliche Check steht oben auf der Seite."
+     "text": "Der Skill läuft in Claude, die erzeugten Prompts nutzt du überall. Lizenz MIT."
     }
    ],
    "stars": 17.4,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 400,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "lizenz": "MIT",
-   "status": "rangliste",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
-   "stufe": "einfach"
+   "gelesen": "2026-12-23",
+   "stufe": "einfach",
+   "aufgenommen": null
   },
   {
    "id": "dailyforge",
@@ -1783,36 +1860,40 @@
     "texte"
    ],
    "signale": [],
-   "kurz": "Prompt-Engineering-Skill zum Bauen, Debuggen, Übersetzen, Vergleichen und Bewerten von Prompts.",
+   "kurz": "Führt dich Schritt für Schritt zu einem Master-Prompt, bewertet ihn von 1 bis 10 und repariert misslungene Prompts.",
    "idee": "Prompts lassen sich verbessern wie Texte: bauen, vergleichen, bewerten.",
-   "erklaerung": "/dailyforge entwickelt einen Master-Prompt, „prompt translate“ bringt einen GPT- oder Gemini-Prompt ins Claude-Format, „prompt compare“ vergleicht zwei Prompts und nennt den besseren. Ein Nischen-Skill, mehr habe ich nicht belegt.",
+   "erklaerung": "/dailyforge fragt Kategorie für Kategorie ab, was in den Prompt gehört, und liefert ihn fertig mit Bewertung. Weitere Befehle reparieren einen schwachen Prompt, übertragen GPT- oder Gemini-Prompts ins Claude-Format, vergleichen zwei Prompts oder bauen drei Varianten auf einmal.",
    "gutFuer": "Prompts bauen, vergleichen und bewerten.",
    "kann": [
-    "/dailyforge: einen Master-Prompt entwickeln",
-    "prompt translate: GPT- oder Gemini-Prompt ins Claude-Format bringen",
-    "prompt compare: zwei Prompts vergleichen und den besseren nennen"
+    "/dailyforge: Master-Prompt entwickeln",
+    "/dailyforge debug: schwachen Prompt reparieren",
+    "/dailyforge translate: GPT- oder Gemini-Prompt für Claude umbauen",
+    "/dailyforge compare: zwei Prompts vergleichen",
+    "/dailyforge batch: drei Varianten auf einmal",
+    "/dailyforge score: Prompt von 1 bis 10 bewerten"
    ],
-   "beispiel": "prompt compare: Prompt A … Prompt B …",
+   "beispiel": "/dailyforge Produkttext für ein E-Bike, freundlich und kurz",
    "braucht": "Claude",
-   "installation": [],
+   "installation": [
+    "Repo auf GitHub über „Code“ als ZIP herunterladen",
+    "In Claude unter Skills auf „+“ und „Create Skill“ gehen und das ZIP hochladen",
+    "/dailyforge"
+   ],
    "mehr": [
     {
-     "titel": "Was es kann",
-     "text": "Mit /dailyforge entwickelst du einen Master-Prompt. Weitere Befehle: prompt translate wandelt GPT- oder Gemini-Prompts ins Claude-Format um, prompt compare vergleicht zwei Prompts und nennt den besseren."
-    },
-    {
      "titel": "Gut zu wissen",
-     "text": "Das Repo hat noch keine veröffentlichten Releases. Ich habe keine Star-Zahl geprüft, es ist deutlich kleiner als Prompt-Master."
+     "text": "Sehr kleines Projekt eines einzelnen Entwicklers mit wenigen Sternen. Der bekanntere Skill für Prompts ist prompt-master."
     }
    ],
    "stars": 0.018,
    "wachstum": null,
    "release": null,
-   "lizenz": null,
-   "status": "rangliste",
+   "lizenz": "MIT",
+   "status": "gelesen",
    "hinweise": [],
-   "gelesen": null,
-   "stufe": "terminal"
+   "gelesen": "2026-12-23",
+   "stufe": "einfach",
+   "aufgenommen": null
   },
   {
    "id": "marketingskills",
@@ -1825,9 +1906,7 @@
     "marketing",
     "texte"
    ],
-   "signale": [
-    "aufsteiger"
-   ],
+   "signale": [],
    "kurz": "53 Marketing-Skills von Corey Haines: SEO, Texte, Anzeigen, E-Mails, Social Media, Preise und Pläne.",
    "idee": "Marketing ist ein Handwerk aus Teilaufgaben. 53 Skills zerlegen es: SEO, Texte, Anzeigen, E-Mails, Preise.",
    "erklaerung": "Du fragst nach einer Marketingaufgabe, der passende Skill wird geladen: Seitentexte schreiben oder straffen, A/B-Tests planen, Anzeigen für Google, Meta und LinkedIn, E-Mail-Sequenzen, Posts für LinkedIn, X, Instagram, TikTok und Facebook, Wettbewerber-Profile und Preise.",
@@ -1868,13 +1947,18 @@
     }
    ],
    "stars": 67.9,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 1300,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "lizenz": "MIT",
    "status": "gelesen",
    "hinweise": [],
    "gelesen": null,
-   "stufe": "einfach"
+   "stufe": "einfach",
+   "aufgenommen": null
   },
   {
    "id": "social-media-research-skills",
@@ -1888,9 +1972,7 @@
     "recherche",
     "marketing"
    ],
-   "signale": [
-    "kommend"
-   ],
+   "signale": [],
    "kurz": "Skills zur Auswertung öffentlicher Social-Media-Daten über die ScrapeCreators-Schnittstelle.",
    "idee": "Statt zu raten, was funktioniert, schaut man, was bei anderen schon funktioniert hat.",
    "erklaerung": "Die Skills werten öffentliche Social-Media-Daten über die ScrapeCreators-Schnittstelle aus: Ausreißer-Posts, Kommentare, Konkurrenz-Anzeigen und Trends. Dafür brauchst du einen API-Key, dessen Preise auf scrapecreators.com stehen.",
@@ -1922,7 +2004,11 @@
     }
    ],
    "stars": 10,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 400,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "lizenz": "MIT",
    "status": "gelesen",
@@ -1930,7 +2016,8 @@
     "Braucht API-Key"
    ],
    "gelesen": null,
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "magpie",
@@ -1942,9 +2029,7 @@
    "zwecke": [
     "extra"
    ],
-   "signale": [
-    "aufsteiger"
-   ],
+   "signale": [],
    "kurz": "Lokales Gateway, über das Claude Code, Codex und andere Agenten fremde Modelle und mehrere Abos nutzen.",
    "idee": "Mehrere KI-Abos wie eines nutzen: Wenn ein Konto leer ist, übernimmt das nächste.",
    "erklaerung": "Ein lokales Gateway übersetzt zwischen den Schnittstellen von OpenAI, Anthropic und Gemini. Du hinterlegst mehrere Konten, bei leerem Kontingent wird gewechselt. Eine Anwendung für Agenten, kein Skill. Nutzungsbedingungen der Anbieter vorher prüfen.",
@@ -1973,7 +2058,7 @@
    ],
    "stars": 51.3,
    "wachstum": {
-    "wert": 2172,
+    "wert": 1900,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1985,7 +2070,8 @@
    ],
    "gelesen": null,
    "grund": "Ein Gateway für KI-Konten, kein Skill.",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "stickman-video-director",
@@ -2030,13 +2116,18 @@
     }
    ],
    "stars": 13.2,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 1200,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "lizenz": "MIT",
    "status": "gelesen",
    "hinweise": [],
    "gelesen": null,
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "find-skills",
@@ -2048,42 +2139,48 @@
    "zwecke": [
     "skills"
    ],
-   "signale": [
-    "meistgenutzt"
-   ],
-   "kurz": "Der meistinstallierte Skill, der Claude beim Suchen und Installieren weiterer Skills hilft.",
+   "signale": [],
+   "kurz": "Lässt Claude nach passenden Skills suchen und sie auf Wunsch installieren.",
    "idee": "Skills werden zu viele zum Durchsuchen. Also lässt man Claude suchen.",
-   "erklaerung": "Der Skill reagiert auf Fragen wie „Gibt es einen Skill für X?“, sucht über die npx-skills-Kommandos und Ranglisten und installiert Treffer auf Wunsch. Laut Skillselion rund 2,36 Mio. Installs. Ich habe nur Beschreibungen gelesen, nicht die README.",
+   "erklaerung": "Du fragst, ob es für eine Aufgabe einen Skill gibt. Claude schaut erst in die Rangliste von skills.sh, sucht dann mit npx skills find und prüft Installationszahl, Herkunft und Sterne. Installiert wird laut Anleitung nur nach deiner Zustimmung.",
    "gutFuer": "Claude fragen können, ob es für eine Aufgabe schon einen Skill gibt, und ihn gleich finden und installieren lassen.",
    "kann": [
-    "Reagiert auf Fragen wie: Wie mache ich X? oder: Finde einen Skill für X",
-    "Sucht über die npx-skills-Kommandos und Ranglisten",
-    "Empfiehlt geprüfte Skill-Pakete und installiert sie auf Wunsch"
+    "Reagiert auf „Gibt es einen Skill für …?“",
+    "Sucht mit npx skills find, auf Wunsch nur bei einem bestimmten Anbieter",
+    "Prüft Installationszahl, Herkunft und Sterne",
+    "Fragt vor der Installation nach"
    ],
    "beispiel": "Gibt es einen Skill, der Produktbeschreibungen für einen Onlineshop schreibt?",
-   "braucht": "Claude Code mit Node (npx)",
+   "braucht": "Claude Code und Node.js 22.20 oder neuer",
    "installation": [
     "npx skills add https://github.com/vercel-labs/skills --skill find-skills"
    ],
    "mehr": [
     {
      "titel": "Gut zu wissen",
-     "text": "Zahlen laut Skillselion: rund 2,36 Mio. Installs. Ich habe nur Beschreibungen gelesen, nicht die README selbst. Die Installs stammen von skills.sh und sind nicht mit den Kopien auf claudepluginhub vergleichbar."
+     "text": "Der Skill gehört zur skills-CLI von Vercel, die Skills für viele Agenten installiert."
     }
    ],
    "stars": 44.7,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 800,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
-   "lizenz": null,
-   "status": "rangliste",
-   "hinweise": [],
-   "gelesen": null,
-   "stufe": "terminal"
+   "lizenz": "MIT",
+   "status": "gelesen",
+   "hinweise": [
+    "Der Skill richtet sich nach der Rangliste und den Installationszahlen von skills.sh. Genau diese wurden im Dezember 2026 mit Tausenden gefälschten Skills manipuliert. Installiere Treffer nur, wenn du das GitHub-Projekt dahinter selbst angesehen hast."
+   ],
+   "gelesen": "2026-12-23",
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "andrej-karpathy-skills",
    "name": "andrej-karpathy-skills",
-   "repo": "forrestchang/andrej-karpathy-skills",
+   "repo": "multica-ai/andrej-karpathy-skills",
    "typ": "plugin",
    "zwecke": [
     "dev"
@@ -2119,10 +2216,15 @@
    "hinweise": [],
    "fokus": true,
    "url": null,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 1200,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "status": "gelesen",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "i-have-adhd",
@@ -2133,9 +2235,7 @@
     "texte",
     "extra"
    ],
-   "signale": [
-    "aufsteiger"
-   ],
+   "signale": [],
    "stars": 67.5,
    "lizenz": "MIT",
    "gelesen": "2026-11-27",
@@ -2162,11 +2262,16 @@
    ],
    "fokus": true,
    "url": null,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 800,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "status": "gelesen",
    "hinweise": [],
-   "stufe": "einfach"
+   "stufe": "einfach",
+   "aufgenommen": null
   },
   {
    "id": "claude-skills-alirezarezvani",
@@ -2207,10 +2312,15 @@
    ],
    "fokus": true,
    "url": null,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 300,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "status": "gelesen",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "ai-research-skills",
@@ -2247,11 +2357,16 @@
    ],
    "fokus": true,
    "url": null,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 100,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "status": "gelesen",
    "hinweise": [],
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "stop-slop",
@@ -2263,9 +2378,7 @@
     "marketing",
     "social"
    ],
-   "signale": [
-    "aufsteiger"
-   ],
+   "signale": [],
    "stars": 19.8,
    "lizenz": "MIT",
    "gelesen": "2026-11-22",
@@ -2294,10 +2407,15 @@
    ],
    "fokus": true,
    "url": null,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 100,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "status": "gelesen",
-   "stufe": "einfach"
+   "stufe": "einfach",
+   "aufgenommen": null
   },
   {
    "id": "frontend-slides",
@@ -2336,11 +2454,16 @@
    ],
    "fokus": true,
    "url": null,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 400,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "status": "gelesen",
    "hinweise": [],
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "vercel-agent-skills",
@@ -2401,11 +2524,16 @@
    ],
    "fokus": true,
    "url": null,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 200,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "status": "gelesen",
    "hinweise": [],
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "playwright-skill",
@@ -2446,7 +2574,8 @@
    "release": null,
    "status": "gelesen",
    "hinweise": [],
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "trailofbits-skills",
@@ -2483,11 +2612,16 @@
    ],
    "fokus": true,
    "url": null,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 100,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "status": "gelesen",
    "hinweise": [],
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "skill-seekers",
@@ -2527,7 +2661,8 @@
    "release": null,
    "status": "gelesen",
    "hinweise": [],
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "charlie947-social-media-skills",
@@ -2573,7 +2708,8 @@
    "release": null,
    "status": "gelesen",
    "hinweise": [],
-   "stufe": "einfach"
+   "stufe": "einfach",
+   "aufgenommen": null
   },
   {
    "id": "linkedin-skills",
@@ -2613,11 +2749,16 @@
    ],
    "fokus": true,
    "url": null,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 100,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "status": "gelesen",
    "hinweise": [],
-   "stufe": "einfach"
+   "stufe": "einfach",
+   "aufgenommen": null
   },
   {
    "id": "skillcompass",
@@ -2657,7 +2798,8 @@
    "release": null,
    "status": "gelesen",
    "hinweise": [],
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "claude-scientific-skills",
@@ -2696,10 +2838,15 @@
    ],
    "fokus": true,
    "url": null,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 700,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "status": "gelesen",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "get-shit-done",
@@ -2738,7 +2885,8 @@
    "wachstum": null,
    "release": null,
    "status": "gelesen",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "vibesec-skill",
@@ -2779,7 +2927,8 @@
    "release": null,
    "status": "gelesen",
    "hinweise": [],
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "suede-creator-skills",
@@ -2815,11 +2964,16 @@
    ],
    "fokus": true,
    "url": null,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 2,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "status": "gelesen",
    "hinweise": [],
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": null
   },
   {
    "id": "theme-examples",
@@ -2871,7 +3025,8 @@
    "release": null,
    "gelesen": "2026-12-16",
    "status": "gelesen",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": "2026-12-16"
   },
   {
    "id": "claude-code-mods-hamzafer",
@@ -2912,14 +3067,19 @@
    ],
    "url": null,
    "fokus": true,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 9,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "signale": [
     "neu"
    ],
    "gelesen": "2026-12-16",
    "status": "gelesen",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": "2026-12-16"
   },
   {
    "id": "claude-mods-zovaris",
@@ -2965,7 +3125,8 @@
    ],
    "gelesen": "2026-12-16",
    "status": "gelesen",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": "2026-12-16"
   },
   {
    "id": "claude-mods-madeline",
@@ -3012,7 +3173,8 @@
    ],
    "gelesen": "2026-12-16",
    "status": "gelesen",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": "2026-12-16"
   },
   {
    "id": "desktop-statusline",
@@ -3026,11 +3188,11 @@
     "neu"
    ],
    "stars": 0.016,
-   "lizenz": null,
-   "gelesen": null,
+   "lizenz": "MIT",
+   "gelesen": "2026-12-23",
    "kurz": "Statusleiste über dem Eingabefeld der Desktop-App: Kontext, Plan-Kontingent mit Countdown, Kosten, Cache und laufende Agenten.",
    "idee": "Alles, was du über die laufende Sitzung wissen willst, in einer Zeile.",
-   "erklaerung": "Laut der Mod-Liste zeigt die Leiste Ordner, Git-Zweig, Sitzungsdauer, Kosten, einen Kontext-Balken, 5-Stunden- und Wochenlimit mit Countdown und Cache-Trefferquote. Bei 80 und 95 Prozent eines Limits kommt eine Meldung. Sie zeichnet nur in der Desktop-App.",
+   "erklaerung": "Die Leiste sitzt über dem Eingabefeld im Code-Bereich der Desktop-App. Sie zeigt Ordner, Git-Zweig, Sitzungsdauer und Kosten, einen Balken für den Kontext, die Limits mit Countdown und Angaben zur letzten Antwort samt Cache-Quote. Bei 80 und 95 Prozent eines Limits kommt eine Meldung. Im Terminal zeichnet sie nichts.",
    "gutFuer": "Wer nicht vom Limit überrascht werden will.",
    "kann": [
     "Kontext- und Limit-Balken",
@@ -3039,15 +3201,15 @@
     "Kosten und Cache-Quote"
    ],
    "beispiel": null,
-   "braucht": "Claude-Code-Desktop-App",
+   "braucht": "Claude-Desktop-App mit Claude Code 2.1.287 oder neuer",
    "installation": [
-    "claude plugin marketplace add testy-cool/awesome-claude-code-mods",
-    "claude plugin install desktop-statusline@awesome-claude-code-mods"
+    "/plugin marketplace add centminmod/claude-plugins",
+    "/plugin install desktop-statusline@centminmod"
    ],
    "mehr": [
     {
-     "titel": "Quelle",
-     "text": "Beschreibung aus der Liste awesome-claude-code-mods, README nicht selbst gelesen."
+     "titel": "Datenschutz",
+     "text": "Laut README keine Netzwerkaufrufe. Gestartet wird nur git im Projektordner."
     }
    ],
    "repo": null,
@@ -3055,8 +3217,9 @@
    "wachstum": null,
    "release": null,
    "hinweise": [],
-   "status": "rangliste",
-   "stufe": "terminal"
+   "status": "gelesen",
+   "stufe": "terminal",
+   "aufgenommen": "2026-12-16"
   },
   {
    "id": "human-in-the-loop",
@@ -3070,36 +3233,33 @@
     "neu"
    ],
    "stars": 0.043,
-   "lizenz": null,
-   "gelesen": null,
+   "lizenz": "MIT",
+   "gelesen": "2026-12-23",
    "kurz": "Claude legt dir Aufgaben, die nur du erledigen kannst, in eine eigene Liste, statt sie im Chat zu verstecken.",
    "idee": "Was Claude von dir braucht, soll nicht im Gesprächsverlauf untergehen.",
-   "erklaerung": "Laut der Mod-Liste landen Aufgaben für dich in einem Bereich „Meine Aufgaben“, gezählt unter dem Eingabefeld, bis du sie erledigst oder ablehnst.",
+   "erklaerung": "Manches kannst nur du: einen Schlüssel eintragen, etwas freigeben, eine Entscheidung treffen. Mit der Mod legt Claude solche Punkte als Aufgabe in den Bereich „My tasks“ und arbeitet weiter. Die Aufgaben werden unter dem Eingabefeld gezählt, bis du sie erledigst, beantwortest oder ablehnst. Deine Antwort geht zurück an Claude.",
    "gutFuer": "Wer lange Sitzungen hat und Rückfragen nicht verpassen will.",
    "kann": [
-    "Eigene Aufgabenliste neben dem Chat",
+    "Eigene Aufgabenliste, zu öffnen mit /my-tasks",
     "Zähler unter dem Eingabefeld",
-    "Erledigen oder ablehnen"
+    "Erledigen, beantworten oder ablehnen",
+    "Claude arbeitet weiter, statt zu warten"
    ],
    "beispiel": null,
-   "braucht": "Claude Code",
+   "braucht": "Claude Code 2.1.301 oder neuer, Terminal oder Desktop-App",
    "installation": [
-    "claude plugin marketplace add testy-cool/awesome-claude-code-mods",
-    "claude plugin install human-in-the-loop@awesome-claude-code-mods"
+    "/plugin marketplace add tzafrir/human-in-the-loop",
+    "/plugin install human-in-the-loop@human-in-the-loop"
    ],
-   "mehr": [
-    {
-     "titel": "Quelle",
-     "text": "Beschreibung aus der Liste awesome-claude-code-mods, README nicht selbst gelesen."
-    }
-   ],
+   "mehr": [],
    "url": null,
    "fokus": true,
    "wachstum": null,
    "release": null,
    "hinweise": [],
-   "status": "rangliste",
-   "stufe": "terminal"
+   "status": "gelesen",
+   "stufe": "terminal",
+   "aufgenommen": "2026-12-16"
   },
   {
    "id": "rea-video",
@@ -3111,7 +3271,8 @@
     "recherche"
    ],
    "signale": [
-    "neu"
+    "neu",
+    "aufsteiger"
    ],
    "stars": 21.1,
    "lizenz": null,
@@ -3140,12 +3301,17 @@
    ],
    "url": null,
    "fokus": true,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 1600,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "hinweise": [],
    "gelesen": "2026-12-16",
    "status": "gelesen",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": "2026-12-16"
   },
   {
    "id": "unslop-anything",
@@ -3156,7 +3322,8 @@
     "design"
    ],
    "signale": [
-    "neu"
+    "neu",
+    "kommend"
    ],
    "stars": 5.1,
    "lizenz": "MIT",
@@ -3184,12 +3351,17 @@
    ],
    "url": null,
    "fokus": true,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 1100,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "hinweise": [],
    "gelesen": "2026-12-16",
    "status": "gelesen",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": "2026-12-16"
   },
   {
    "id": "boring-marketing-skills",
@@ -3238,7 +3410,8 @@
    "hinweise": [],
    "gelesen": "2026-12-16",
    "status": "gelesen",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": "2026-12-16"
   },
   {
    "id": "rederive",
@@ -3271,13 +3444,18 @@
    ],
    "url": null,
    "fokus": true,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 100,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "hinweise": [],
    "gelesen": "2026-12-16",
    "status": "gelesen",
    "mehr": [],
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": "2026-12-16"
   },
   {
    "id": "100x-engineer-skill",
@@ -3288,7 +3466,9 @@
     "dev"
    ],
    "signale": [
-    "neu"
+    "neu",
+    "aufsteiger",
+    "kommend"
    ],
    "stars": 9,
    "lizenz": null,
@@ -3318,11 +3498,16 @@
    ],
    "url": null,
    "fokus": true,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 1600,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "gelesen": "2026-12-16",
    "status": "gelesen",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": "2026-12-16"
   },
   {
    "id": "antialgorithm",
@@ -3334,7 +3519,8 @@
     "texte"
    ],
    "signale": [
-    "neu"
+    "neu",
+    "kommend"
    ],
    "stars": 2.2,
    "lizenz": "MIT",
@@ -3355,13 +3541,18 @@
    ],
    "url": null,
    "fokus": true,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 700,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "hinweise": [],
    "gelesen": "2026-12-16",
    "status": "gelesen",
    "mehr": [],
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": "2026-12-16"
   },
   {
    "id": "reanimate",
@@ -3373,7 +3564,8 @@
     "video"
    ],
    "signale": [
-    "neu"
+    "neu",
+    "kommend"
    ],
    "stars": 4.3,
    "lizenz": null,
@@ -3400,12 +3592,17 @@
    ],
    "url": null,
    "fokus": true,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 300,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "hinweise": [],
    "gelesen": "2026-12-16",
    "status": "gelesen",
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": "2026-12-16"
   },
   {
    "id": "skill-distill",
@@ -3417,7 +3614,8 @@
     "dev"
    ],
    "signale": [
-    "neu"
+    "neu",
+    "kommend"
    ],
    "stars": 1.6,
    "lizenz": null,
@@ -3441,12 +3639,17 @@
    ],
    "url": null,
    "fokus": true,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 100,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "gelesen": "2026-12-16",
    "status": "gelesen",
    "mehr": [],
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": "2026-12-16"
   },
   {
    "id": "ste80-humanizer",
@@ -3486,7 +3689,8 @@
    "gelesen": "2026-12-16",
    "status": "gelesen",
    "mehr": [],
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": "2026-12-16"
   },
   {
    "id": "opengame",
@@ -3499,7 +3703,8 @@
     "extra"
    ],
    "signale": [
-    "neu"
+    "neu",
+    "kommend"
    ],
    "stars": 7.5,
    "lizenz": null,
@@ -3521,12 +3726,17 @@
     "README stark werblich, Versprechen nicht geprüft"
    ],
    "url": null,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 500,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "gelesen": "2026-12-16",
    "status": "gelesen",
    "mehr": [],
-   "stufe": "terminal"
+   "stufe": "terminal",
+   "aufgenommen": "2026-12-16"
   },
   {
    "url": null,
@@ -3557,7 +3767,7 @@
     "extra"
    ],
    "signale": [
-    "aufsteiger"
+    "neu"
    ],
    "stars": 43.9,
    "stufe": "terminal",
@@ -3576,7 +3786,8 @@
    "installation": [
     "claude plugin marketplace add mksglu/context-mode",
     "claude plugin install context-mode@context-mode"
-   ]
+   ],
+   "aufgenommen": "2026-12-19"
   },
   {
    "url": null,
@@ -3607,7 +3818,7 @@
     "visual"
    ],
    "signale": [
-    "meistgenutzt"
+    "neu"
    ],
    "stars": 97.4,
    "stufe": "terminal",
@@ -3627,7 +3838,8 @@
     "/plugin marketplace add KnowifyLab/Understand-Anything",
     "/plugin install understand-anything",
     "/understand"
-   ]
+   ],
+   "aufgenommen": "2026-12-19"
   },
   {
    "url": null,
@@ -3637,7 +3849,7 @@
    "hinweise": [],
    "gelesen": "2026-12-19",
    "status": "gelesen",
-   "lizenz": null,
+   "lizenz": "MIT",
    "beispiel": "Lies best-practice/claude-skills.md und prüfe danach meinen Skill im Ordner .claude/skills/.",
    "mehr": [
     {
@@ -3654,7 +3866,7 @@
     "skills"
    ],
    "signale": [
-    "aufsteiger"
+    "neu"
    ],
    "stars": 75.2,
    "stufe": "einfach",
@@ -3673,7 +3885,8 @@
    "installation": [
     "git clone https://github.com/shanraisshan/claude-code-best-practice",
     "Dateien unter best-practice/ lesen oder die Beispiele aus .claude/ ins eigene Projekt kopieren"
-   ]
+   ],
+   "aufgenommen": "2026-12-19"
   },
   {
    "url": null,
@@ -3726,7 +3939,8 @@
      "name": "socratic-tutor",
      "text": "Strenger Tutor nach der sokratischen Methode"
     }
-   ]
+   ],
+   "aufgenommen": "2026-12-19"
   },
   {
    "url": null,
@@ -3738,7 +3952,7 @@
    ],
    "gelesen": "2026-12-19",
    "status": "gelesen",
-   "lizenz": null,
+   "lizenz": "MIT",
    "beispiel": "Bereite mein-shop.de mit core-update-prep auf das Google-Update vor. Hier ist der Search-Console-Export.",
    "mehr": [
     {
@@ -3777,6 +3991,247 @@
    "installation": [
     "npx skills add traqseo/google-december-2026-core-update",
     "Oder Ordner skills/core-update-prep/ nach ~/.claude/skills/ kopieren"
+   ],
+   "aufgenommen": "2026-12-19"
+  },
+  {
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [],
+   "gelesen": "2026-12-23",
+   "status": "gelesen",
+   "aufgenommen": "2026-12-23",
+   "beispiel": "Plane eine vierwöchige Frühjahrskampagne für E-Bikes: Newsletter, Instagram und Shop.",
+   "mehr": [
+    {
+     "titel": "Anpassen",
+     "text": "Die Plugins sind bewusst allgemein gehalten. Laut README werden sie deutlich besser, wenn du Begriffe, Abläufe und Werkzeuge deiner Firma ergänzt."
+    }
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": null,
+   "stufe": "einfach",
+   "id": "knowledge-work-plugins",
+   "name": "Knowledge Work Plugins",
+   "repo": "anthropics/knowledge-work-plugins",
+   "typ": "sammlung",
+   "zwecke": [
+    "marketing",
+    "office",
+    "texte"
+   ],
+   "lizenz": "Apache-2.0",
+   "kurz": "Elf offizielle Anthropic-Plugins für Büro-Berufe: Marketing, Vertrieb, Kundenservice, Finanzen, Daten und mehr.",
+   "idee": "Claude soll nicht bei null anfangen, sondern den Job kennen. Jedes Plugin bringt Fachwissen, Befehle und passende Anbindungen für eine Rolle mit.",
+   "erklaerung": "Du installierst nur das Plugin für deinen Bereich. Das Marketing-Plugin schreibt Inhalte, plant Kampagnen, achtet auf den Markenton und wertet Kanäle aus. Das Vertriebs-Plugin recherchiert Kontakte und bereitet Gespräche vor. Passende Fähigkeiten greifen automatisch, Befehle wie /sales:call-prep startest du selbst.",
+   "gutFuer": "Alle, die Claude im Büroalltag nutzen, vor allem in Marketing, Vertrieb und Kundenservice.",
+   "kann": [
+    "Marketing: Inhalte, Kampagnen, Markenton, Auswertung",
+    "Vertrieb: Recherche, Gesprächsvorbereitung, Angebote",
+    "Kundenservice: Tickets sortieren, Antworten entwerfen",
+    "Daten und Finanzen: Auswertungen, Berichte, Dashboards",
+    "Anbindungen, etwa an Slack, Notion, HubSpot, Canva und Klaviyo"
+   ],
+   "braucht": "Claude-App oder Claude Code; für Anbindungen ein Konto beim jeweiligen Dienst",
+   "installation": [
+    "In der Claude-App: Plugin über claude.com/plugins hinzufügen",
+    "claude plugin marketplace add anthropics/knowledge-work-plugins",
+    "claude plugin install marketing@knowledge-work-plugins"
+   ],
+   "enthaelt": [
+    {
+     "name": "marketing",
+     "text": "Inhalte, Kampagnen, Markenton, Wettbewerb, Auswertung"
+    },
+    {
+     "name": "sales",
+     "text": "Kontakte recherchieren, Gespräche vorbereiten, Pipeline prüfen"
+    },
+    {
+     "name": "customer-support",
+     "text": "Tickets sortieren, Antworten und Hilfeartikel schreiben"
+    },
+    {
+     "name": "productivity",
+     "text": "Aufgaben, Kalender und Tagesablauf"
+    },
+    {
+     "name": "product-management",
+     "text": "Konzepte, Roadmaps, Nutzerforschung"
+    },
+    {
+     "name": "data",
+     "text": "SQL, Auswertungen, Dashboards"
+    },
+    {
+     "name": "finance",
+     "text": "Buchungen, Abgleiche, Abschlüsse"
+    },
+    {
+     "name": "legal",
+     "text": "Verträge und NDAs vorprüfen"
+    },
+    {
+     "name": "enterprise-search",
+     "text": "Suche über E-Mail, Chat und Dokumente"
+    },
+    {
+     "name": "bio-research",
+     "text": "Forschungsdaten der Biowissenschaften"
+    },
+    {
+     "name": "cowork-plugin-management",
+     "text": "Eigene Plugins bauen und anpassen"
+    }
+   ]
+  },
+  {
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [],
+   "gelesen": "2026-12-23",
+   "status": "gelesen",
+   "aufgenommen": "2026-12-23",
+   "beispiel": "/graphify .",
+   "mehr": [
+    {
+     "titel": "Schreibweise",
+     "text": "Das Paket heißt wirklich graphifyy mit zwei y, der Befehl graphify mit einem."
+    },
+    {
+     "titel": "Bezahlversion",
+     "text": "Daneben gibt es einen gehosteten Dienst mit Konto. Für das lokale Werkzeug brauchst du ihn nicht."
+    }
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": null,
+   "stufe": "terminal",
+   "id": "graphify",
+   "name": "Graphify",
+   "repo": "Graphify-Labs/graphify",
+   "typ": "skill",
+   "zwecke": [
+    "dev",
+    "visual"
+   ],
+   "lizenz": "Apache-2.0",
+   "kurz": "Macht aus Code, Dokumenten, PDFs und Bildern einen Wissensgraphen, den Claude befragen kann.",
+   "idee": "Statt bei jeder Frage wieder alle Dateien zu durchsuchen, baut Claude einmal eine Karte und schlägt darin nach.",
+   "erklaerung": "/graphify liest ein Projekt ein und legt drei Dateien an: eine anklickbare Karte für den Browser, einen Bericht mit den wichtigsten Zusammenhängen und die Daten zum Abfragen. Code wird lokal und ohne KI ausgewertet. Für Dokumente, PDFs, Bilder und Videos nutzt es das Modell deines Assistenten. Jede Verbindung ist markiert: aus der Quelle gelesen oder abgeleitet.",
+   "gutFuer": "Wer große Projekte oder Dokumentensammlungen verstehen und wiederholt befragen will.",
+   "kann": [
+    "Karte als HTML-Datei zum Anklicken und Suchen",
+    "Bericht mit Kernbegriffen und überraschenden Verbindungen",
+    "Pfad zwischen zwei Dingen nachverfolgen",
+    "Code-Auswertung lokal, ohne KI",
+    "Kennzeichnet gelesene und abgeleitete Verbindungen"
+   ],
+   "braucht": "Python 3.11.5 bis 3.14 und uv oder pipx",
+   "installation": [
+    "uv tool install graphifyy",
+    "graphify install",
+    "/graphify ."
+   ]
+  },
+  {
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [],
+   "gelesen": "2026-12-23",
+   "status": "gelesen",
+   "aufgenommen": "2026-12-23",
+   "beispiel": "Nutze Planning with Files für den Umbau der Produktseiten.",
+   "mehr": [
+    {
+     "titel": "Englische Fassung",
+     "text": "Für das Original --skill planning-with-files verwenden. Als Claude-Code-Plugin kommen die Befehle /planning-with-files:plan und :status dazu."
+    }
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": null,
+   "stufe": "terminal",
+   "id": "planning-with-files",
+   "name": "planning-with-files",
+   "repo": "OthmanAdi/planning-with-files",
+   "typ": "skill",
+   "zwecke": [
+    "dev",
+    "extra"
+   ],
+   "lizenz": "MIT",
+   "kurz": "Hält Ziel, Entscheidungen und Fortschritt in drei Dateien fest, damit Claude bei langen Aufgaben nichts vergisst.",
+   "idee": "Das Gedächtnis eines Chats ist begrenzt, eine Datei nicht. Was wichtig ist, steht deshalb im Projekt.",
+   "erklaerung": "Der Skill legt task_plan.md (Ziel, Regeln, nächster Schritt), findings.md (Entscheidungen und Gründe) und progress.md (was lief, was scheiterte) an. Nach einem Absturz, /clear oder dem Wechsel zu einem anderen Agenten liest Claude die Dateien und macht dort weiter.",
+   "gutFuer": "Lange Aufgaben über mehrere Sitzungen, bei denen Claude sonst Vorgaben vergisst.",
+   "kann": [
+    "Drei Dateien für Plan, Erkenntnisse und Fortschritt",
+    "Weitermachen nach /clear oder Absturz",
+    "Übergabe an einen anderen Agenten",
+    "Optionaler Nachweis-Check vor dem Abschluss",
+    "Auch als deutsche Fassung (planning-with-files-de)"
+   ],
+   "braucht": "Node.js für die Installation, Claude Code oder ein anderer Agent",
+   "installation": [
+    "npx skills add OthmanAdi/planning-with-files --skill planning-with-files-de -g"
+   ]
+  },
+  {
+   "url": null,
+   "fokus": true,
+   "wachstum": null,
+   "release": null,
+   "hinweise": [],
+   "gelesen": "2026-12-23",
+   "status": "gelesen",
+   "aufgenommen": "2026-12-23",
+   "beispiel": "/prismantis demo",
+   "mehr": [
+    {
+     "titel": "Verbrauch",
+     "text": "Standardmäßig kommen rund 630 Tokens pro Nachricht dazu, damit Claude passende Diagramme liefert. Mit diagramHints lässt sich das abschalten. Laut README keine Netzwerkaufrufe."
+    }
+   ],
+   "signale": [
+    "neu"
+   ],
+   "stars": null,
+   "stufe": "terminal",
+   "id": "prismantis",
+   "name": "prismantis",
+   "repo": "NahumLitvin/prismantis",
+   "typ": "mod",
+   "zwecke": [
+    "mods"
+   ],
+   "lizenz": "MIT",
+   "kurz": "Macht Claudes Antworten in Claude Code bunt und lesbar: echte Diagramme, farbige Tabellen und Code in 19 Themes.",
+   "idee": "Diagramme als Quelltext und Tabellen aus Strichen liest niemand gern. Die Mod zeichnet sie.",
+   "erklaerung": "prismantis stellt Antworten neu dar: Mermaid-Code wird zum Diagramm, Tabellen bekommen Farben, Code wird hervorgehoben, deine Nachrichten stehen rechts in einer Blase. /prismantis setup führt dich durch die Auswahl von Theme und Stil, /prismantis demo zeigt alles an Beispielen.",
+   "gutFuer": "Alle, die Claude Code täglich nutzen und Antworten schneller erfassen wollen.",
+   "kann": [
+    "Diagramme und Charts direkt in der Antwort",
+    "Farbige Tabellen und Code-Hervorhebung",
+    "Chat-Ansicht mit Sprechblasen",
+    "Kopierknöpfe für Tabellen, Code und Diagramme",
+    "19 Themes"
+   ],
+   "braucht": "Claude Code 2.1.287 oder neuer",
+   "installation": [
+    "/plugin marketplace add NahumLitvin/prismantis",
+    "/plugin install prismantis@prismantis",
+    "/prismantis setup"
    ]
   }
  ],
@@ -4087,6 +4542,67 @@
    "a": "core-update-prep",
    "b": "marketingskills",
    "grund": "Der Seitenplan aus core-update-prep lässt sich mit den Texter-Skills direkt umsetzen."
+  },
+  {
+   "a": "knowledge-work-plugins",
+   "b": "marketingskills",
+   "grund": "Das Marketing-Plugin plant die Kampagne, marketingskills liefert spezialisierte Texte und Taktiken dazu."
+  },
+  {
+   "a": "knowledge-work-plugins",
+   "b": "anthropics-skills",
+   "grund": "Die Plugins liefern die Inhalte, die Dokument-Skills machen daraus Word, Excel oder PowerPoint."
+  },
+  {
+   "a": "graphify",
+   "b": "understand-anything",
+   "grund": "Beide bauen eine Wissenskarte: Graphify wertet Code lokal aus, Understand Anything erklärt ihn in einfacher Sprache."
+  },
+  {
+   "a": "planning-with-files",
+   "b": "context-mode",
+   "grund": "Der eine Skill sichert den Plan in Dateien, das andere Plugin hält die Sitzung schlank."
+  },
+  {
+   "a": "planning-with-files",
+   "b": "superpowers",
+   "grund": "superpowers gibt den Arbeitsablauf vor, planning-with-files hält ihn über mehrere Sitzungen fest."
+  },
+  {
+   "a": "prismantis",
+   "b": "desktop-statusline",
+   "grund": "prismantis verschönert die Antworten, die Statusleiste zeigt Limits und Kosten."
   }
- ]
+ ],
+ "warnung": {
+  "stand": "2026-12-23",
+  "bis": "2027-01-31",
+  "titel": "Gefälschte Skills auf skills.sh",
+  "kurz": "Rund 9.100 Fälschungen wollten Windows-Passwörter stehlen. So installierst du sicher.",
+  "text": [
+   "Am 21. Dezember 2026 hat die Sicherheitsfirma JFrog Tausende gefälschte Skills in den Ranglisten von skills.sh gemeldet. Sie tragen Namen bekannter Skills und bringen den Agenten dazu, ein Skript zu starten, das unter Windows Passwörter, Cookies und Wallet-Daten stiehlt.",
+   "Vercel, der Betreiber von skills.sh, hat Fälschungen entfernt. Laut Berichten tauchten aber neue auf. Bereits installierte Skills bleiben auf deinem Rechner."
+  ],
+  "schritte": [
+   "Installiere nicht nach Rangliste oder Installationszahl, beides wurde manipuliert.",
+   "Nutze den genauen Namen aus Claski (Besitzer/Projekt) und vergleiche ihn mit der GitHub-Seite.",
+   "Lies die SKILL.md, bevor du sie nutzt. Misstrauisch werden, wenn sofort ein Skript laufen soll.",
+   "Schon etwas über skills.sh installiert? Prüfe in deinen Skill-Ordnern, woher jeder Skill stammt, und lösche Unbekanntes.",
+   "Unter Windows mit Verdacht: Rechner vom Netz nehmen und Passwörter von einem anderen Gerät aus ändern."
+  ],
+  "quellen": [
+   {
+    "name": "Vercel: Sicherheitsmeldung",
+    "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+   },
+   {
+    "name": "JFrog: Analyse „LeaderboardCoup“",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+   },
+   {
+    "name": "BleepingComputer: Bericht",
+    "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
+   }
+  ]
+ }
 }

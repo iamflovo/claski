@@ -18,6 +18,10 @@
      "hinweis": "Mod-Manager und Kontingent-Anzeige."
     },
     {
+     "skill": "prismantis",
+     "hinweis": "Antworten mit echten Diagrammen und farbigen Tabellen."
+    },
+    {
      "skill": "desktop-statusline",
      "hinweis": "Limits und Kosten immer im Blick."
     },
@@ -32,6 +36,10 @@
    "titel": "Onlineshop & Marketing",
    "ziel": "Einen Shop sichtbarer machen und Texte verbessern.",
    "schritte": [
+    {
+     "skill": "knowledge-work-plugins",
+     "hinweis": "Offizielles Marketing-Plugin als Grundlage installieren."
+    },
     {
      "skill": "claude-seo",
      "hinweis": "Zuerst den Ist-Zustand: ein SEO-Audit zeigt, wo es hakt."

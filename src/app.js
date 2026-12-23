@@ -232,7 +232,7 @@ function makeMap(){
     var shown=0,tot=0;
     nodes.forEach(function(e){var vis=visible(e);e._el.style.display=vis?'':'none';if(!vis)return;tot++;var on=r?!!inR[e.id]:matches(e);if(on)shown++;e._el.classList.toggle('dim',!on)});
     edges.forEach(function(ed){var a=BYID[ed.a],b=BYID[ed.b];ed.el.style.display=(visible(a)&&visible(b))?'':'none';ed.el.classList.toggle('dim',!!r||!(matches(a)&&matches(b)))});
-    ORDER.forEach(function(z){var is=islands[z];if(!is)return;is.el.style.display=is.list.some(visible)?'':'none';is.el.classList.toggle('dim',!is.list.some(function(e){return visible(e)&&(r?inR[e.id]:matches(e))}))});
+    ORDER.forEach(function(z){var is=islands[z];if(!is)return;var n=is.list.filter(visible).length;is.el.style.display=n?'':'none';is.el.querySelector('.m-is').textContent=n+(n===1?' Eintrag':' Einträge');is.el.classList.toggle('dim',!is.list.some(function(e){return visible(e)&&(r?inR[e.id]:matches(e))}))});
     var filt=state.zweck||state.q||state.fav;count.hidden=!filt||!!r;count.textContent=shown+' von '+tot+' sichtbar';
     gRoute.textContent='';bar.textContent='';bar.hidden=!r;hint.hidden=!!r||!!state.msel;
     if(r){var pts=r.schritte.map(function(s){return BYID[s.skill]}),d='';for(var i=0;i<pts.length-1;i++)d+=curve(pts[i],pts[i+1],.18)+' ';
@@ -271,7 +271,7 @@ function row(e,opt){opt=opt||{};
   return r}
 function cardFor(e,why){return row(e,{sub:why||e.kurz})}
 function sortFn(){return{stars:function(a,b){return (b.stars||0)-(a.stars||0)},name:function(a,b){return a.name.localeCompare(b.name,'de')},
-  neu:function(a,b){return (b.gelesen||'').localeCompare(a.gelesen||'')||(b.release||'').localeCompare(a.release||'')}}[state.sort]}
+  neu:function(a,b){return (b.aufgenommen||'').localeCompare(a.aufgenommen||'')||(b.stars||0)-(a.stars||0)}}[state.sort]}
 function segmented(opts,cur,fn,label){var s=h('div',{class:'segc',role:'group','aria-label':label});opts.forEach(function(o){s.appendChild(h('button',{'aria-pressed':String(cur===o[0]),text:o[1],onclick:function(){fn(o[0])}}))});return s}
 /* Liste */
 function renderList(v){
@@ -313,15 +313,21 @@ function renderStart(v){
   wrap.appendChild(h('section',{class:'hero2'},lg,h('p',{class:'eyebrow',text:WT[dt.getDay()]+', '+dt.getDate()+'. '+MO[dt.getMonth()]}),
     h('h2',null,'Der richtige Claude-Skill. ',h('em',{text:'Sofort gefunden.'})),
     h('p',{class:'lead2',text:'Jeder Eintrag erklärt, wofür er gut ist, was er kann, die Idee dahinter und wie du ihn sicher einrichtest.'}),
-    h('div',{class:'stats'},h('span',null,h('b',{text:String(F.length)}),'im Fokus'),h('span',null,h('b',{text:String(rd)}),'selbst geprüft'),
+    h('div',{class:'stats'},h('span',null,h('b',{text:String(F.length)}),'im Fokus'),h('span',null,h('b',{text:String(rd)}),'README gelesen'),
       h('span',null,h('b',{text:String(ROUTES.length)}),'Routen'),h('span',null,h('b',{text:String(MOD_N())}),'Mods & Themes'))));
+  /* Sicherheitshinweis */
+  var W=DATA.warnung;
+  if(W&&new Date()<=new Date(W.bis+'T23:59:59'))wrap.appendChild(h('details',{class:'alert',id:'warnung'},
+    h('summary',null,h('span',{class:'al-i','aria-hidden':'true',text:'!'}),h('span',{class:'al-t'},h('b',{text:W.titel}),h('span',{text:W.kurz})),h('span',{class:'chev'},svgi(CHEV,16,2.4))),
+    h('div',{class:'al-b'},W.text.map(function(x){return h('p',{text:x})}),h('h4',{text:'So gehst du sicher'}),h('ul',null,W.schritte.map(function(x){return h('li',{text:x})})),
+      h('p',{class:'al-q'},'Stand '+fmtDate(W.stand)+'. Quellen: ',W.quellen.map(function(q,i){return h('span',null,i?', ':'',h('a',{href:q.url,target:'_blank',rel:'noopener',text:q.name}))})))));
   /* Feature */
   var MOD=SK.filter(function(e){return e.zwecke[0]==='mods'});
   var feat=h('button',{class:'feature',onclick:function(){goList('mods')}},featureArt(),
     h('div',{class:'f-top'},h('span',{class:'f-kick',text:'Neu in Claude Code'}),h('span',{class:'f-title',text:'Mods & Themes'})),
     h('div',{class:'f-bot'},h('span',{text:'Gib Claude deinen eigenen Look: bewegte Hintergründe, eigene Farben, Anzeigen für Limits und Kosten.'}),h('span',{class:'f-n',text:MOD.length+' Einträge'})));
   var side=h('div',{class:'fside'},
-    h('button',{class:'mini',onclick:function(){showRoute('claude-aufpimpen')}},h('span',{class:'f-kick',text:'Route'}),h('b',{text:'Claude Code aufpimpen'}),h('span',{text:'In fünf Schritten zum eigenen Look'}),h('span',{class:'stack'},ROUTES.filter(function(r){return r.id==='claude-aufpimpen'})[0].schritte.map(function(s){return aic(BYID[s.skill],36)}))),
+    h('button',{class:'mini',onclick:function(){showRoute('claude-aufpimpen')}},h('span',{class:'f-kick',text:'Route'}),h('b',{text:'Claude Code aufpimpen'}),h('span',{text:'In '+ROUTES.filter(function(r){return r.id==='claude-aufpimpen'})[0].schritte.length+' Schritten zum eigenen Look'}),h('span',{class:'stack'},ROUTES.filter(function(r){return r.id==='claude-aufpimpen'})[0].schritte.map(function(s){return aic(BYID[s.skill],36)}))),
     h('button',{class:'mini',onclick:function(){setView('finder')}},h('span',{class:'f-kick',text:'Finder'}),h('b',{text:'Welcher Skill passt zu mir?'}),h('span',{text:'Zwei Fragen, drei Vorschläge'}),h('span',{class:'stack'},['marketing','social','design','video'].map(function(z){return aic(z,36)}))));
   wrap.appendChild(h('div',{class:'fgrid'},feat,side));
   /* Schnellstart */
@@ -329,13 +335,13 @@ function renderStart(v){
     qs.appendChild(h('button',{onclick:function(){state.finder={step:2,goal:g[0],level:'terminal'};setView('finder')}},aic(g[0],22),h('span',{text:g[1]})))});
   wrap.appendChild(qs);
   /* Regale */
-  var FR=F.filter(function(e){return e.gelesen===DATA.stand&&e.zwecke[0]!=='mods'}).sort(function(a,b){return (b.stars||0)-(a.stars||0)});
-  if(FR.length){wrap.appendChild(shelfHead('Frisch eingetroffen','Diese Woche aufgenommen, README gelesen',function(){state.sort='neu';goList(null,'neu')}));wrap.appendChild(shelf(FR,{rows:true,sub:function(e){return ZW[e.zwecke[0]].t+(e.stars!=null?' · '+fmtStars(e.stars):'')}}))}
+  var FR=F.filter(function(e){return e.signale.indexOf('neu')>=0&&e.zwecke[0]!=='mods'}).sort(function(a,b){return b.aufgenommen.localeCompare(a.aufgenommen)||(b.stars||0)-(a.stars||0)}).slice(0,9);
+  if(FR.length){wrap.appendChild(shelfHead('Frisch eingetroffen','In den letzten zwei Wochen aufgenommen',function(){state.sort='neu';goList(null,'neu')}));wrap.appendChild(shelf(FR,{rows:true,sub:function(e){return ZW[e.zwecke[0]].t+(e.stars!=null?' · '+fmtStars(e.stars):'')}}))}
   var top=F.filter(function(e){return e.stars!=null&&e.zwecke[0]!=='mods'}).sort(function(a,b){return b.stars-a.stars}).slice(0,9);
   wrap.appendChild(shelfHead('Am beliebtesten','Nach GitHub-Sternen',function(){state.sort='stars';goList(null)}));
   wrap.appendChild(shelf(top,{rows:true,rank:true,sub:function(e){return fmtStars(e.stars)+' · '+ZW[e.zwecke[0]].t}}));
   var ups=F.filter(function(e){return e.signale.indexOf('aufsteiger')>=0}).sort(function(a,b){return ((b.wachstum||{}).wert||0)-((a.wachstum||{}).wert||0)}).slice(0,9);
-  if(ups.length){wrap.appendChild(shelfHead('Aufsteiger','Wachsen gerade am schnellsten',function(){goList(null,'aufsteiger')}));wrap.appendChild(shelf(ups,{rows:true,sub:function(e){var g=e.wachstum;return g?'+'+g.wert.toLocaleString('de-DE')+' '+(g.einheit==='Stars'?'Sterne':'Forks')+' pro Woche':ZW[e.zwecke[0]].t}}))}
+  if(ups.length){wrap.appendChild(shelfHead('Aufsteiger','Meiste neue Sterne pro Woche',function(){goList(null,'aufsteiger')}));wrap.appendChild(shelf(ups,{rows:true,sub:function(e){var g=e.wachstum;return g?'+'+g.wert.toLocaleString('de-DE')+' '+'Sterne pro Woche':ZW[e.zwecke[0]].t}}))}
   /* Routen */
   wrap.appendChild(shelfHead('Routen','Fertige Abfolgen für ein Ziel',function(){setView('routen')}));
   var rr=h('div',{class:'rshelf'});
@@ -435,10 +441,11 @@ function drawDrawer(e){
     if(e.installation.length)e.installation.forEach(function(t){body.appendChild(/^(\/|npx|pip|npm|git|curl|claude )/.test(t)?code(t):h('p',{text:t}))});
     else body.appendChild(h('p',{text:'Keine Schritte erfasst. Sieh auf der GitHub-Seite nach.'}));
     body.appendChild(h('div',{class:'note',text:'Lies Befehle und Skill-Dateien, bevor du sie ausführst. Skills und Mods können Code auf deinem Rechner starten.'}));
+    if(e.installation.some(function(t){return /npx skills add/.test(t)}))body.appendChild(h('div',{class:'note',text:'Übernimm den Befehl genau so. Auf skills.sh gab es im Dezember 2026 Tausende Fälschungen mit ähnlichen Namen. Echt ist nur '+(e.repo?'„'+e.repo+'“':'die oben verlinkte Quelle')+'.'}));
   }else{
     var gg2=h('div',{class:'group'});function fr(a,b){if(b)gg2.appendChild(h('div',{class:'row kv'},h('span',{text:a}),h('b',{text:b})))}
     fr('Sterne',fmtStars(e.stars)||'unbekannt');
-    if(e.wachstum)fr('Zuwachs','+'+e.wachstum.wert.toLocaleString('de-DE')+' '+e.wachstum.einheit+' pro Woche');
+    if(e.wachstum)fr('Zuwachs','+'+e.wachstum.wert.toLocaleString('de-DE')+' Sterne pro Woche (gerundet)');
     fr('Signale',e.signale.map(function(x){return SIGT[x]}).join(', '));fr('Lizenz',e.lizenz||'nicht erfasst');fr('Version',fmtDate(e.release));
     fr('Quelle',e.status==='gelesen'?'README gelesen'+(e.gelesen?' am '+fmtDate(e.gelesen):''):'nur aus Ranglisten, README nicht selbst gelesen');
     body.appendChild(gg2);
@@ -457,7 +464,7 @@ function syncHash(mode){var p=['ansicht='+state.view];if(state.sel)p.push('skill
   try{if(mode==='push'&&location.hash!==url)history.pushState(st,'',url);else history.replaceState(st,'',url)}catch(e){}}
 function readHash(){var o={};location.hash.replace(/^#/,'').split('&').forEach(function(p){var s=p.split('=');if(s[0])o[s[0]]=decodeURIComponent(s[1]||'')});return o}
 function theme(){var t=store('claski.theme')||'auto';var r=document.documentElement;if(t==='auto')r.removeAttribute('data-theme');else r.setAttribute('data-theme',t);
-  var p=$('themeIco');p.setAttribute('d',t==='dark'?'M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z':t==='light'?'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4':'M12 3a9 9 0 1 0 0 18z');
+  var p=$('themeIco');p.setAttribute('d',t==='dark'?'M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z':t==='light'?'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4':'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 5.2a6.8 6.8 0 0 1 0 13.6z');
   p.setAttribute('fill',t==='light'?'none':'currentColor');$('themeBtn').setAttribute('aria-label','Erscheinungsbild: '+(t==='dark'?'Dunkel':t==='light'?'Hell':'Automatisch'))}
 $('themeBtn').addEventListener('click',function(){var t=store('claski.theme')||'auto';store('claski.theme',t==='auto'?'dark':t==='dark'?'light':'auto');theme()});
 $('q').addEventListener('input',function(ev){state.q=ev.target.value;if(state.q&&state.view!=='liste'&&state.view!=='atlas'){setView('liste');$('q').focus()}else render(true)});

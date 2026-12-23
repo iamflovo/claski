@@ -45,7 +45,7 @@ Jeder Push auf `main` baut die Seite, legt sie in den Zweig `gh-pages` und verö
 |---|---|
 | `pages.yml` | baut die Seite mit App-Manifest und Icons und legt sie in den Zweig `gh-pages` |
 | `validate.yml` | prüft bei jedem Pull Request, ob die Daten gültig sind |
-| `refresh.yml` | aktualisiert montags die GitHub-Sterne und veröffentlicht die Seite neu |
+| `refresh.yml` | aktualisiert montags Sterne, Zuwächse und Signale und veröffentlicht die Seite neu |
 
 `refresh.yml` schreibt die neuen Sterne direkt nach `main` und baut die Seite gleich neu. Du kannst ihn unter **Actions → Sterne aktualisieren → Run workflow** auch von Hand starten.
 
@@ -56,15 +56,17 @@ Jeder Push auf `main` baut die Seite, legt sie in den Zweig `gh-pages` und verö
 | `data/skills.json` | alle Einträge |
 | `data/routes.json` | die Routen |
 | `data/skills.json` → `passt` | Paare, die gut zusammenpassen, jeweils mit Begründung |
+| `data/verlauf.json` | Sterne-Verlauf der letzten 45 Tage, automatisch gepflegt |
+| `data/skills.json` → `warnung` | Sicherheitshinweis auf der Startseite, läuft am Datum `bis` ab |
 | `data/schema.json` | Pflichtfelder und erlaubte Werte |
 
 Einen Eintrag hinzufügen: Eintrag ergänzen, `npm run build` ausführen. Die Regeln stehen in [CONTRIBUTING.md](CONTRIBUTING.md). Vorschläge gehen auch über ein Issue mit der Vorlage *Skill vorschlagen*.
 
 ## Wie verlässlich sind die Angaben?
 
-Jeder Eintrag ist gekennzeichnet: **README gelesen** (mit Datum) oder **nur Rangliste**. Letztere stammen aus Ranglisten und Verzeichnissen und wurden nicht selbst nachgelesen. Beispielanfragen sind Vorschläge, keine Zitate. Sterne und Zuwächse sind Momentaufnahmen.
+Jeder Eintrag ist gekennzeichnet: **README gelesen** (mit Datum) oder **nur Rangliste**. Letztere stammen aus Ranglisten und Verzeichnissen und wurden nicht selbst nachgelesen; seit Version 1.4.0 gibt es davon keine mehr. „README gelesen“ heißt nicht, dass der Code geprüft oder getestet wurde. Beispielanfragen sind Vorschläge, keine Zitate. Sterne und Zuwächse sind Momentaufnahmen.
 
-> **Sicherheit:** Skills, Plugins und Mods können Befehle auf deinem Rechner ausführen. Mods laufen mit deinen Rechten. Lies den Code, bevor du etwas installierst.
+> **Sicherheit:** Skills, Plugins und Mods können Befehle auf deinem Rechner ausführen. Mods laufen mit deinen Rechten. Lies den Code, bevor du etwas installierst. Im Dezember 2026 standen in den Ranglisten von skills.sh Tausende gefälschte Skills mit Schadsoftware ([Meldung von Vercel](https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh)): Installiere nur über den genauen Projektnamen, nie nach Rangliste.
 
 ## Aufbau
 
