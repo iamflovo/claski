@@ -76,7 +76,9 @@
     "design",
     "marketing"
    ],
-   "signale": [],
+   "signale": [
+    "kommend"
+   ],
    "kurz": "Macht Claude zum Identity-Designer: vom Briefing bis zu fertigen SVG-Logos und Markenregeln.",
    "idee": "Gute Logos entstehen aus Auswahl, nicht aus dem ersten Wurf. Der Skill arbeitet wie ein Designer: viele Ideen, ein Stopp zur Entscheidung, dann die Ausarbeitung.",
    "erklaerung": "Aus deinem Briefing entstehen 8 bis 12 Logo-Konzepte, drei davon als SVG. Erst wenn du eines wählst, baut der Skill das komplette Paket mit Favicon, App-Icon und Web-Manifest. Zwischendurch testet er das Logo auf 16 Pixel und in nur einer Farbe.",
@@ -111,9 +113,9 @@
      "text": "Arbeitet am besten mit einem Modell, das Bilder ansehen kann, weil es seine Entwürfe als PNG rendert und prüft. Für PNG- und ICO-Export braucht es einen Renderer wie cairosvg oder Inkscape. Die Referenz-Logos sind Marken ihrer Inhaber und nicht von der MIT-Lizenz abgedeckt."
     }
    ],
-   "stars": 9.8,
+   "stars": 9.9,
    "wachstum": {
-    "wert": 400,
+    "wert": 500,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -347,9 +349,9 @@
      "text": "Die Anzeige läuft auch im Browser eines iPhones, iPads oder alten Tablets im selben WLAN."
     }
    ],
-   "stars": 19.2,
+   "stars": 19.3,
    "wachstum": {
-    "wert": 2100,
+    "wert": 2200,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -406,9 +408,9 @@
      "text": "Der Lizenztyp stand im gelesenen Teil der Seite nicht. Prüfe die Datei LICENSE im Repository, bevor du Filme kommerziell nutzt."
     }
    ],
-   "stars": 32.1,
+   "stars": 32.2,
    "wachstum": {
-    "wert": 1900,
+    "wert": 2000,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -507,9 +509,9 @@
      "text": "Lizenz MIT, laut README auch kommerziell nutzbar. Die Schrift Patch Pixel im Ordner gallery/fonts ist nicht von der MIT-Lizenz abgedeckt, Details stehen in NOTICE.md. Eigene Effekte legst du mit node tools/new.mjs an."
     }
    ],
-   "stars": 13.7,
+   "stars": 13.8,
    "wachstum": {
-    "wert": 700,
+    "wert": 800,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -660,9 +662,9 @@
      "text": "Claude kann Anfragen zu Angriffstechniken standardmäßig blockieren. Die README verweist auf das kostenlose, antragsbasierte Cyber Verification Program und rät davon ab, Anfragen umzuformulieren. Die Hunt-Skills stammen laut Seite aus 681 offengelegten HackerOne-Berichten. Lizenz: Code MIT, Inhalte CC BY 4.0 mit Namensnennung."
     }
    ],
-   "stars": 40.4,
+   "stars": 40.5,
    "wachstum": {
-    "wert": 1600,
+    "wert": 1700,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -717,9 +719,9 @@
      "text": "Von HeyGen, Lizenz Apache 2.0. Es gibt außerdem HyperFrames Studio, einen KI-Videoeditor im Browser oder als App."
     }
    ],
-   "stars": 112.2,
+   "stars": 112.3,
    "wachstum": {
-    "wert": 4500,
+    "wert": 4600,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -774,9 +776,9 @@
      "text": "Lizenz Apache 2.0. Für den Code ist es ein Werkzeug, für dich nützlich vor allem für Ablauf- und Prozessdiagramme."
     }
    ],
-   "stars": 113.4,
+   "stars": 113.5,
    "wachstum": {
-    "wert": 2200,
+    "wert": 2300,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -829,9 +831,9 @@
      "text": "Das Projekt wird vorab gelesen, nach fehlendem Material wie Fotos und Zahlen wird einmal gefragt. Das Hero-Element wird zuerst gebaut und geprüft. Am Ende prüft ein Subagent mit frischem Kontext. Das Ergebnis ist eigenständiges HTML und CSS. Lizenz MIT, die Fotos haben eigene Lizenzen und werden genannt."
     }
    ],
-   "stars": 72.1,
+   "stars": 72.2,
    "wachstum": {
-    "wert": 1400,
+    "wert": 1500,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -887,9 +889,9 @@
      "text": "Briefing als Markdown oder JSON, optional mit lokaler Datenbank für wiederkehrende Auswertungen. Lizenz MIT. Die Beispiele in der README (Meeting-Vorbereitung, Produktvergleiche) habe ich nicht unabhängig geprüft."
     }
    ],
-   "stars": 86.8,
+   "stars": 86.9,
    "wachstum": {
-    "wert": 1900,
+    "wert": 2000,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -944,9 +946,9 @@
      "text": "Alternativ: npx skills add cathrynlavery/diagram-design. Das Plugin bringt laut README Updates und die Slash-Befehle mit."
     }
    ],
-   "stars": 83.6,
+   "stars": 83.7,
    "wachstum": {
-    "wert": 1200,
+    "wert": 1300,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1000,9 +1002,9 @@
      "text": "Lizenz MIT. Für Claude.ai oder Desktop macht die README keine Angaben. Gedacht für Softwareprojekte, für Marketing oder Texte bringt es dir wenig."
     }
    ],
-   "stars": 342.4,
+   "stars": 342.5,
    "wachstum": {
-    "wert": 3500,
+    "wert": 3600,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1059,9 +1061,9 @@
      "text": "Lizenz MIT. Pro Agent nur einen Installationsweg wählen, sonst sind alle Skills doppelt. Es gibt auch Wege für Codex, Copilot, Gemini CLI und andere über npx skills. Einige Skills wie grill-me, handoff und research sind auch ohne Programmieren nützlich, laufen aber in einem Coding-Agenten."
     }
    ],
-   "stars": 355.4,
+   "stars": 355.6,
    "wachstum": {
-    "wert": 6500,
+    "wert": 6700,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1118,9 +1120,9 @@
      "text": "Lizenz MIT. Am besten unterstützt ist Claude Code, daneben gibt es Plugins für Codex und Qoder und eingeschränkte Adapter für Cursor, Gemini, Copilot und weitere. Wegen der Größe lieber erst das minimale Profil probieren."
     }
    ],
-   "stars": 326.9,
+   "stars": 327,
    "wachstum": {
-    "wert": 3200,
+    "wert": 3300,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1174,9 +1176,9 @@
      "text": "Beziehe es nur über DietrichGebert/ponytail auf GitHub oder @dietrichgebert/ponytail auf npm. Laut README enthält das Original keine .exe- oder .dll-Dateien. Kopien mit solchen Dateien stammen nicht von den Autoren."
     }
    ],
-   "stars": 218.3,
+   "stars": 218.4,
    "wachstum": {
-    "wert": 4000,
+    "wert": 4100,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1200,9 +1202,7 @@
    "zwecke": [
     "dev"
    ],
-   "signale": [
-    "aufsteiger"
-   ],
+   "signale": [],
    "kurz": "Claude antwortet knapp, Code und Befehle bleiben exakt. Dazu werden Logs und Webseiten vor dem Lesen komprimiert. Die Einsparungen schwanken laut README stark.",
    "idee": "Wenn Claude knapper antwortet und Eingaben vor dem Lesen komprimiert werden, sinkt der Tokenverbrauch.",
    "erklaerung": "Claude antwortet knapp, Code und Befehle bleiben exakt. Dazu werden Logs und Webseiten vor dem Lesen komprimiert. Wie viel das spart, schwankt laut README stark, bei Abrechnung pro Anfrage bringen kürzere Antworten kaum etwas.",
@@ -1286,9 +1286,9 @@
      "text": "Lizenz MIT. Es gibt zusätzlich eine kostenpflichtige Premium-Version mit Markenidentität und Logodesign, die nicht im Repository liegt."
     }
    ],
-   "stars": 167.3,
+   "stars": 167.6,
    "wachstum": {
-    "wert": 3000,
+    "wert": 3300,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1342,9 +1342,9 @@
      "text": "Die genaue Liste der Einzel-Skills stand auf der geprüften Seite nicht vollständig. Sie findest du im Ordner skills/ des Repos. Dort liegen außerdem die Spezifikation für Agent Skills und eine Vorlage für eigene Skills."
     }
    ],
-   "stars": 210.9,
+   "stars": 211,
    "wachstum": {
-    "wert": 2300,
+    "wert": 2400,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1459,9 +1459,9 @@
      "text": "Lizenz MIT. Die genannten Messwerte stammen aus November 2026, vor Änderungen vom 2. Dezember, und sind laut README noch nicht neu gemessen."
     }
    ],
-   "stars": 145.4,
+   "stars": 145.5,
    "wachstum": {
-    "wert": 1100,
+    "wert": 1200,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1484,7 +1484,7 @@
     "design"
    ],
    "signale": [
-    "meistgenutzt"
+    "aufsteiger"
    ],
    "kurz": "24 Befehle und 63 Prüfregeln, die Frontend-Arbeit vom Standard-Look wegführen.",
    "idee": "Gutes Design ist oft Feinschliff mit klaren Begriffen: kühner, ruhiger, klarer. Impeccable macht daraus Befehle.",
@@ -1513,9 +1513,9 @@
      "text": "Lizenz Apache-2.0. Das Projekt entstand aus Anthropics Skill frontend-design. Es schreibt Dateien wie PRODUCT.md und DESIGN.md in dein Projekt."
     }
    ],
-   "stars": 129.7,
+   "stars": 129.8,
    "wachstum": {
-    "wert": 2600,
+    "wert": 2700,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1673,9 +1673,9 @@
      "text": "Version 2.6, Lizenz MIT. Kein Konto und kein API-Schlüssel nötig. In claude.ai lässt sich das Repo unter Customize, Plugins als Marktplatz hinzufügen. Prüfe nur eigene, vertrauenswürdige Projekte: Die Seite führt beim Check ihre Skripte aus."
     }
    ],
-   "stars": 132.5,
+   "stars": 132.6,
    "wachstum": {
-    "wert": 2700,
+    "wert": 2800,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1779,9 +1779,9 @@
      "text": "SKILL.md auf GitHub öffnen, den Text in den Chat kopieren und deinen Entwurf darunter einfügen."
     }
    ],
-   "stars": 83.6,
+   "stars": 83.7,
    "wachstum": {
-    "wert": 2300,
+    "wert": 2400,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -2056,9 +2056,9 @@
      "text": "Ob das Wechseln zwischen Abos mit den Nutzungsbedingungen der Anbieter vereinbar ist, behandelt die Seite nicht. Das solltest du selbst prüfen, bevor du es einsetzt. Installation über usemagpie.ai, ein curl-Skript, go install oder Docker."
     }
    ],
-   "stars": 51.3,
+   "stars": 51.4,
    "wachstum": {
-    "wert": 1900,
+    "wert": 2000,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -2115,9 +2115,9 @@
      "text": "Die README enthält Sponsorenhinweise, die nicht Teil des Skills sind. Die Zahl der Stile nennt sie mit 16, die Metadaten mit über 20. Die Rangliste meldete +275 Stars an einem Tag."
     }
    ],
-   "stars": 13.2,
+   "stars": 13.3,
    "wachstum": {
-    "wert": 1200,
+    "wert": 1300,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -3274,7 +3274,7 @@
     "neu",
     "aufsteiger"
    ],
-   "stars": 21.1,
+   "stars": 21.2,
    "lizenz": null,
    "kurz": "Zerlegt jedes Video Einstellung für Einstellung: gefilmt, KI oder Code, und wie man es nachbaut.",
    "idee": "Wer verstehen will, warum ein Video wirkt, muss es zerlegen. Das übernimmt der Agent, Schnitt für Schnitt.",
@@ -3302,7 +3302,7 @@
    "url": null,
    "fokus": true,
    "wachstum": {
-    "wert": 1600,
+    "wert": 1700,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -3470,7 +3470,7 @@
     "aufsteiger",
     "kommend"
    ],
-   "stars": 9,
+   "stars": 9.1,
    "lizenz": null,
    "kurz": "Lässt den Agenten eine Funktion planen, bauen, selbst ausprobieren und formal prüfen, bis sie wirklich funktioniert.",
    "idee": "„Fertig“ heißt erst fertig, wenn der neue Knopf auch tut, was er soll.",
@@ -3499,7 +3499,7 @@
    "url": null,
    "fokus": true,
    "wachstum": {
-    "wert": 1600,
+    "wert": 1700,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -3769,7 +3769,7 @@
    "signale": [
     "neu"
    ],
-   "stars": 43.9,
+   "stars": 44,
    "stufe": "terminal",
    "kurz": "Hält lange Werkzeug-Ausgaben aus dem Kontext heraus: Claude bekommt nur den Teil, den es braucht.",
    "idee": "Jede Datei, jeder Befehl und jede Webseite landet sonst komplett im Gedächtnis von Claude. Context Mode legt das ab und gibt nur das Nötige zurück, damit lange Sitzungen nicht volllaufen.",
@@ -4013,7 +4013,7 @@
    "signale": [
     "neu"
    ],
-   "stars": null,
+   "stars": 38.6,
    "stufe": "einfach",
    "id": "knowledge-work-plugins",
    "name": "Knowledge Work Plugins",
@@ -4110,9 +4110,10 @@
     }
    ],
    "signale": [
-    "neu"
+    "neu",
+    "meistgenutzt"
    ],
-   "stars": null,
+   "stars": 164.1,
    "stufe": "terminal",
    "id": "graphify",
    "name": "Graphify",
@@ -4160,7 +4161,7 @@
    "signale": [
     "neu"
    ],
-   "stars": null,
+   "stars": 28.7,
    "stufe": "terminal",
    "id": "planning-with-files",
    "name": "planning-with-files",
@@ -4206,7 +4207,7 @@
    "signale": [
     "neu"
    ],
-   "stars": null,
+   "stars": 0.588,
    "stufe": "terminal",
    "id": "prismantis",
    "name": "prismantis",
