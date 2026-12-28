@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23",
+ "stand": "2026-12-28",
  "skills": [
   {
    "id": "claude-seo",
@@ -51,7 +51,7 @@
      "text": "30 Teil-Skills und 20 spezialisierte Agenten. Ein volles Audit verbraucht deutlich mehr von deinem Claude-Kontingent als die Prüfung einer einzelnen Seite. Ohne Google-API-Schlüssel sind die Ladezeit-Werte Laborschätzungen."
     }
    ],
-   "stars": 36.6,
+   "stars": 37.1,
    "wachstum": {
     "wert": 600,
     "einheit": "Stars",
@@ -76,9 +76,7 @@
     "design",
     "marketing"
    ],
-   "signale": [
-    "kommend"
-   ],
+   "signale": [],
    "kurz": "Macht Claude zum Identity-Designer: vom Briefing bis zu fertigen SVG-Logos und Markenregeln.",
    "idee": "Gute Logos entstehen aus Auswahl, nicht aus dem ersten Wurf. Der Skill arbeitet wie ein Designer: viele Ideen, ein Stopp zur Entscheidung, dann die Ausarbeitung.",
    "erklaerung": "Aus deinem Briefing entstehen 8 bis 12 Logo-Konzepte, drei davon als SVG. Erst wenn du eines wählst, baut der Skill das komplette Paket mit Favicon, App-Icon und Web-Manifest. Zwischendurch testet er das Logo auf 16 Pixel und in nur einer Farbe.",
@@ -113,9 +111,9 @@
      "text": "Arbeitet am besten mit einem Modell, das Bilder ansehen kann, weil es seine Entwürfe als PNG rendert und prüft. Für PNG- und ICO-Export braucht es einen Renderer wie cairosvg oder Inkscape. Die Referenz-Logos sind Marken ihrer Inhaber und nicht von der MIT-Lizenz abgedeckt."
     }
    ],
-   "stars": 9.9,
+   "stars": 10.1,
    "wachstum": {
-    "wert": 500,
+    "wert": 300,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -174,7 +172,7 @@
      "text": "Remotion selbst hat eine besondere Lizenz. Firmen können für kommerzielle Nutzung eine Lizenz brauchen. Prüfe remotion.dev/license, bevor ihr es im Betrieb einsetzt. Der Skill läuft sonst nur sinnvoll mit Node und einem Remotion-Projekt."
     }
    ],
-   "stars": 10.1,
+   "stars": 10.5,
    "wachstum": {
     "wert": 600,
     "einheit": "Stars",
@@ -231,9 +229,9 @@
      "text": "Entweder die Desktop-App aus den Releases (bringt einen eigenen Agenten mit) oder der Skill im eigenen Agenten. Die Skill-Variante braucht Node 22.2 oder neuer und ffmpeg."
     }
    ],
-   "stars": 11.1,
+   "stars": 11.5,
    "wachstum": {
-    "wert": 300,
+    "wert": 500,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -286,7 +284,7 @@
      "text": "Braucht keinen Build-Schritt, nur einen Browser. Die meisten Befehle sind auf Entwickler-Aufgaben ausgelegt. Für dich interessant sind vor allem die Slides und die aufbereiteten Tabellen."
     }
    ],
-   "stars": 11.9,
+   "stars": 12,
    "wachstum": {
     "wert": 100,
     "einheit": "Stars",
@@ -310,9 +308,7 @@
    "zwecke": [
     "extra"
    ],
-   "signale": [
-    "kommend"
-   ],
+   "signale": [],
    "kurz": "Macht ein altes Android-Handy zum Zusatzdisplay mit Systemwerten, KI-Sitzungen und Touch-Tasten.",
    "idee": "Aus einem alten Handy wird ein Zusatzdisplay, das zeigt, was Computer und KI gerade tun.",
    "erklaerung": "Das Handy zeigt CPU, GPU, RAM und Netzwerk des Computers sowie Status und Kontingent von Claude Code und Codex. Dazu gibt es Touch-Tasten für Apps, Makros, Audio und OBS, außerdem Uhr, Wetter, Kalender, Notizen und Timer. Eine Android-App mit Desktop-Agent, kein Skill im engeren Sinn.",
@@ -349,9 +345,9 @@
      "text": "Die Anzeige läuft auch im Browser eines iPhones, iPads oder alten Tablets im selben WLAN."
     }
    ],
-   "stars": 19.3,
+   "stars": 20.5,
    "wachstum": {
-    "wert": 2200,
+    "wert": 1700,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -408,9 +404,9 @@
      "text": "Der Lizenztyp stand im gelesenen Teil der Seite nicht. Prüfe die Datei LICENSE im Repository, bevor du Filme kommerziell nutzt."
     }
    ],
-   "stars": 32.2,
+   "stars": 34.1,
    "wachstum": {
-    "wert": 2000,
+    "wert": 2600,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -432,9 +428,7 @@
    "zwecke": [
     "dev"
    ],
-   "signale": [
-    "kommend"
-   ],
+   "signale": [],
    "kurz": "Schreibt Apps schrittweise in Rust um und prüft jeden Schritt gegen das Original.",
    "idee": "Große Umschreibungen scheitern, wenn man alles auf einmal will. Hier wird Stück für Stück portiert und jede Etappe gegen das Original geprüft.",
    "erklaerung": "rust-anything setzt eine App in kleinen Schritten in Rust um. Das Gate prüft, ob ein Port abgeschlossen ist. Unterstützt sind elf Ausgangssprachen von TypeScript bis PowerShell. Ein Kommandozeilenwerkzeug für Entwickler, kein reiner Skill.",
@@ -457,9 +451,9 @@
      "text": "Laut README wird jeder Schritt gegen das Original geprüft. Wie der Vergleich technisch läuft, steht nicht im gelesenen Text. Die Installationsschritte und Befehle für Agenten stehen in der Datei rustanything.ai/llms.txt, die ich nicht gelesen habe. Lizenz MIT oder Apache-2.0 nach Wahl. Ports und generierter Code in deinem Repository gehören dir."
     }
    ],
-   "stars": 18.1,
+   "stars": 18.6,
    "wachstum": {
-    "wert": 1100,
+    "wert": 800,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -509,9 +503,9 @@
      "text": "Lizenz MIT, laut README auch kommerziell nutzbar. Die Schrift Patch Pixel im Ordner gallery/fonts ist nicht von der MIT-Lizenz abgedeckt, Details stehen in NOTICE.md. Eigene Effekte legst du mit node tools/new.mjs an."
     }
    ],
-   "stars": 13.8,
+   "stars": 14.4,
    "wachstum": {
-    "wert": 800,
+    "wert": 900,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -561,7 +555,7 @@
      "text": "Statt trading-skills-analysis gibt es auch trading-skills-screeners, trading-skills-backtesting und trading-skills-portfolio."
     }
    ],
-   "stars": 11.2,
+   "stars": 11.3,
    "wachstum": {
     "wert": 200,
     "einheit": "Stars",
@@ -632,9 +626,7 @@
    "zwecke": [
     "security"
    ],
-   "signale": [
-    "aufsteiger"
-   ],
+   "signale": [],
    "kurz": "Bug-Hunting- und Red-Team-Paket mit 85 Skills, 16 Slash-Commands und Burp-Anbindung.",
    "idee": "Sicherheitsleute folgen Methoden. Als Skills festgehalten, kann Claude dieselbe Methode auf ein erlaubtes Ziel anwenden.",
    "erklaerung": "85 Skills decken Web-Schwachstellen, Unternehmensplattformen, Recon, Berichte und Methodik ab, dazu 16 Befehle wie /hunt, /recon und /report. Die Hunt-Skills stammen laut README aus 681 offengelegten HackerOne-Berichten. Gedacht nur für Ziele mit schriftlicher Testerlaubnis.",
@@ -662,9 +654,9 @@
      "text": "Claude kann Anfragen zu Angriffstechniken standardmäßig blockieren. Die README verweist auf das kostenlose, antragsbasierte Cyber Verification Program und rät davon ab, Anfragen umzuformulieren. Die Hunt-Skills stammen laut Seite aus 681 offengelegten HackerOne-Berichten. Lizenz: Code MIT, Inhalte CC BY 4.0 mit Namensnennung."
     }
    ],
-   "stars": 40.5,
+   "stars": 41.2,
    "wachstum": {
-    "wert": 1700,
+    "wert": 1100,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -719,9 +711,9 @@
      "text": "Von HeyGen, Lizenz Apache 2.0. Es gibt außerdem HyperFrames Studio, einen KI-Videoeditor im Browser oder als App."
     }
    ],
-   "stars": 112.3,
+   "stars": 115.4,
    "wachstum": {
-    "wert": 4600,
+    "wert": 4000,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -776,9 +768,9 @@
      "text": "Lizenz Apache 2.0. Für den Code ist es ein Werkzeug, für dich nützlich vor allem für Ablauf- und Prozessdiagramme."
     }
    ],
-   "stars": 113.5,
+   "stars": 114.9,
    "wachstum": {
-    "wert": 2300,
+    "wert": 2000,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -800,9 +792,7 @@
    "zwecke": [
     "design"
    ],
-   "signale": [
-    "aufsteiger"
-   ],
+   "signale": [],
    "kurz": "Design-Skill, der verhindern soll, dass Ergebnisse nach KI aussehen.",
    "idee": "KI-Seiten sehen oft gleich aus. Hallmark erzwingt eine Entscheidung für ein Material und prüft das Ergebnis im Browser auf typische KI-Muster.",
    "erklaerung": "Der Skill wählt aus 50 Materialien drei aus, baut die Seite um das Ziel der Besucher und prüft sie im Browser. Echte Fotos stammen aus 755 Wikimedia-Commons-Bildern mit Quellenangabe. /hallmark redesign überarbeitet eine bestehende Seite, /hallmark audit liefert nur einen Bericht.",
@@ -831,7 +821,7 @@
      "text": "Das Projekt wird vorab gelesen, nach fehlendem Material wie Fotos und Zahlen wird einmal gefragt. Das Hero-Element wird zuerst gebaut und geprüft. Am Ende prüft ein Subagent mit frischem Kontext. Das Ergebnis ist eigenständiges HTML und CSS. Lizenz MIT, die Fotos haben eigene Lizenzen und werden genannt."
     }
    ],
-   "stars": 72.2,
+   "stars": 73.3,
    "wachstum": {
     "wert": 1500,
     "einheit": "Stars",
@@ -889,9 +879,9 @@
      "text": "Briefing als Markdown oder JSON, optional mit lokaler Datenbank für wiederkehrende Auswertungen. Lizenz MIT. Die Beispiele in der README (Meeting-Vorbereitung, Produktvergleiche) habe ich nicht unabhängig geprüft."
     }
    ],
-   "stars": 86.9,
+   "stars": 88.3,
    "wachstum": {
-    "wert": 2000,
+    "wert": 1900,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -946,9 +936,9 @@
      "text": "Alternativ: npx skills add cathrynlavery/diagram-design. Das Plugin bringt laut README Updates und die Slash-Befehle mit."
     }
    ],
-   "stars": 83.7,
+   "stars": 84.4,
    "wachstum": {
-    "wert": 1300,
+    "wert": 1100,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1002,9 +992,9 @@
      "text": "Lizenz MIT. Für Claude.ai oder Desktop macht die README keine Angaben. Gedacht für Softwareprojekte, für Marketing oder Texte bringt es dir wenig."
     }
    ],
-   "stars": 342.5,
+   "stars": 344.8,
    "wachstum": {
-    "wert": 3600,
+    "wert": 3200,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1061,9 +1051,9 @@
      "text": "Lizenz MIT. Pro Agent nur einen Installationsweg wählen, sonst sind alle Skills doppelt. Es gibt auch Wege für Codex, Copilot, Gemini CLI und andere über npx skills. Einige Skills wie grill-me, handoff und research sind auch ohne Programmieren nützlich, laufen aber in einem Coding-Agenten."
     }
    ],
-   "stars": 355.6,
+   "stars": 359.1,
    "wachstum": {
-    "wert": 6700,
+    "wert": 4800,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1120,9 +1110,9 @@
      "text": "Lizenz MIT. Am besten unterstützt ist Claude Code, daneben gibt es Plugins für Codex und Qoder und eingeschränkte Adapter für Cursor, Gemini, Copilot und weitere. Wegen der Größe lieber erst das minimale Profil probieren."
     }
    ],
-   "stars": 327,
+   "stars": 330.8,
    "wachstum": {
-    "wert": 3300,
+    "wert": 4800,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1176,9 +1166,9 @@
      "text": "Beziehe es nur über DietrichGebert/ponytail auf GitHub oder @dietrichgebert/ponytail auf npm. Laut README enthält das Original keine .exe- oder .dll-Dateien. Kopien mit solchen Dateien stammen nicht von den Autoren."
     }
    ],
-   "stars": 218.4,
+   "stars": 220.9,
    "wachstum": {
-    "wert": 4100,
+    "wert": 3400,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1235,9 +1225,9 @@
      "text": "Lizenz Apache 2.0. Wer vor Version 4.0 installiert hat, nutzt @latest, sonst gewinnt die alte Kopie. Für Claude im Web, Mobil und Cowork ist die Einrichtung laut README noch nicht Ende-zu-Ende getestet."
     }
    ],
-   "stars": 128.3,
+   "stars": 129.2,
    "wachstum": {
-    "wert": 1300,
+    "wert": 1200,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1286,9 +1276,9 @@
      "text": "Lizenz MIT. Es gibt zusätzlich eine kostenpflichtige Premium-Version mit Markenidentität und Logodesign, die nicht im Repository liegt."
     }
    ],
-   "stars": 167.6,
+   "stars": 174.4,
    "wachstum": {
-    "wert": 3300,
+    "wert": 8100,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1342,9 +1332,9 @@
      "text": "Die genaue Liste der Einzel-Skills stand auf der geprüften Seite nicht vollständig. Sie findest du im Ordner skills/ des Repos. Dort liegen außerdem die Spezifikation für Agent Skills und eine Vorlage für eigene Skills."
     }
    ],
-   "stars": 211,
+   "stars": 213,
    "wachstum": {
-    "wert": 2400,
+    "wert": 2600,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1459,9 +1449,9 @@
      "text": "Lizenz MIT. Die genannten Messwerte stammen aus November 2026, vor Änderungen vom 2. Dezember, und sind laut README noch nicht neu gemessen."
     }
    ],
-   "stars": 145.5,
+   "stars": 146.2,
    "wachstum": {
-    "wert": 1200,
+    "wert": 1000,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1513,9 +1503,9 @@
      "text": "Lizenz Apache-2.0. Das Projekt entstand aus Anthropics Skill frontend-design. Es schreibt Dateien wie PRODUCT.md und DESIGN.md in dein Projekt."
     }
    ],
-   "stars": 129.8,
+   "stars": 132,
    "wachstum": {
-    "wert": 2700,
+    "wert": 2900,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1567,9 +1557,9 @@
      "text": "Das Gedächtnis greift erst ab der zweiten Sitzung eines Projekts. Screenshots werden standardmäßig lokal gespeichert. Mit npx claude-mem doctor prüfst du die Installation. npm install -g claude-mem reicht nicht, das installiert nur das SDK. Lizenz Apache 2.0, die Grenze zu kommerziellen Teilen steht in docs/ip-boundary.md."
     }
    ],
-   "stars": 123.9,
+   "stars": 124.4,
    "wachstum": {
-    "wert": 800,
+    "wert": 700,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1622,7 +1612,7 @@
      "text": "Lizenz MIT. In Claude Code heißt der Review-Befehl /agent-skills:review, weil /review schon eingebaut ist. Eine Einzel-Installation per npx kopiert den Ordner references nicht, dann fehlen einige gemeinsame Checklisten. Für Marketing und Texte bringt es wenig, es ist ein Programmier-Werkzeug."
     }
    ],
-   "stars": 126.3,
+   "stars": 127.1,
    "wachstum": {
     "wert": 1100,
     "einheit": "Stars",
@@ -1673,9 +1663,9 @@
      "text": "Version 2.6, Lizenz MIT. Kein Konto und kein API-Schlüssel nötig. In claude.ai lässt sich das Repo unter Customize, Plugins als Marktplatz hinzufügen. Prüfe nur eigene, vertrauenswürdige Projekte: Die Seite führt beim Check ihre Skripte aus."
     }
    ],
-   "stars": 132.6,
+   "stars": 134.5,
    "wachstum": {
-    "wert": 2800,
+    "wert": 2600,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1723,9 +1713,9 @@
      "text": "Für optionale Kanäle wird eine bestehende Anmeldung aus Chrome in einen Hintergrundbrowser kopiert, meist ist das dein Hauptkonto. Die README empfiehlt ein Zweitkonto, weil Plattformen automatisierte Zugriffe einschränken können. Schlüssel nie im Chat teilen. Lizenz MIT."
     }
    ],
-   "stars": 123,
+   "stars": 128.1,
    "wachstum": {
-    "wert": 1900,
+    "wert": 5500,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1779,9 +1769,9 @@
      "text": "SKILL.md auf GitHub öffnen, den Text in den Chat kopieren und deinen Entwurf darunter einfügen."
     }
    ],
-   "stars": 83.7,
+   "stars": 85.3,
    "wachstum": {
-    "wert": 2400,
+    "wert": 2200,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1835,9 +1825,9 @@
      "text": "Der Skill läuft in Claude, die erzeugten Prompts nutzt du überall. Lizenz MIT."
     }
    ],
-   "stars": 17.4,
+   "stars": 17.5,
    "wachstum": {
-    "wert": 400,
+    "wert": 200,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -1946,9 +1936,9 @@
      "text": "Die README nennt Partner (Converly, Ploy, AISA, Omnia, Livestorm) und sagt, sie beeinflussen die Empfehlungen der Kern-Skills nicht. Beim Wechsel von Version 1 auf 2 wurden 17 Skills umbenannt. Ein Begleitguide „Coding for Marketers“ ist verlinkt."
     }
    ],
-   "stars": 67.9,
+   "stars": 69,
    "wachstum": {
-    "wert": 1300,
+    "wert": 1500,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -2003,7 +1993,7 @@
      "text": "Die Seite zählt 13 Skills, andere Ranglisten nennen 11. Der Key kommt von einem externen Anbieter, deine Suchanfragen laufen also über dessen Dienst."
     }
    ],
-   "stars": 10,
+   "stars": 10.3,
    "wachstum": {
     "wert": 400,
     "einheit": "Stars",
@@ -2056,7 +2046,7 @@
      "text": "Ob das Wechseln zwischen Abos mit den Nutzungsbedingungen der Anbieter vereinbar ist, behandelt die Seite nicht. Das solltest du selbst prüfen, bevor du es einsetzt. Installation über usemagpie.ai, ein curl-Skript, go install oder Docker."
     }
    ],
-   "stars": 51.4,
+   "stars": 53,
    "wachstum": {
     "wert": 2000,
     "einheit": "Stars",
@@ -2085,6 +2075,7 @@
     "social"
    ],
    "signale": [
+    "aufsteiger",
     "kommend"
    ],
    "kurz": "Skill, der aus einem Skript, Thema, Artikel oder Link animierte Strichmännchen-Videos erstellt.",
@@ -2115,9 +2106,9 @@
      "text": "Die README enthält Sponsorenhinweise, die nicht Teil des Skills sind. Die Zahl der Stile nennt sie mit 16, die Metadaten mit über 20. Die Rangliste meldete +275 Stars an einem Tag."
     }
    ],
-   "stars": 13.3,
+   "stars": 15.1,
    "wachstum": {
-    "wert": 1300,
+    "wert": 2100,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -2161,9 +2152,9 @@
      "text": "Der Skill gehört zur skills-CLI von Vercel, die Skills für viele Agenten installiert."
     }
    ],
-   "stars": 44.7,
+   "stars": 45.5,
    "wachstum": {
-    "wert": 800,
+    "wert": 1000,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -2188,7 +2179,7 @@
    "signale": [
     "meistgenutzt"
    ],
-   "stars": 242.7,
+   "stars": 243.6,
    "lizenz": "MIT",
    "gelesen": "2026-11-30",
    "kurz": "Eine CLAUDE.md mit vier Grundsätzen, die Claude beim Programmieren weniger vorschnell und weniger ausufernd machen.",
@@ -2217,7 +2208,7 @@
    "fokus": true,
    "url": null,
    "wachstum": {
-    "wert": 1200,
+    "wert": 1300,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -2236,7 +2227,7 @@
     "extra"
    ],
    "signale": [],
-   "stars": 67.5,
+   "stars": 68,
    "lizenz": "MIT",
    "gelesen": "2026-11-27",
    "kurz": "Zehn Regeln, damit Claude kurz, nummeriert und mit klarem nächsten Schritt antwortet.",
@@ -2263,7 +2254,7 @@
    "fokus": true,
    "url": null,
    "wachstum": {
-    "wert": 800,
+    "wert": 700,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -2284,7 +2275,7 @@
     "office"
    ],
    "signale": [],
-   "stars": 31.6,
+   "stars": 31.7,
    "lizenz": "MIT",
    "gelesen": "2026-10-25",
    "kurz": "Riesige Sammlung mit rund 400 Skills in 20 Bereichen, darunter 50 Marketing- und 46 Führungs-Skills.",
@@ -2313,7 +2304,7 @@
    "fokus": true,
    "url": null,
    "wachstum": {
-    "wert": 300,
+    "wert": 200,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -2332,7 +2323,7 @@
     "dev"
    ],
    "signale": [],
-   "stars": 15.4,
+   "stars": 15.5,
    "lizenz": "MIT",
    "gelesen": "2026-11-03",
    "kurz": "98 Skills in 23 Kategorien für KI-Forschung, vom Training bis zur Auswertung.",
@@ -2358,7 +2349,7 @@
    "fokus": true,
    "url": null,
    "wachstum": {
-    "wert": 100,
+    "wert": 200,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -2379,7 +2370,7 @@
     "social"
    ],
    "signale": [],
-   "stars": 19.8,
+   "stars": 19.9,
    "lizenz": "MIT",
    "gelesen": "2026-11-22",
    "kurz": "Findet und entfernt typische KI-Floskeln aus Texten und bewertet das Ergebnis in fünf Dimensionen.",
@@ -2427,7 +2418,7 @@
     "office"
    ],
    "signale": [],
-   "stars": 35,
+   "stars": 35.2,
    "lizenz": "MIT",
    "gelesen": "2026-11-01",
    "kurz": "Baut Präsentationen als HTML-Seiten, mit drei Stilvorschauen zur Auswahl und PPTX-Umwandlung.",
@@ -2455,7 +2446,7 @@
    "fokus": true,
    "url": null,
    "wachstum": {
-    "wert": 400,
+    "wert": 300,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -2475,7 +2466,7 @@
     "design"
    ],
    "signale": [],
-   "stars": 36.2,
+   "stars": 36.5,
    "lizenz": "MIT",
    "gelesen": "2026-11-05",
    "kurz": "Offizielle Skills von Vercel für React, Web-Design-Prüfung, Schreibstil und Deployment.",
@@ -2525,7 +2516,7 @@
    "fokus": true,
    "url": null,
    "wachstum": {
-    "wert": 200,
+    "wert": 300,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -2587,7 +2578,7 @@
     "dev"
    ],
    "signale": [],
-   "stars": 9.1,
+   "stars": 9.2,
    "lizenz": "CC-BY-SA-4.0",
    "gelesen": "2026-10-18",
    "kurz": "Sicherheits-Skills der Beratungsfirma Trail of Bits für Code-Analyse und Review.",
@@ -2632,7 +2623,7 @@
     "skills"
    ],
    "signale": [],
-   "stars": 15.5,
+   "stars": 15.6,
    "lizenz": "MIT",
    "gelesen": "2026-12-05",
    "kurz": "Macht aus Dokus, Repositories und PDFs fertige Skill-Pakete.",
@@ -2657,7 +2648,11 @@
    ],
    "fokus": true,
    "url": null,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 100,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "status": "gelesen",
    "hinweise": [],
@@ -2720,8 +2715,11 @@
     "social",
     "texte"
    ],
-   "signale": [],
-   "stars": 6.7,
+   "signale": [
+    "aufsteiger",
+    "kommend"
+   ],
+   "stars": 8.6,
    "lizenz": "MIT",
    "gelesen": "2026-11-15",
    "kurz": "12 LinkedIn-Skills: Posts, Kommentare, Profil, Inhaltsplan und ein Humanizer.",
@@ -2750,7 +2748,7 @@
    "fokus": true,
    "url": null,
    "wachstum": {
-    "wert": 100,
+    "wert": 1900,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -2769,7 +2767,7 @@
     "skills"
    ],
    "signale": [],
-   "stars": 0.211,
+   "stars": 0.21,
    "lizenz": "MIT",
    "gelesen": "2026-10-23",
    "kurz": "Bewertet Skills in sechs Dimensionen und gibt ein Urteil: bestanden, Vorsicht oder durchgefallen.",
@@ -2810,7 +2808,7 @@
     "recherche"
    ],
    "signale": [],
-   "stars": 61.4,
+   "stars": 62,
    "lizenz": "MIT",
    "gelesen": "2026-10-27",
    "kurz": "177 Skills für Wissenschaft: Datenanalyse, Bioinformatik, Chemie, Literaturrecherche.",
@@ -2839,7 +2837,7 @@
    "fokus": true,
    "url": null,
    "wachstum": {
-    "wert": 700,
+    "wert": 800,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -3037,7 +3035,7 @@
     "mods",
     "dev"
    ],
-   "stars": 0.571,
+   "stars": 0.575,
    "lizenz": null,
    "kurz": "Große Mod-Sammlung: Live-Anzeigen über dem Eingabefeld, Schutz vor gefährlichen Befehlen, Kostenanzeige, Spiele und Film-Themes.",
    "idee": "Claude Code soll zeigen, was es gerade tut. Du hakst nur die Mods an, die du willst.",
@@ -3068,7 +3066,7 @@
    "url": null,
    "fokus": true,
    "wachstum": {
-    "wert": 9,
+    "wert": 7,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -3232,7 +3230,7 @@
    "signale": [
     "neu"
    ],
-   "stars": 0.043,
+   "stars": 0.044,
    "lizenz": "MIT",
    "gelesen": "2026-12-23",
    "kurz": "Claude legt dir Aufgaben, die nur du erledigen kannst, in eine eigene Liste, statt sie im Chat zu verstecken.",
@@ -3254,7 +3252,11 @@
    "mehr": [],
    "url": null,
    "fokus": true,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 1,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "hinweise": [],
    "status": "gelesen",
@@ -3271,10 +3273,9 @@
     "recherche"
    ],
    "signale": [
-    "neu",
-    "aufsteiger"
+    "neu"
    ],
-   "stars": 21.2,
+   "stars": 22.5,
    "lizenz": null,
    "kurz": "Zerlegt jedes Video Einstellung für Einstellung: gefilmt, KI oder Code, und wie man es nachbaut.",
    "idee": "Wer verstehen will, warum ein Video wirkt, muss es zerlegen. Das übernimmt der Agent, Schnitt für Schnitt.",
@@ -3325,7 +3326,7 @@
     "neu",
     "kommend"
    ],
-   "stars": 5.1,
+   "stars": 5.4,
    "lizenz": "MIT",
    "kurz": "Findet, was eine App oder Website nach KI aussehen lässt, und behebt es, zuerst die Dinge, über die Nutzer sich beschweren.",
    "idee": "KI-Oberflächen haben Muster: Karten in Karten, ein blauer Akzent, „Oops! Something went wrong“. Wer sie benennt, kann sie gezielt ersetzen.",
@@ -3352,7 +3353,7 @@
    "url": null,
    "fokus": true,
    "wachstum": {
-    "wert": 1100,
+    "wert": 500,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -3374,9 +3375,10 @@
     "texte"
    ],
    "signale": [
-    "neu"
+    "neu",
+    "kommend"
    ],
-   "stars": 1.1,
+   "stars": 1.2,
    "lizenz": "MIT",
    "kurz": "32 Marketing-Skills aus echten Kampagnen, ohne Bezahl-Tools: Positionierung, lokale SEO, Google-Profil, Bewertungen, Anzeigen, KI-Suche.",
    "idee": "Marketing in der Reihenfolge, in der ein Kunde ein Geschäft erlebt: gefunden werden, ausgewählt werden, anrufen, wiederkommen.",
@@ -3405,7 +3407,11 @@
    ],
    "url": null,
    "fokus": true,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 100,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "hinweise": [],
    "gelesen": "2026-12-16",
@@ -3424,7 +3430,7 @@
    "signale": [
     "neu"
    ],
-   "stars": 2.7,
+   "stars": 2.8,
    "lizenz": "MIT",
    "kurz": "Fragt dich so lange zu deinem Code, bis du KI-geschriebene Entscheidungen selbst erklären kannst.",
    "idee": "Verstehen statt auswendig lernen: Der Skill erklärt nichts, er stellt nur Fragen.",
@@ -3470,7 +3476,7 @@
     "aufsteiger",
     "kommend"
    ],
-   "stars": 9.1,
+   "stars": 11.2,
    "lizenz": null,
    "kurz": "Lässt den Agenten eine Funktion planen, bauen, selbst ausprobieren und formal prüfen, bis sie wirklich funktioniert.",
    "idee": "„Fertig“ heißt erst fertig, wenn der neue Knopf auch tut, was er soll.",
@@ -3499,7 +3505,7 @@
    "url": null,
    "fokus": true,
    "wachstum": {
-    "wert": 1700,
+    "wert": 2600,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -3522,7 +3528,7 @@
     "neu",
     "kommend"
    ],
-   "stars": 2.2,
+   "stars": 2.6,
    "lizenz": "MIT",
    "kurz": "Für kreative Arbeit: Claude nennt zuerst die naheliegendste Idee und weicht dann begründet davon ab.",
    "idee": "Die erste Idee einer KI ist meist die durchschnittlichste. Wer sie ausspricht, kann bewusst davon weg.",
@@ -3542,7 +3548,7 @@
    "url": null,
    "fokus": true,
    "wachstum": {
-    "wert": 700,
+    "wert": 600,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -3564,10 +3570,9 @@
     "video"
    ],
    "signale": [
-    "neu",
-    "kommend"
+    "neu"
    ],
-   "stars": 4.3,
+   "stars": 4.4,
    "lizenz": null,
    "kurz": "Baut Animationen von Websites, Videos oder GIFs im eigenen Code nach und vergleicht so lange, bis sie passen.",
    "idee": "Ein Agent kann Bewegung nicht sehen. reanimate filmt Original und Kopie und misst den Unterschied.",
@@ -3593,7 +3598,7 @@
    "url": null,
    "fokus": true,
    "wachstum": {
-    "wert": 300,
+    "wert": 200,
     "einheit": "Stars",
     "zeitraum": "Woche"
    },
@@ -3617,7 +3622,7 @@
     "neu",
     "kommend"
    ],
-   "stars": 1.6,
+   "stars": 1.7,
    "lizenz": null,
    "kurz": "Macht aus einer gelungenen Claude-Sitzung einen Skill, mit dem auch ein günstigeres Modell dieselbe Aufgabe schafft.",
    "idee": "Was ein Spitzenmodell einmal gut gemacht hat, soll ein kleineres Modell mit der richtigen Anleitung wiederholen.",
@@ -3660,9 +3665,10 @@
     "texte"
    ],
    "signale": [
-    "neu"
+    "neu",
+    "kommend"
    ],
-   "stars": 1.4,
+   "stars": 1.5,
    "lizenz": null,
    "kurz": "Macht KI-Text in zwei Durchgängen lesbar: erst typische KI-Floskeln weg, dann kurze, klare Sätze nach Luftfahrt-Regeln.",
    "idee": "Floskeln streichen reicht nicht. Lange, verschachtelte Sätze klingen weiter nach KI. Also auch die Sätze umbauen.",
@@ -3684,7 +3690,11 @@
    ],
    "url": null,
    "fokus": true,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 100,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "gelesen": "2026-12-16",
    "status": "gelesen",
@@ -3706,7 +3716,7 @@
     "neu",
     "kommend"
    ],
-   "stars": 7.5,
+   "stars": 7.9,
    "lizenz": null,
    "kurz": "Spiele-Studio für Coding-Agenten mit 25 spielbaren Vorlagen, Tests und Veröffentlichung auf Spieleplattformen.",
    "idee": "Vom Spiel-Einfall zum veröffentlichten Spiel in einem Ablauf.",
@@ -3741,7 +3751,11 @@
   {
    "url": null,
    "fokus": true,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 1500,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "hinweise": [],
    "gelesen": "2026-12-19",
@@ -3769,7 +3783,7 @@
    "signale": [
     "neu"
    ],
-   "stars": 44,
+   "stars": 45,
    "stufe": "terminal",
    "kurz": "Hält lange Werkzeug-Ausgaben aus dem Kontext heraus: Claude bekommt nur den Teil, den es braucht.",
    "idee": "Jede Datei, jeder Befehl und jede Webseite landet sonst komplett im Gedächtnis von Claude. Context Mode legt das ab und gibt nur das Nötige zurück, damit lange Sitzungen nicht volllaufen.",
@@ -3792,7 +3806,11 @@
   {
    "url": null,
    "fokus": true,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 800,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "hinweise": [],
    "gelesen": "2026-12-19",
@@ -3820,7 +3838,7 @@
    "signale": [
     "neu"
    ],
-   "stars": 97.4,
+   "stars": 98,
    "stufe": "terminal",
    "kurz": "Macht aus einem Code-Projekt oder Wiki eine interaktive Wissenskarte zum Erkunden und Fragen.",
    "idee": "Statt 200.000 Zeilen Code zu lesen, siehst du erst die Landkarte: was zusammenhängt, wo was passiert und wofür jedes Teil da ist.",
@@ -3844,7 +3862,11 @@
   {
    "url": null,
    "fokus": true,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 2000,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "hinweise": [],
    "gelesen": "2026-12-19",
@@ -3866,9 +3888,10 @@
     "skills"
    ],
    "signale": [
-    "neu"
+    "neu",
+    "aufsteiger"
    ],
-   "stars": 75.2,
+   "stars": 76.6,
    "stufe": "einfach",
    "kurz": "Nachschlagewerk mit Beispielen für alles in Claude Code: Subagents, Commands, Skills, Hooks, MCP und Memory.",
    "idee": "Statt Tipps aus zehn Threads zusammenzusuchen: ein Repo, das jede Funktion von Claude Code erklärt und gleich ein funktionierendes Beispiel mitliefert.",
@@ -3891,7 +3914,11 @@
   {
    "url": null,
    "fokus": true,
-   "wachstum": null,
+   "wachstum": {
+    "wert": 1000,
+    "einheit": "Stars",
+    "zeitraum": "Woche"
+   },
    "release": null,
    "hinweise": [],
    "gelesen": "2026-12-19",
@@ -3915,7 +3942,7 @@
    "signale": [
     "neu"
    ],
-   "stars": 21.3,
+   "stars": 22,
    "stufe": "einfach",
    "kurz": "Macht Claude zum strengen Nachhilfelehrer, der dir ein Thema mit Fragen beibringt statt Antworten vorzusagen.",
    "idee": "Die Handelsfirma Jane Street nutzt den Skill intern. Lernen klappt besser, wenn man selbst denken muss: Der Tutor fragt, statt die Lösung hinzuschreiben.",
@@ -4013,7 +4040,7 @@
    "signale": [
     "neu"
    ],
-   "stars": 38.6,
+   "stars": 38.7,
    "stufe": "einfach",
    "id": "knowledge-work-plugins",
    "name": "Knowledge Work Plugins",
@@ -4113,7 +4140,7 @@
     "neu",
     "meistgenutzt"
    ],
-   "stars": 164.1,
+   "stars": 165.8,
    "stufe": "terminal",
    "id": "graphify",
    "name": "Graphify",
@@ -4161,7 +4188,7 @@
    "signale": [
     "neu"
    ],
-   "stars": 28.7,
+   "stars": 28.8,
    "stufe": "terminal",
    "id": "planning-with-files",
    "name": "planning-with-files",
@@ -4207,7 +4234,7 @@
    "signale": [
     "neu"
    ],
-   "stars": 0.588,
+   "stars": 0.592,
    "stufe": "terminal",
    "id": "prismantis",
    "name": "prismantis",
